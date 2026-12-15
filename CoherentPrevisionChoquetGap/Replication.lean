@@ -19,14 +19,18 @@ import Mathlib.Tactic.Ring
 # Rational-Gamble Cyclic Replication and the Pure-Event `1 / e` Law
 
 Proves the cyclic replication and pure-event `1 / e` results:
-1. `rational_cyclic_replication`: lifts any credal set `M` on `Fin n` and rational gamble
-   `f i = c i / d i ∈ [0, 1]` to a block-replicated credal set `M_lift` on `∑ i, d i` states
-   preserving the Choquet integral while forcing `naturalExtension M_lift f_lift = lowerPrevision M f`
-   via `L = lcm_i d_i` cyclic balanced indicator events.
-2. `pure_event_family_attains_exact`: specializes replication to `extremalCredal r` and
-   `extremalGamble r`, yielding for every `r ≥ 1` an explicit pure-event coherent lower
-   probability on `N_r = 2 + ∑ j ∈ Icc 1 r, (r + 1)^j` states with exact gap `(r / (r + 1))^(r + 1)`.
-3. `pure_event_supremum_tendsto_inv_e`: proves `(r / (r + 1))^(r + 1) → exp (-1)` as `r → ∞`.
+1. `rational_cyclic_replication` (existence-only comparison): given any credal set `M` on
+   `Fin n` and rational gamble `f i = c i / d i ∈ [0, 1]`, proves existence of a credal set
+   `M_lift` and unit-range gamble `f_lift` on `∑ i, d i` states preserving the Choquet integral
+   with `naturalExtension M_lift f_lift = lowerPrevision M f`; the proof constructs the uniform
+   block-replicated lift and establishes both equalities via `L = lcm_i d_i` cyclic balanced events.
+2. `pure_event_family_attains_exact` (existence-only comparison): specializes the replication
+   construction to `extremalCredal r` and `extremalGamble r`, proving for every `r ≥ 1` the
+   existence of a credal set and unit-range gamble on `N_r = 2 + ∑ j ∈ Icc 1 r, (r + 1)^j`
+   states with exact pure-event gap `(r / (r + 1))^(r + 1)`.
+3. `pure_event_supremum_tendsto_inv_e` and `pure_event_supremum_isLUB_and_unattained`: prove
+   `(r / (r + 1))^(r + 1) → exp (-1)` as `r → ∞` and deduce that the global finite-space
+   pure-event supremum equals `exp (-1)` and is never attained.
 -/
 
 @[expose] public section
@@ -126,12 +130,12 @@ lemma card_mod_add_lt_mul {m c q : ℕ} (hm : 0 < m) (hc : c ≤ m) (j : ℕ) :
 
 /-! ### General Rational-Gamble Cyclic Replication Theorem -/
 
-/-- General Rational-Gamble Cyclic Replication Theorem: given any credal set `M` on `Fin n`
-and rational gamble `f i = c i / d i ∈ [0, 1]` (`d i > 0`, `c i ≤ d i`), replacing each state
-`i` by a block of `d i` copies (distributing every `p ∈ M` uniformly across each block and
-keeping `f_lift` constant on each block) yields a credal set `M_lift` on `∑ i, d i` states
-with identical Choquet integral and exact pure-event natural extension
-`naturalExtension M_lift f_lift = lowerPrevision M f`. -/
+/-- General Rational-Gamble Cyclic Replication Theorem (existence-only comparison): given any
+credal set `M` on `Fin n` and rational gamble `f i = c i / d i ∈ [0, 1]` (`d i > 0`, `c i ≤ d i`),
+there exist a credal set `M_lift` and unit-range gamble `f_lift` on `∑ i, d i` states satisfying
+`choquetIntegral (lowerProb M_lift) f_lift = choquetIntegral (lowerProb M) f` and
+`naturalExtension M_lift f_lift = lowerPrevision M f`. The compared type does not pin the lift;
+this proof constructs it by uniform block replication and `L = lcm d` balanced cyclic events. -/
 theorem rational_cyclic_replication {n : ℕ} (M : Set (Fin n → ℝ)) (hM : IsCredalSet M)
     (c d : Fin n → ℕ) (hd : ∀ i, 0 < d i) (hc : ∀ i, c i ≤ d i)
     (f : Fin n → ℝ) (hf : ∀ i, f i = (c i : ℝ) / (d i : ℝ)) :
@@ -333,10 +337,10 @@ theorem rational_cyclic_replication {n : ℕ} (M : Set (Fin n → ℝ)) (hM : Is
 
 /-! ### Exact Pure-Event Family and `1 / e` Supremum Limit -/
 
-/-- Exact Pure-Event Family: for every `r ≥ 1`, on
-`N_r = 2 + ∑ j ∈ Finset.Icc 1 r, (r + 1) ^ j` states, there exist a credal set `M` and a
-unit-range gamble `f` with pure-event gap
-`naturalExtension M f - choquetIntegral (lowerProb M) f = (r / (r + 1)) ^ (r + 1)`. -/
+/-- Exact Pure-Event Family (existence-only comparison): for every `r ≥ 1`, on
+`N_r = 2 + ∑ j ∈ Finset.Icc 1 r, (r + 1) ^ j` states, there exist a credal set `M` and unit-range
+gamble `f` attaining `naturalExtension M f - choquetIntegral (lowerProb M) f = (r / (r + 1)) ^ (r + 1)`
+(proved here by applying `rational_cyclic_replication` to `extremalCredal r` and `extremalGamble r`). -/
 theorem pure_event_family_attains_exact {r : ℕ} (hr : 1 ≤ r) :
     ∃ (M : Set (Fin (2 + ∑ j ∈ Finset.Icc 1 r, (r + 1) ^ j) → ℝ))
       (f : Fin (2 + ∑ j ∈ Finset.Icc 1 r, (r + 1) ^ j) → ℝ),

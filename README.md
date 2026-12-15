@@ -12,8 +12,8 @@ Companion write-up and archive: <https://mathdiscoveries.org/results/coherent-pr
 - `Solution.lean`: Re-exports `CoherentPrevisionChoquetGap` without introducing additional axioms or `sorry`.
 - `comparator.json`: Lists all 15 compared theorems under permitted axioms `propext`, `Classical.choice`, and `Quot.sound` (`0 sorry` outside `Challenge.lean`, `0 native_decide`).
 - `CoherentPrevisionChoquetGap/Sanity.lean`: Affirmative and negative definition checks across all 9 definitions plus 12 hypothesis-satisfiability witnesses covering all 12 binder-bearing compared theorems.
-- `CoherentPrevisionChoquetGap/Verify.lean` and `CoherentPrevisionChoquetGap/axioms.out`: `#print axioms` reports for all 114 public theorems (15 compared + 99 supporting).
-- `CoherentPrevisionChoquetGap/receipt.json` and `CoherentPrevisionChoquetGap/fidelity.json`: Kernel verification receipt and disjoint-family statement-fidelity assessment (`15 of 15` claims exact, `0` blocking reds).
+- `CoherentPrevisionChoquetGap/Verify.lean` and `CoherentPrevisionChoquetGap/axioms.out`: `#print axioms` reports for all 114 public theorems in the main `CoherentPrevisionChoquetGap` library (15 compared + 99 supporting; `CoherentPrevisionChoquetGap/Sanity.lean` is audited separately).
+- `CoherentPrevisionChoquetGap/receipt.json` and `CoherentPrevisionChoquetGap/fidelity.json`: Kernel verification receipt and automated statement-fidelity assessment (`15 of 15` claims exact, `0` blocking reds).
 
 ## Build and Comparator Replay
 
@@ -32,7 +32,7 @@ Key attributed antecedents and related literature cited in the companion preprin
 - D. Skulj and R. Hable, *Coefficients of ergodicity for imprecise Markov chains*, ISIPTA '09, Durham (2009), `http://www.sipta.org/isipta09/proceedings/papers/s039.pdf` (total-variation Hausdorff duality, Theorem 1).
 - D. Skulj and R. Hable, *Coefficients of ergodicity for Markov chains with uncertain parameters*, Metrika 76 (2013), 107-133, `doi:10.1007/s00184-011-0378-0`.
 - R. Hable, *Data-based decisions under complex uncertainty*, PhD thesis, LMU Munich (2009), Lemma 6.7 (secondary attribution via Skulj and Hable 2009; full text unread).
-- G. de Cooman, M. C. M. Troffaes, and E. Miranda, *n-Monotone exact functionals*, J. Math. Anal. Appl. 347(1) (2008), 143-156, `doi:10.1016/j.jmaa.2008.05.071`, `arXiv:0801.1962` (Counterexample 1 and Theorem 11 imply the known `n <= 3` vanishing `pure_event_gap_le_three_eq_zero`, citing P. Walley, Warwick Statistics Research Report 22, 1981, as secondary attribution; included in Lean 4 as a self-contained baseline before the new `n = 4` optimization and pure-event `1/e` law).
+- G. de Cooman, M. C. M. Troffaes, and E. Miranda, *n-Monotone exact functionals*, J. Math. Anal. Appl. 347(1) (2008), 143-156, `doi:10.1016/j.jmaa.2008.05.071`, `arXiv:0801.1962` (Counterexample 1 and Theorem 11 imply the known `n <= 3` vanishing `pure_event_gap_le_three_eq_zero`, citing P. Walley, Warwick Statistics Research Report 22, 1981, as secondary attribution; included in Lean 4 as a self-contained baseline alongside the `n = 4` optimization and pure-event `1/e` law).
 - G. Choquet, *Theory of capacities*, Ann. Inst. Fourier 5 (1954), 131-295, `doi:10.5802/aif.53`.
 - S. Doria, R. Mesiar, and A. Seliga, *Integral representation of coherent lower previsions by super-additive integrals*, Axioms (2020), `doi:10.3390/axioms9020043`.
 - Y. Even and E. Lehrer, *Decomposition-integral: unifying Choquet and the concave integrals*, Economic Theory (2014), `doi:10.1007/s00199-013-0780-0`.
@@ -45,7 +45,7 @@ Key attributed antecedents and related literature cited in the companion preprin
 - D. Nieto-Barba, E. Miranda, and I. Montes, *The total variation distance for comparing non-additive measures*, IJUFKS (2025), `doi:10.1142/s0218488525400112`.
 - L. S. Shapley, *Cores of convex games*, Int. J. Game Theory 1 (1971), 11-26, `doi:10.1007/bf01753431`.
 - D. Skulj, *Perturbation bounds for imprecise Markov chains* (2016), `arXiv:1602.08901`.
-- D. Skulj, *Errors bounds for finite approximations of coherent lower previsions on finite probability spaces* (2019), `arXiv:1609.05661`.
+- D. Skulj, *Error bounds for finite approximations of coherent lower previsions on finite probability spaces* (2019), `arXiv:1609.05661`.
 - D. Skulj, *Normal cones corresponding to credal sets of lower probabilities* (2022), `arXiv:2201.10161`.
 - M. C. M. Troffaes and G. de Cooman, *Lower Previsions*, Wiley (2014), `doi:10.1002/9781118762622`.
 - Z. Wang and G. J. Klir, *Choquet integrals and natural extensions of lower probabilities*, IJAR 16 (1997), 137-147, `doi:10.1016/s0888-613x(96)00078-3`.

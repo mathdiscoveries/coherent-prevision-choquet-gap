@@ -241,13 +241,13 @@ automation:
   notes: "The human author performed problem selection, workflow operation, and release curation; AI systems generated and revised the formalization (specific AI model identities and versions are unrecorded where models: []). Mechanical verification used the Lean 4 v4.35.0 kernel (lake build, CoherentPrevisionChoquetGap/Verify.lean, and comparator). No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "None."
+  divergences: "None on definitions or universal bounds. Four compared theorems (simultaneous_event_core_attainment, pure_event_gap_four_attained, rational_cyclic_replication, and pure_event_family_attains_exact) are stated as existence-only comparisons in Challenge.lean (certifying existence at the stated state-space sizes and exact identities without pinning a specific witness in the compared type); the explicit constructions from the companion preprint (the extremal (n-1)-vertex family for n >= 3 and singleton two-state witness for n = 2, the four-state two-vertex pair, and the uniform block-replicated lift) are supplied as witnesses in the Solution."
 
 review:
   status: agent-reviewed
   reviewers:
     - "AI review systems operated by the author"
-  notes: "In addition to mechanical kernel checking via lake build, CoherentPrevisionChoquetGap/Verify.lean (114 declarations, zero sorry, zero native_decide, standard axioms only), and comparator, an automated statement-fidelity assessment recorded in CoherentPrevisionChoquetGap/fidelity.json examined all 9 public definitions, all 15 compared theorem statements in Challenge.lean, all 12 hypothesis-satisfiability witnesses in CoherentPrevisionChoquetGap/Sanity.lean, and semantic domain guards by mapping and comparing each formal declaration against the informal mathematical statements of the companion preprint (15 of 15 exact, 0 blocking findings). Covers 9 of 9 main results, 12 of 12 abstract claims, and 15 of 18 tracked statements; three elementary lemmas have written proofs outside Lean. No human mathematician has yet refereed the proof."
+  notes: "In addition to mechanical kernel checking via lake build, CoherentPrevisionChoquetGap/Verify.lean (114 public theorems in the main library, with CoherentPrevisionChoquetGap/Sanity.lean audited separately; zero sorry, zero native_decide, standard axioms only), and comparator, an automated statement-fidelity assessment recorded in CoherentPrevisionChoquetGap/fidelity.json examined all 9 public definitions, all 15 compared theorem statements in Challenge.lean, all 12 hypothesis-satisfiability witnesses in CoherentPrevisionChoquetGap/Sanity.lean, and semantic domain guards by mapping and comparing each formal declaration against the informal mathematical statements of the companion preprint (15 of 15 exact, 0 blocking findings). Covers 9 of 9 main results, 12 of 12 abstract claims, and 15 of 18 tracked statements; three elementary lemmas have written proofs outside Lean. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "CoherentPrevisionChoquetGap"
@@ -265,7 +265,7 @@ alignment:
     - name: "tvHausdorff_duality"
       informal: "Theorem 12 (Total-variation Hausdorff duality): sup_{f in [0,1]^n} (P(f) - E(f)) equals the directed TV Hausdorff distance from the event core to M."
     - name: "simultaneous_event_core_attainment"
-      informal: "Theorem 13 (Simultaneous attainment): for every n >= 2, explicit M, f, and event-core witness q simultaneously attain a_{n-2} for d(q), P(f)-C(f), P(f)-E(f), and H(M)."
+      informal: "Theorem 13 (Simultaneous attainment, existence-only comparison): for every n >= 2, there exist a credal set M, unit gamble f in [0,1]^n, and event-core witness q in eventCore M with q.f = C(f) simultaneously attaining ((n-2)/(n-1))^(n-1) for d(q,M), P(f)-C(f), P(f)-E(f), and H(M); the Solution supplies an explicit (n-1)-vertex extremal construction for n >= 3 and a singleton two-state witness for n = 2."
     - name: "pure_event_gap_le_three_eq_zero"
       informal: "Theorem 14 (No pure-event gap on three states): E(f) = C(f) for every n <= 3, credal set M, and f in [0,1]^n."
     - name: "exists_tight_of_no_transfer"
@@ -273,11 +273,11 @@ alignment:
     - name: "pure_event_gap_four_le_quarter"
       informal: "Theorem 16 (Four-state bound): E(f) - C(f) <= 1/4 for every credal set on 4 states and f in [0,1]^4."
     - name: "pure_event_gap_four_attained"
-      informal: "Proposition 17 (Four-state attainment): explicit 4-state credal set and gamble attaining E(g) - C(g) = 1/4."
+      informal: "Proposition 17 (Four-state attainment, existence-only comparison): there exist a 4-state credal set M and unit gamble f in [0,1]^4 attaining E(f) - C(f) = 1/4; the Solution supplies the 2-vertex hull conv{(1/2,0,0,1/2), (0,1/2,1/2,0)} and gamble (0,1/2,1/2,1) as witness."
     - name: "rational_cyclic_replication"
-      informal: "Theorem 18 (Cyclic replication): rational-gamble block lifting preserves the Choquet integral and turns P(f) into the lifted natural extension."
+      informal: "Theorem 18 (Cyclic replication, existence-only comparison): given any credal set M on Fin n and rational gamble f(i) = c(i)/d(i) in [0,1] (d(i) > 0, c(i) <= d(i)), there exist a credal set M_lift and unit gamble f_lift on sum_i d(i) states with C(M_lift, f_lift) = C(M, f) and E(M_lift, f_lift) = P(M, f); the Solution supplies the uniform block-replicated lift and balanced cyclic events as witness."
     - name: "pure_event_family_attains_exact"
-      informal: "Theorem 19 (Pure-event family): for every r >= 1, explicit space of 2 + sum_{j=1}^r (r+1)^j states attaining E(f) - C(f) = (r/(r+1))^(r+1)."
+      informal: "Theorem 19 (Pure-event family, existence-only comparison): for every r >= 1, there exist a credal set M and unit gamble f on 2 + sum_{j=1}^r (r+1)^j states attaining E(f) - C(f) = (r/(r+1))^(r+1); constructed in the Solution by applying rational_cyclic_replication to the extremal r-parameterized witness."
     - name: "pure_event_supremum_tendsto_inv_e"
       informal: "Proposition 20 (The 1/e limit): (r/(r+1))^(r+1) -> 1/e as r -> infinity."
     - name: "pure_event_supremum_isLUB_and_unattained"

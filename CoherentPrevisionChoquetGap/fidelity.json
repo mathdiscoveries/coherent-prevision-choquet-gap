@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "target": "CoherentPrevisionChoquetGap",
-  "sources_sha256": "bbf1ae6ef95ab3d4869f36163c64d95e36ad9fd863197bcb09c8ac387826be39",
+  "sources_sha256": "e40910581ff06366b0ec8ee5f4f8351d990abb90b281859ac66209b87c3f13e6",
   "external_hypotheses": [],
   "open_problems": [],
   "verdict": "PASS",
@@ -12,7 +12,7 @@
     "specification_definitions": 0,
     "compared_theorems": 15,
     "supporting": 99,
-    "note": "The reports cover 15 compared theorems (nine main and six supporting) plus 99 other theorems. The nine public definitions are audited separately. The YAML description says eight plus five despite its 15 listed names."
+    "note": "The 114 axiom reports cover the main CoherentPrevisionChoquetGap library: 15 compared theorems (nine main and six supporting) plus 99 supporting theorems. The nine public definitions and the Sanity module are audited separately. Four existential results (C7, C10, C11, C12) are compared as existence-only statements matching their Challenge.lean types, with explicit constructions supplied as witnesses in the Solution."
   },
   "domain_model_checks": [
     {
@@ -683,5 +683,6 @@
       ],
       "justification": "The set element d is real and records ordinary L − N. Nesting of M in K explains its sign."
     }
-  ]
+  ],
+  "shipped_source_files": 10
 }

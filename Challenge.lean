@@ -134,12 +134,12 @@ theorem tvHausdorff_duality {n : ℕ} (M : Set (Fin n → ℝ)) (hM : IsCredalSe
       d = lowerPrevision M f - naturalExtension M f} = tvHausdorffCore M := by
   sorry
 
-/-- Simultaneous Exact Event-Core Attainment & Exact Finite Triple Law:
-for every `n ≥ 2`, there exist a credal set `M`, a unit-range gamble `f ∈ [0, 1]^n`, and an
-event-core witness `q ∈ eventCore M` (lying outside `M` for every `n ≥ 3` by positive distance)
-simultaneously attaining `((n - 2) / (n - 1)) ^ (n - 1)` for the credal-Choquet gap, the
-credal-to-natural-extension gap, and the directed total-variation Hausdorff distance
-`tvHausdorffCore M`. -/
+/-- Simultaneous Exact Event-Core Attainment & Exact Finite Triple Law (existence-only
+comparison): for every `n ≥ 2`, there exist a credal set `M`, a unit-range gamble `f ∈ [0, 1]^n`,
+and `q ∈ eventCore M` (forced outside `M` for `n ≥ 3` by positive distance) with `q · f = C(f)`
+simultaneously attaining `((n - 2) / (n - 1)) ^ (n - 1)` for TV distance to `M`, `P - C`,
+`P - E`, and `tvHausdorffCore M`. The compared type certifies existence only; the Solution
+supplies an extremal `(n - 1)`-vertex witness for `n ≥ 3` and a singleton witness for `n = 2`. -/
 theorem simultaneous_event_core_attainment {n : ℕ} (hn : 2 ≤ n) :
     ∃ (M : Set (Fin n → ℝ)) (f q : Fin n → ℝ),
       IsCredalSet M ∧
@@ -180,9 +180,9 @@ theorem pure_event_gap_four_le_quarter (M : Set (Fin 4 → ℝ)) (hM : IsCredalS
     naturalExtension M f - choquetIntegral (lowerProb M) f ≤ 1 / 4 := by
   sorry
 
-/-- Four-state attainment: the 2-vertex credal set
-`M₄' = conv {(1/2, 0, 0, 1/2), (0, 1/2, 1/2, 0)}` and gamble `f₄' = (0, 1/2, 1/2, 1)`
-attain `naturalExtension M₄' f₄' - choquetIntegral (lowerProb M₄') f₄' = 1 / 4`. -/
+/-- Four-state attainment (existence-only comparison): there exist a credal set `M` on `Fin 4`
+and a unit gamble `f ∈ [0, 1]^4` attaining `naturalExtension M f - choquetIntegral (lowerProb M) f = 1 / 4`
+(proved in the Solution using `conv {(1/2, 0, 0, 1/2), (0, 1/2, 1/2, 0)}` and `(0, 1/2, 1/2, 1)`). -/
 theorem pure_event_gap_four_attained :
     ∃ (M : Set (Fin 4 → ℝ)) (f : Fin 4 → ℝ),
       IsCredalSet M ∧
@@ -190,12 +190,12 @@ theorem pure_event_gap_four_attained :
       naturalExtension M f - choquetIntegral (lowerProb M) f = 1 / 4 := by
   sorry
 
-/-- General Rational-Gamble Cyclic Replication Theorem: given any credal set `M` on `Fin n`
-and rational gamble `f i = c i / d i ∈ [0, 1]` (`d i > 0`, `c i ≤ d i`), replacing each state
-`i` by a block of `d i` copies (distributing every `p ∈ M` uniformly across each block and
-keeping `f_lift` constant on each block) yields a credal set `M_lift` on `∑ i, d i` states
-with identical Choquet integral and exact pure-event natural extension
-`naturalExtension M_lift f_lift = lowerPrevision M f`. -/
+/-- General Rational-Gamble Cyclic Replication Theorem (existence-only comparison): given any
+credal set `M` on `Fin n` and rational gamble `f i = c i / d i ∈ [0, 1]` (`d i > 0`, `c i ≤ d i`),
+there exist a credal set `M_lift` and unit-range gamble `f_lift` on `∑ i, d i` states satisfying
+`choquetIntegral (lowerProb M_lift) f_lift = choquetIntegral (lowerProb M) f` and
+`naturalExtension M_lift f_lift = lowerPrevision M f`. The compared type does not pin the lift;
+the Solution constructs it by uniform block replication and `L = lcm d` balanced cyclic events. -/
 theorem rational_cyclic_replication {n : ℕ} (M : Set (Fin n → ℝ)) (hM : IsCredalSet M)
     (c d : Fin n → ℕ) (hd : ∀ i, 0 < d i) (hc : ∀ i, c i ≤ d i)
     (f : Fin n → ℝ) (hf : ∀ i, f i = (c i : ℝ) / (d i : ℝ)) :
@@ -206,10 +206,10 @@ theorem rational_cyclic_replication {n : ℕ} (M : Set (Fin n → ℝ)) (hM : Is
       naturalExtension M_lift f_lift = lowerPrevision M f := by
   sorry
 
-/-- Exact Pure-Event Family: for every `r ≥ 1`, on
-`N_r = 2 + ∑ j ∈ Finset.Icc 1 r, (r + 1) ^ j` states, there exist a credal set `M` and a
-unit-range gamble `f` with pure-event gap
-`naturalExtension M f - choquetIntegral (lowerProb M) f = (r / (r + 1)) ^ (r + 1)`. -/
+/-- Exact Pure-Event Family (existence-only comparison): for every `r ≥ 1`, on
+`N_r = 2 + ∑ j ∈ Finset.Icc 1 r, (r + 1) ^ j` states, there exist a credal set `M` and unit-range
+gamble `f` attaining `naturalExtension M f - choquetIntegral (lowerProb M) f = (r / (r + 1)) ^ (r + 1)`
+(supplied in the Solution by applying `rational_cyclic_replication` to the `r`-extremal witness). -/
 theorem pure_event_family_attains_exact {r : ℕ} (hr : 1 ≤ r) :
     ∃ (M : Set (Fin (2 + ∑ j ∈ Finset.Icc 1 r, (r + 1) ^ j) → ℝ))
       (f : Fin (2 + ∑ j ∈ Finset.Icc 1 r, (r + 1) ^ j) → ℝ),

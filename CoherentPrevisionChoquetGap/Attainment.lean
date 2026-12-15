@@ -14,10 +14,12 @@ import Mathlib.Tactic.Ring
 /-!
 # Simultaneous Exact Event-Core Attainment and Finite Triple Equality
 
-Constructs for every `n ≥ 2` an explicit rational credal set `M_n`, unit-range gamble
-`f_n ∈ [0, 1]^n`, and event-core witness `q_n ∈ eventCore M_n` (lying outside `M_n` for all
-`n ≥ 3`, while `eventCore M = M` on two states) that simultaneously
-attain `((n - 2) / (n - 1)) ^ (n - 1)` for:
+Constructs explicit witnesses for `simultaneous_event_core_attainment` (an existence-only
+compared theorem): for every `n ≥ 3` (`n = r + 2`, `r ≥ 1`), an explicit `(r + 1)`-vertex
+rational credal set `extremalCredal r`, unit-range gamble `extremalGamble r`, and event-core
+witness `extremalCoreWitness r` (and a separate singleton point-mass witness for `n = 2`,
+where `eventCore M = M` and the gap is `0`) simultaneously attaining `((n - 2) / (n - 1)) ^ (n - 1)`
+for:
 1. the credal-Choquet gap `lowerPrevision M_n f_n - choquetIntegral (lowerProb M_n) f_n`,
 2. the credal-to-natural-extension gap `lowerPrevision M_n f_n - naturalExtension M_n f_n`, and
 3. the directed total-variation Hausdorff distance `tvHausdorffCore M_n`.
@@ -480,12 +482,12 @@ theorem extremal_exact_identities {r : ℕ} (hr : 1 ≤ r) :
     exact le_antisymm (csSup_le ⟨_, hmem⟩ hub) (le_csSup ⟨_, hub⟩ hmem)
   exact ⟨hgap_choq, hgap_nat, htv⟩
 
-/-- Simultaneous Exact Event-Core Attainment & Exact Finite Triple Law:
-for every `n ≥ 2`, there exist a credal set `M`, a unit-range gamble `f ∈ [0, 1]^n`, and an
-event-core witness `q ∈ eventCore M` (lying outside `M` for every `n ≥ 3` by positive distance)
-simultaneously attaining `((n - 2) / (n - 1)) ^ (n - 1)` for the credal-Choquet gap, the
-credal-to-natural-extension gap, and the directed total-variation Hausdorff distance
-`tvHausdorffCore M`. -/
+/-- Simultaneous Exact Event-Core Attainment & Exact Finite Triple Law (existence-only
+comparison): for every `n ≥ 2`, there exist a credal set `M`, a unit-range gamble `f ∈ [0, 1]^n`,
+and `q ∈ eventCore M` (forced outside `M` for `n ≥ 3` by positive distance) with `q · f = C(f)`
+simultaneously attaining `((n - 2) / (n - 1)) ^ (n - 1)` for TV distance to `M`, `P - C`,
+`P - E`, and `tvHausdorffCore M`. The compared type certifies existence only; this proof
+supplies an extremal `(n - 1)`-vertex witness for `n ≥ 3` and a singleton witness for `n = 2`. -/
 theorem simultaneous_event_core_attainment {n : ℕ} (hn : 2 ≤ n) :
     ∃ (M : Set (Fin n → ℝ)) (f q : Fin n → ℝ),
       IsCredalSet M ∧

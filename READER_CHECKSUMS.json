@@ -3,26 +3,421 @@
   "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
   "files": [
     {
-      "path": "CoherentPrevisionChoquetGap/fidelity.json",
-      "source_sha256": "3a3bca70c1d1552a766dde9fc2d91e129fd9425e9fcf9d0323269c2277d2e3dd",
-      "source_lines": 752,
-      "reader_sha256": "4312022a0d19cff2cc925350da507325952a961df788bda19ed5e72e3b5b02d4",
-      "reader_lines": 687,
+      "path": "CITATION.cff",
+      "source_sha256": "2b021c7ddf448c3572d2406c457dd69aa377195e946f5713e57d77eadcfc1467",
+      "source_lines": 11,
+      "reader_sha256": "6ff750d6bde3b76f7d46f37c63cce332df60eb8ca6894a2264392ef89453c509",
+      "reader_lines": 12,
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "Challenge.lean",
+      "source_sha256": "ed664181be07ce67a4a1ffc88f4d891c3a915f096ad2f8be4dd3bb0a39f6f996",
+      "source_lines": 240,
+      "reader_sha256": "ed664181be07ce67a4a1ffc88f4d891c3a915f096ad2f8be4dd3bb0a39f6f996",
+      "reader_lines": 240,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "5b0f7bfb2b0334902fa3723273dc19f2564adc446f4a0e700d476fdc8eb09f12",
+      "dossier_code_sha256": "b4b81e847f7086fd3c36ec71ff3af33a5b2e37e93a421afa01356301efddfa29",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CoherentPrevisionChoquetGap/Attainment.lean",
+      "source_sha256": "e81c3635e8012038e3169f593ca35b60102cf3497b59b93129f780121787e8ad",
+      "source_lines": 590,
+      "reader_sha256": "e81c3635e8012038e3169f593ca35b60102cf3497b59b93129f780121787e8ad",
+      "reader_lines": 590,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "fbe9b579897db119b7fdd07c428ba8c8964349cea36f1aa15ff0b5d6f5833638",
+      "dossier_code_sha256": "8b1ea3fd1fb8b18fcf9fe841e414802b9fb4ec9411f5fdfe7f3a9c1be392f295",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          431,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CoherentPrevisionChoquetGap/Replication.lean",
+      "source_sha256": "3ed9bd66675d018eeac776255341fbf031f9c56682926f90a56a6957f4dafa71",
+      "source_lines": 462,
+      "reader_sha256": "3ed9bd66675d018eeac776255341fbf031f9c56682926f90a56a6957f4dafa71",
+      "reader_lines": 462,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "595242b9100fbabf863303c67966ff4013579aa158f4eee30c599782147d0df6",
+      "dossier_code_sha256": "70b48ca28c33d18eabf73cf23400b65d763fcc2e96c604df06746c751b78d842",
+      "dossier_doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          100,
+          false,
+          "mod_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          289,
+          false,
+          "mod_doc"
+        ],
+        [
+          289,
+          false,
+          "decl_doc"
+        ],
+        [
+          362,
+          false,
+          "decl_doc"
+        ],
+        [
+          373,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CoherentPrevisionChoquetGap/SmallSpace.lean",
+      "source_sha256": "138f8102709fe1f89db2d8d132d89713c015f229fc649506d88595fc1789a64f",
+      "source_lines": 931,
+      "reader_sha256": "138f8102709fe1f89db2d8d132d89713c015f229fc649506d88595fc1789a64f",
+      "reader_lines": 931,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "2a2706c0ec41ab076c7183654951b23d29b54a396c8c0d55a67df82031a413cf",
+      "dossier_code_sha256": "d608ee2a17da1723d8c2c2394b5fe423f8a9cbfa3eb39eee962b6ff9b01d21a1",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          178,
+          false,
+          "mod_doc"
+        ],
+        [
+          233,
+          false,
+          "decl_doc"
+        ],
+        [
+          296,
+          false,
+          "decl_doc"
+        ],
+        [
+          321,
+          false,
+          "decl_doc"
+        ],
+        [
+          478,
+          false,
+          "decl_doc"
+        ],
+        [
+          662,
+          false,
+          "decl_doc"
+        ],
+        [
+          762,
+          false,
+          "mod_doc"
+        ],
+        [
+          762,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CoherentPrevisionChoquetGap/UpperBound.lean",
+      "source_sha256": "2ab5f9361f44072d8ae3e52da1008295574f7da1df6bdf83f65dd705e1f4fef8",
+      "source_lines": 831,
+      "reader_sha256": "2ab5f9361f44072d8ae3e52da1008295574f7da1df6bdf83f65dd705e1f4fef8",
+      "reader_lines": 831,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "50c4bf03ae1dfddbf456590f464924c8a4b8da17ea43e95ae5ae118d38379081",
+      "dossier_code_sha256": "08c4202c061ad5302ee2bd6a1a37baa8cc3a23a85e562afd54e3c998382e6434",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          188,
+          false,
+          "mod_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          362,
+          false,
+          "mod_doc"
+        ],
+        [
+          421,
+          false,
+          "decl_doc"
+        ],
+        [
+          596,
+          false,
+          "mod_doc"
+        ],
+        [
+          596,
+          false,
+          "decl_doc"
+        ],
+        [
+          738,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CoherentPrevisionChoquetGap/Verify.lean",
+      "source_sha256": "65999145f217b98073da0cf6498d7353498569dee7a9f9add5025cdc9e3ae0a2",
+      "source_lines": 131,
+      "reader_sha256": "65999145f217b98073da0cf6498d7353498569dee7a9f9add5025cdc9e3ae0a2",
+      "reader_lines": 131,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "4b5d82e3bd3c44e8ca91e07d5f181f33d5971c924ff7ac7da2b5549072aaef8d",
+      "dossier_code_sha256": "9fca3e8f1485ef8c45b84a020239bf984a8bd047a6a532d2b07a8714f8c87dc0",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "CoherentPrevisionChoquetGap/fidelity.json",
+      "source_sha256": "8fc0f2667c6f1dac79542939c9d77e4ebdd27b27da66624dba3c1bd664a39746",
+      "source_lines": 752,
+      "reader_sha256": "082fea401f97d50a1711ae91754a9b1794c215e57289b926d4f91f24398a4fa2",
+      "reader_lines": 688,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
       "path": "CoherentPrevisionChoquetGap/receipt.json",
-      "source_sha256": "2f49cd1121b87202fa3276722a24312da51b128d988618196751d66b40f7d00f",
-      "source_lines": 2211,
-      "reader_sha256": "001b421d5f8d78a3a9d6c7ef35e8c39a0aa138729229b831450fa0183d0836db",
+      "source_sha256": "0a2e3e9a69f33e34bcd226677863433e1621c4344bc6efe0b294393878c66bc1",
+      "source_lines": 2226,
+      "reader_sha256": "a8dc11195146b3a7582c014d9b30b8a1c37f08d4bf7224ae926805f518d1a32b",
       "reader_lines": 1999,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "README.md",
-      "source_sha256": "8668dd20a86b57ec6d571c74c982ebf6066e325edfbfbb334f7c30e31dde8c74",
+      "source_sha256": "a8f4dd0fb89a68f8a0eb05927e5ae84f904cf2073dfabac56e1cadfcf3d253fe",
       "source_lines": 51,
-      "reader_sha256": "3ca8b69ebe14e40b27d2943917405b7856ecad3d7fb13d3635de746d88570025",
+      "reader_sha256": "a89f72f88fa02519d548947f145e4c9bb8a636a4f821288890e47464043295ad",
       "reader_lines": 53,
       "summary": "reader checksum note added"
     },
@@ -33,13 +428,6 @@
       "reader_sha256": "3683f9f8cdd0d2a85f13968664361f754d1baab1f5086bb0f692b2f9ef6c85db",
       "reader_lines": 117,
       "summary": "standalone reader metadata export"
-    },
-    {
-      "path": "CITATION.cff",
-      "source_sha256": "2b021c7ddf448c3572d2406c457dd69aa377195e946f5713e57d77eadcfc1467",
-      "source_lines": 11,
-      "reader_sha256": "6ff750d6bde3b76f7d46f37c63cce332df60eb8ca6894a2264392ef89453c509",
-      "reader_lines": 12
     }
   ]
 }

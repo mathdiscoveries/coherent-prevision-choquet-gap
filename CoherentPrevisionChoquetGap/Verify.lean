@@ -10,8 +10,9 @@ public import CoherentPrevisionChoquetGap
 /-!
 # Axiom Verification (`CoherentPrevisionChoquetGap.Verify`)
 
-Audits every public theorem and lemma in the import closure of `CoherentPrevisionChoquetGap`
-(including all 13 theorems compared in `comparator.json`) via `#print axioms`.
+Audits every public theorem and lemma in the main `CoherentPrevisionChoquetGap` library
+(all 114 theorems: all 15 theorems compared in `comparator.json` plus 99 supporting theorems;
+`CoherentPrevisionChoquetGap.Sanity` is audited separately) via `#print axioms`.
 -/
 
 #print axioms CoherentPrevisionChoquetGap.bddAbove_tvHausdorff_set

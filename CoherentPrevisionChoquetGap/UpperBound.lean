@@ -20,8 +20,9 @@ for every credal set `M` on `Fin n` (`n ≥ 2`) and unit-range gamble `f : Fin n
 most `k ≥ 2` distinct values, together with its specialization `k = n`.
 
 The underlying scalar stopping curve `((k - 2) / (k - 1)) ^ (k - 1)` matches Hill and Kertz
-(1983) for optimal stopping of uniformly bounded random variables; the proof here is entirely
-algebraic via integer-exponent AM-GM and a uniform `max x (v i)` staircase decomposition.
+(1983) for optimal stopping of uniformly bounded random variables; the proof combines a uniform
+`max x (v i)` staircase decomposition with integer-exponent AM-GM (proved via
+`Real.add_one_le_exp`) and establishes the strict `1 / e` bound via `Real.add_one_lt_exp`.
 -/
 
 @[expose] public section

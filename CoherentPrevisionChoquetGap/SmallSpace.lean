@@ -19,8 +19,9 @@ Proves the small-space pure-event results:
    `f ∈ [0, 1]^n`, `naturalExtension M f - choquetIntegral (lowerProb M) f = 0`.
 2. `pure_event_gap_four_le_quarter`: for every credal set `M` on `Fin 4` and gamble
    `f ∈ [0, 1]^4`, `naturalExtension M f - choquetIntegral (lowerProb M) f ≤ 1 / 4`.
-3. `pure_event_gap_four_attained`: explicit 4-state credal set `M₄'` and gamble `f₄'` attaining
-   `naturalExtension M₄' f₄' - choquetIntegral (lowerProb M₄') f₄' = 1 / 4`.
+3. `pure_event_gap_four_attained` (existence-only comparison): existence of a 4-state credal
+   set `M` and unit-range gamble `f` attaining `naturalExtension M f - choquetIntegral (lowerProb M) f = 1 / 4`,
+   witnessed by the 2-vertex credal set `M₄'` and `fourMidGamble`.
 
 The 4-state upper bound uses a direct 3-step lexicographic minimization on the compact event
 core `eventCore M` for each of the two sub-triangles `b + c ≤ 1` and `b + c ≥ 1` of the sorted
@@ -70,8 +71,9 @@ lemma choquetIntegral_three_monotone {M : Set (Fin 3 → ℝ)} (hM : IsCredalSet
   rw [h1, h2]
   ring
 
-/-- On spaces of size `n ≤ 3`, every coherent lower probability is 2-monotone, so the pure-event
-natural extension coincides identically with the Choquet integral. -/
+/-- On spaces of size `n ≤ 3`, the pure-event natural extension coincides identically with the
+Choquet integral (proved directly for `n = 3` by constructing an explicit chain-marginal witness
+in `eventCore` after sorting `f`). -/
 theorem pure_event_gap_le_three_eq_zero {n : ℕ} (hn : n ≤ 3)
     (M : Set (Fin n → ℝ)) (hM : IsCredalSet M)
     (f : Fin n → ℝ) (hf : ∀ i, 0 ≤ f i ∧ f i ≤ 1) :
@@ -828,9 +830,9 @@ theorem pure_event_gap_four_le_quarter (M : Set (Fin 4 → ℝ)) (hM : IsCredalS
 
 /-! ### Explicit 4-state attainment of `1 / 4` -/
 
-/-- Four-state attainment: the 2-vertex credal set
-`M₄' = conv {(1/2, 0, 0, 1/2), (0, 1/2, 1/2, 0)}` and gamble `f₄' = (0, 1/2, 1/2, 1)`
-attain `naturalExtension M₄' f₄' - choquetIntegral (lowerProb M₄') f₄' = 1 / 4`. -/
+/-- Four-state attainment (existence-only comparison): there exist a credal set `M` on `Fin 4`
+and a unit gamble `f ∈ [0, 1]^4` attaining `naturalExtension M f - choquetIntegral (lowerProb M) f = 1 / 4`
+(proved here using `conv {(1/2, 0, 0, 1/2), (0, 1/2, 1/2, 0)}` and `fourMidGamble = (0, 1/2, 1/2, 1)`). -/
 theorem pure_event_gap_four_attained :
     ∃ (M : Set (Fin 4 → ℝ)) (f : Fin 4 → ℝ),
       IsCredalSet M ∧
