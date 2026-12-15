@@ -1,0 +1,1999 @@
+{
+  "status": "PASS",
+  "verify_file": "CoherentPrevisionChoquetGap/Verify.lean",
+  "print_axioms_statements": 114,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 62,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.choquetIntegral",
+      "snippet": "(fun a b => (b - a) * P (Finset.univ.filter fun i => b ≤ f i))",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 84,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.choquetIntegral_eq_sorted_perm_sum",
+      "snippet": "(f (σ k.succ) - f (σ k.castSucc)) *",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 124,
+      "kind": "division_operator",
+      "declaration": "CoherentPrevisionChoquetGap.credal_choquet_gap_le_exact",
+      "snippet": "(((n : ℝ) - 2) / ((n : ℝ) - 1)) ^ (n - 1) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 123,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.credal_choquet_gap_le_exact",
+      "snippet": "lowerPrevision M f - choquetIntegral (lowerProb M) f ≤",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 114,
+      "kind": "division_operator",
+      "declaration": "CoherentPrevisionChoquetGap.credal_choquet_gap_le_finite_range",
+      "snippet": "(((k : ℝ) - 2) / ((k : ℝ) - 1)) ^ (k - 1) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 113,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.credal_choquet_gap_le_finite_range",
+      "snippet": "lowerPrevision M f - choquetIntegral (lowerProb M) f ≤",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 171,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.exists_tight_of_no_transfer",
+      "snippet": "(fun k => q k + (if k = i then ε else 0) - (if k = j then ε else 0)) ∉ eventCore M) :",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 45,
+      "kind": "junk_value_api",
+      "declaration": "CoherentPrevisionChoquetGap.lowerPrevision",
+      "api": "sInf",
+      "snippet": "sInf ((fun p : Fin n → ℝ => ∑ i, p i * f i) '' M)",
+      "details": [
+        "sInf",
+        "InfSet.sInf"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 35,
+      "kind": "junk_value_api",
+      "declaration": "CoherentPrevisionChoquetGap.lowerProb",
+      "api": "sInf",
+      "snippet": "sInf ((fun p : Fin n → ℝ => ∑ i ∈ A, p i) '' M)",
+      "details": [
+        "sInf",
+        "InfSet.sInf"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 219,
+      "kind": "division_operator",
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_family_attains_exact",
+      "snippet": "((r : ℝ) / ((r : ℝ) + 1)) ^ (r + 1)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 218,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_family_attains_exact",
+      "snippet": "naturalExtension M f - choquetIntegral (lowerProb M) f =",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 190,
+      "kind": "division_operator",
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_gap_four_attained",
+      "snippet": "naturalExtension M f - choquetIntegral (lowerProb M) f = 1 / 4",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 190,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_gap_four_attained",
+      "snippet": "naturalExtension M f - choquetIntegral (lowerProb M) f = 1 / 4",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 180,
+      "kind": "division_operator",
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_gap_four_le_quarter",
+      "snippet": "naturalExtension M f - choquetIntegral (lowerProb M) f ≤ 1 / 4",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 180,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_gap_four_le_quarter",
+      "snippet": "naturalExtension M f - choquetIntegral (lowerProb M) f ≤ 1 / 4",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 162,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_gap_le_three_eq_zero",
+      "snippet": "naturalExtension M f - choquetIntegral (lowerProb M) f = 0",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 236,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_supremum_isLUB_and_unattained",
+      "snippet": "d = naturalExtension M f - choquetIntegral (lowerProb M) f}",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 224,
+      "kind": "division_operator",
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_supremum_tendsto_inv_e",
+      "snippet": "Filter.Tendsto (fun r : ℕ => ((r : ℝ) / ((r : ℝ) + 1)) ^ (r + 1))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 201,
+      "kind": "division_operator",
+      "declaration": "CoherentPrevisionChoquetGap.rational_cyclic_replication",
+      "snippet": "(f : Fin n → ℝ) (hf : ∀ i, f i = (c i : ℝ) / (d i : ℝ)) :",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 149,
+      "kind": "division_operator",
+      "declaration": "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment",
+      "snippet": "sInf ((fun p => tvDist p q) '' M) = (((n : ℝ) - 2) / ((n : ℝ) - 1)) ^ (n - 1) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 149,
+      "kind": "junk_value_api",
+      "declaration": "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment",
+      "api": "sInf",
+      "snippet": "sInf ((fun p => tvDist p q) '' M) = (((n : ℝ) - 2) / ((n : ℝ) - 1)) ^ (n - 1) ∧",
+      "details": [
+        "sInf",
+        "InfSet.sInf"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 149,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment",
+      "snippet": "sInf ((fun p => tvDist p q) '' M) = (((n : ℝ) - 2) / ((n : ℝ) - 1)) ^ (n - 1) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 67,
+      "kind": "division_operator",
+      "declaration": "CoherentPrevisionChoquetGap.tvDist",
+      "snippet": "(1 / 2 : ℝ) * ∑ i, |p i - q i|",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 67,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.tvDist",
+      "snippet": "(1 / 2 : ℝ) * ∑ i, |p i - q i|",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 72,
+      "kind": "junk_value_api",
+      "declaration": "CoherentPrevisionChoquetGap.tvHausdorffCore",
+      "api": "sSup",
+      "snippet": "sSup ((fun q => sInf ((fun p => tvDist p q) '' M)) '' eventCore M)",
+      "details": [
+        "sSup",
+        "sInf",
+        "InfSet.sInf",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 133,
+      "kind": "junk_value_api",
+      "declaration": "CoherentPrevisionChoquetGap.tvHausdorff_duality",
+      "api": "sSup",
+      "snippet": "sSup {d : ℝ | ∃ f : Fin n → ℝ, (∀ i, 0 ≤ f i ∧ f i ≤ 1) ∧",
+      "details": [
+        "sSup",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 134,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.tvHausdorff_duality",
+      "snippet": "d = lowerPrevision M f - naturalExtension M f} = tvHausdorffCore M",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 15,
+    "exact_lean_claims": 15,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 15,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "CoherentPrevisionChoquetGap",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "CoherentPrevisionChoquetGap/Sanity.lean",
+  "source_files": 10,
+  "sources_sha256": "bbf1ae6ef95ab3d4869f36163c64d95e36ad9fd863197bcb09c8ac387826be39",
+  "per_file_sha256": {
+    "CoherentPrevisionChoquetGap.lean": "9421563254652937c824d947c3cab8ae993f7a0851b8ba13c636421ef08e6a16",
+    "CoherentPrevisionChoquetGap/Attainment.lean": "fbe9b579897db119b7fdd07c428ba8c8964349cea36f1aa15ff0b5d6f5833638",
+    "CoherentPrevisionChoquetGap/Basic.lean": "ccc4d3d429bf5a8a39dda895b3af6596fa77b2ca08a1a82224d42ac47fa557ce",
+    "CoherentPrevisionChoquetGap/Defs.lean": "fad363c0b0447fa3aa792d892f8f10cde30d2bb3293d4cab7f8ccc2e013293ec",
+    "CoherentPrevisionChoquetGap/Duality.lean": "4bd7ea9b37ba7ec7e2015750a655104cd6bba0004afcda8183792e84eacf78d7",
+    "CoherentPrevisionChoquetGap/Replication.lean": "595242b9100fbabf863303c67966ff4013579aa158f4eee30c599782147d0df6",
+    "CoherentPrevisionChoquetGap/Sanity.lean": "ecea830572500933288d909e30ea3feb8dddd7a93189c9be6f095839e3088e43",
+    "CoherentPrevisionChoquetGap/SmallSpace.lean": "2a2706c0ec41ab076c7183654951b23d29b54a396c8c0d55a67df82031a413cf",
+    "CoherentPrevisionChoquetGap/UpperBound.lean": "50c4bf03ae1dfddbf456590f464924c8a4b8da17ea43e95ae5ae118d38379081",
+    "CoherentPrevisionChoquetGap/Verify.lean": "4b5d82e3bd3c44e8ca91e07d5f181f33d5971c924ff7ac7da2b5549072aaef8d"
+  },
+  "inputs_sha256": {
+    "CoherentPrevisionChoquetGap/Verify.lean": "4b5d82e3bd3c44e8ca91e07d5f181f33d5971c924ff7ac7da2b5549072aaef8d",
+    "CoherentPrevisionChoquetGap.lean": "9421563254652937c824d947c3cab8ae993f7a0851b8ba13c636421ef08e6a16",
+    "CoherentPrevisionChoquetGap/Attainment.lean": "fbe9b579897db119b7fdd07c428ba8c8964349cea36f1aa15ff0b5d6f5833638",
+    "CoherentPrevisionChoquetGap/Basic.lean": "ccc4d3d429bf5a8a39dda895b3af6596fa77b2ca08a1a82224d42ac47fa557ce",
+    "CoherentPrevisionChoquetGap/Defs.lean": "fad363c0b0447fa3aa792d892f8f10cde30d2bb3293d4cab7f8ccc2e013293ec",
+    "CoherentPrevisionChoquetGap/Duality.lean": "4bd7ea9b37ba7ec7e2015750a655104cd6bba0004afcda8183792e84eacf78d7",
+    "CoherentPrevisionChoquetGap/Replication.lean": "595242b9100fbabf863303c67966ff4013579aa158f4eee30c599782147d0df6",
+    "CoherentPrevisionChoquetGap/SmallSpace.lean": "2a2706c0ec41ab076c7183654951b23d29b54a396c8c0d55a67df82031a413cf",
+    "CoherentPrevisionChoquetGap/UpperBound.lean": "50c4bf03ae1dfddbf456590f464924c8a4b8da17ea43e95ae5ae118d38379081",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "3683f9f8cdd0d2a85f13968664361f754d1baab1f5086bb0f692b2f9ef6c85db"
+  },
+  "per_file_code_signatures": {
+    "CoherentPrevisionChoquetGap.lean": {
+      "code_sha256": "1b772256098c0236a94b53c83dd789d7a9684883cb9b160e446f2ac7708d8750",
+      "code_lines": 8,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoherentPrevisionChoquetGap/Attainment.lean": {
+      "code_sha256": "8b1ea3fd1fb8b18fcf9fe841e414802b9fb4ec9411f5fdfe7f3a9c1be392f295",
+      "code_lines": 530,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          431,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoherentPrevisionChoquetGap/Basic.lean": {
+      "code_sha256": "f76095232ece2a8d5e2292695253554aa8e463680f71433be396e2b8f0043071",
+      "code_lines": 795,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          69,
+          false,
+          "mod_doc"
+        ],
+        [
+          94,
+          false,
+          "mod_doc"
+        ],
+        [
+          250,
+          false,
+          "mod_doc"
+        ],
+        [
+          360,
+          false,
+          "mod_doc"
+        ],
+        [
+          373,
+          false,
+          "decl_doc"
+        ],
+        [
+          378,
+          false,
+          "decl_doc"
+        ],
+        [
+          383,
+          false,
+          "mod_doc"
+        ],
+        [
+          492,
+          false,
+          "mod_doc"
+        ],
+        [
+          584,
+          false,
+          "mod_doc"
+        ],
+        [
+          584,
+          false,
+          "decl_doc"
+        ],
+        [
+          748,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoherentPrevisionChoquetGap/Defs.lean": {
+      "code_sha256": "b2b0afb1007e39d8827f91ee1c329324b3a4b261210c08249bc26b23f8b89b52",
+      "code_lines": 31,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoherentPrevisionChoquetGap/Duality.lean": {
+      "code_sha256": "38eb514dce5c1ba435c99d2f2704416e6b9631484c7dc9d929862de67365efa0",
+      "code_lines": 245,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoherentPrevisionChoquetGap/Replication.lean": {
+      "code_sha256": "70b48ca28c33d18eabf73cf23400b65d763fcc2e96c604df06746c751b78d842",
+      "code_lines": 400,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          100,
+          false,
+          "mod_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          289,
+          false,
+          "mod_doc"
+        ],
+        [
+          289,
+          false,
+          "decl_doc"
+        ],
+        [
+          362,
+          false,
+          "decl_doc"
+        ],
+        [
+          373,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoherentPrevisionChoquetGap/Sanity.lean": {
+      "code_sha256": "a63625b91fb5cb683da969de0cb26fb81b8700ab9adb22036fbc8c9c9cd49318",
+      "code_lines": 199,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          25,
+          false,
+          "mod_doc"
+        ],
+        [
+          38,
+          false,
+          "mod_doc"
+        ],
+        [
+          51,
+          false,
+          "mod_doc"
+        ],
+        [
+          61,
+          false,
+          "mod_doc"
+        ],
+        [
+          70,
+          false,
+          "mod_doc"
+        ],
+        [
+          82,
+          false,
+          "mod_doc"
+        ],
+        [
+          104,
+          false,
+          "mod_doc"
+        ],
+        [
+          116,
+          false,
+          "mod_doc"
+        ],
+        [
+          125,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoherentPrevisionChoquetGap/SmallSpace.lean": {
+      "code_sha256": "d608ee2a17da1723d8c2c2394b5fe423f8a9cbfa3eb39eee962b6ff9b01d21a1",
+      "code_lines": 854,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          178,
+          false,
+          "mod_doc"
+        ],
+        [
+          233,
+          false,
+          "decl_doc"
+        ],
+        [
+          296,
+          false,
+          "decl_doc"
+        ],
+        [
+          321,
+          false,
+          "decl_doc"
+        ],
+        [
+          478,
+          false,
+          "decl_doc"
+        ],
+        [
+          662,
+          false,
+          "decl_doc"
+        ],
+        [
+          762,
+          false,
+          "mod_doc"
+        ],
+        [
+          762,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoherentPrevisionChoquetGap/UpperBound.lean": {
+      "code_sha256": "08c4202c061ad5302ee2bd6a1a37baa8cc3a23a85e562afd54e3c998382e6434",
+      "code_lines": 749,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          188,
+          false,
+          "mod_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          362,
+          false,
+          "mod_doc"
+        ],
+        [
+          421,
+          false,
+          "decl_doc"
+        ],
+        [
+          596,
+          false,
+          "mod_doc"
+        ],
+        [
+          596,
+          false,
+          "decl_doc"
+        ],
+        [
+          738,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoherentPrevisionChoquetGap/Verify.lean": {
+      "code_sha256": "9fca3e8f1485ef8c45b84a020239bf984a8bd047a6a532d2b07a8714f8c87dc0",
+      "code_lines": 116,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "3683f9f8cdd0d2a85f13968664361f754d1baab1f5086bb0f692b2f9ef6c85db",
+    "lakefile.toml": "5c5c5918ad93e8aec1ff2583abeba4cf83b18a64ce0cfe790075bbcbcd475848"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "CoherentPrevisionChoquetGap.Sanity.tvHausdorffCore_extremal_one_ne_zero",
+      "CoherentPrevisionChoquetGap.Sanity.simultaneous_event_core_attainment_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.credal_choquet_gap_le_finite_range_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_extremal_one_ne_lowerPrevision",
+      "CoherentPrevisionChoquetGap.Sanity.tvHausdorffCore_extremal_one",
+      "CoherentPrevisionChoquetGap.Sanity.not_isCredalSet_two_points",
+      "CoherentPrevisionChoquetGap.Sanity.not_isProbDist_bad_sum",
+      "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_additive_sanity",
+      "CoherentPrevisionChoquetGap.Sanity.choquet_le_naturalExtension_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.credal_choquet_gap_le_exact_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.pure_event_gap_le_three_eq_zero_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.tvDist_self_eq_zero",
+      "CoherentPrevisionChoquetGap.Sanity.naturalExtension_ne_lowerPrevision_extremal_one",
+      "CoherentPrevisionChoquetGap.Sanity.rational_cyclic_replication_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.lowerPrevision_extremal_one_ne_zero",
+      "CoherentPrevisionChoquetGap.Sanity.not_isCredalSet_empty",
+      "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_eq_sorted_perm_sum_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.pure_event_family_attains_exact_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.tvDist_point_masses_ne_zero",
+      "CoherentPrevisionChoquetGap.Sanity.eventCore_contains_off_chain_witness",
+      "CoherentPrevisionChoquetGap.Sanity.lowerPrevision_extremal_one",
+      "CoherentPrevisionChoquetGap.Sanity.not_mem_eventCore_violating_singleton",
+      "CoherentPrevisionChoquetGap.Sanity.isProbDist_uniform_two",
+      "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_extremal_one",
+      "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_ne_naturalExtension_four_witness",
+      "CoherentPrevisionChoquetGap.Sanity.not_isProbDist_neg_entry",
+      "CoherentPrevisionChoquetGap.Sanity.lowerProb_singleton_event",
+      "CoherentPrevisionChoquetGap.Sanity.naturalExtension_extremal_one",
+      "CoherentPrevisionChoquetGap.Sanity.tvDist_point_masses_eq_one",
+      "CoherentPrevisionChoquetGap.Sanity.lowerProb_extremal_three_ne_one",
+      "CoherentPrevisionChoquetGap.Sanity.exists_tight_of_no_transfer_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.isCredalSet_singleton_point",
+      "CoherentPrevisionChoquetGap.Sanity.tvHausdorff_duality_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.naturalExtension_le_lowerPrevision_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.isProbDist_point_zero",
+      "CoherentPrevisionChoquetGap.Sanity.pure_event_gap_four_le_quarter_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 12,
+    "positive_tests": 13,
+    "negative_tests": 11,
+    "errors": []
+  },
+  "declarations_verified": 114,
+  "axioms_stdout_sha256": "befd95b0a80a327631aafd422556368e6b55cd8d2647c395ee1d6ca60eae4894",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "CoherentPrevisionChoquetGap.bddAbove_tvHausdorff_set": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     BddAbove       (Set.image (fun q => Real.instInfSet.sInf (Set.image (fun p => CoherentPrevisionChoquetGap.tvDist p q) M))         (CoherentPrevisionChoquetGap.eventCore M))",
+      "CoherentPrevisionChoquetGap.card_mod_add_lt": "∀ {m c : Nat},   instLTNat.lt 0 m →     instLENat.le c m →       ∀ (s : Nat),         Eq (Finset.filter (fun j => instLTNat.lt (instHMod.hMod (instHAdd.hAdd j.val s) m) c) Finset.univ).card c",
+      "CoherentPrevisionChoquetGap.card_mod_add_lt_mul": "∀ {m c q : Nat},   instLTNat.lt 0 m →     instLENat.le c m →       ∀ (j : Nat),         Eq (Finset.filter (fun s => instLTNat.lt (instHMod.hMod (instHAdd.hAdd j s.val) m) c) Finset.univ).card           (instHMul.hMul q c)",
+      "CoherentPrevisionChoquetGap.choquetIntegral_add_const": "∀ {n : Nat},   instLTNat.lt 0 n →     ∀ (P : Finset (Fin n) → Real),       Eq (P Finset.univ) 1 →         ∀ (f : Fin n → Real) (c : Real),           Eq (CoherentPrevisionChoquetGap.choquetIntegral P fun i => instHAdd.hAdd (f i) c)             (instHAdd.hAdd (CoherentPrevisionChoquetGap.choquetIntegral P f) c)",
+      "CoherentPrevisionChoquetGap.choquetIntegral_additive": "∀ {n : Nat},   instLTNat.lt 0 n →     ∀ (p f : Fin n → Real),       Eq (CoherentPrevisionChoquetGap.choquetIntegral (fun A => A.sum fun i => p i) f)         (Finset.univ.sum fun i => instHMul.hMul (p i) (f i))",
+      "CoherentPrevisionChoquetGap.choquetIntegral_const": "∀ {n : Nat},   instLTNat.lt 0 n →     ∀ (P : Finset (Fin n) → Real) (c : Real),       Eq (CoherentPrevisionChoquetGap.choquetIntegral P fun x => c) (instHMul.hMul c (P Finset.univ))",
+      "CoherentPrevisionChoquetGap.choquetIntegral_eq_monotone_sum": "∀ {n : Nat} (hn : instLTNat.lt 0 n) (P : Finset (Fin n) → Real) (f : Fin n → Real),   Monotone f →     Eq (CoherentPrevisionChoquetGap.choquetIntegral P f)       (instHAdd.hAdd (instHMul.hMul (f ⟨0, hn⟩) (P Finset.univ))         (Finset.univ.sum fun k =>           instHMul.hMul (instHSub.hSub (f ⟨instHAdd.hAdd k.val 1, ⋯⟩) (f ⟨k.val, ⋯⟩))             (P (Finset.filter (fun i => Real.instLE.le (f ⟨instHAdd.hAdd k.val 1, ⋯⟩) (f i)) Finset.univ))))",
+      "CoherentPrevisionChoquetGap.choquetIntegral_eq_sorted_perm_sum": "∀ {m : Nat} (P : Finset (Fin (instHAdd.hAdd m 1)) → Real),   Eq (P Finset.univ) 1 →     ∀ (f : Fin (instHAdd.hAdd m 1) → Real) (σ : Equiv.Perm (Fin (instHAdd.hAdd m 1))),       Monotone (Function.comp f (EquivLike.toFunLike.coe σ)) →         Eq (CoherentPrevisionChoquetGap.choquetIntegral P f)           (instHAdd.hAdd (f (EquivLike.toFunLike.coe σ 0))             (Finset.univ.sum fun k =>               instHMul.hMul                 (instHSub.hSub (f (EquivLike.toFunLike.coe σ k.succ)) (f (EquivLike.toFunLike.coe σ k.castSucc)))                 (P (Finset.filter (fun i => Real.instLE.le (f (EquivLike.toFunLike.coe σ k.succ)) (f i)) Finset.univ))))",
+      "CoherentPrevisionChoquetGap.choquetIntegral_four_monotone": "∀ {M : Set (Fin 4 → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ {f : Fin 4 → Real},       Monotone f →         Eq (f 0) 0 →           Eq (f 3) 1 →             Eq (CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f)               (instHAdd.hAdd                 (instHAdd.hAdd                   (instHMul.hMul (f 1)                     (CoherentPrevisionChoquetGap.lowerProb M                       (Finset.instInsert.insert 1 (Finset.instInsert.insert 2 (Finset.instSingleton.singleton 3)))))                   (instHMul.hMul (instHSub.hSub (f 2) (f 1))                     (CoherentPrevisionChoquetGap.lowerProb M                       (Finset.instInsert.insert 2 (Finset.instSingleton.singleton 3)))))                 (instHMul.hMul (instHSub.hSub 1 (f 2))                   (CoherentPrevisionChoquetGap.lowerProb M (Finset.instSingleton.singleton 3))))",
+      "CoherentPrevisionChoquetGap.choquetIntegral_list_eq_fin_sum": "∀ {n : Nat} (P : Finset (Fin n) → Real) (f : Fin n → Real) (l : List Real) (m : Nat)   (hlen : Eq l.length (instHAdd.hAdd m 1)),   Eq (CoherentPrevisionChoquetGap.choquetListEval P f l)     (instHAdd.hAdd (instHMul.hMul (l.get ⟨0, ⋯⟩) (P Finset.univ))       (Finset.univ.sum fun j =>         instHMul.hMul (instHSub.hSub (l.get ⟨instHAdd.hAdd j.val 1, ⋯⟩) (l.get ⟨j.val, ⋯⟩))           (P (Finset.filter (fun i => Real.instLE.le (l.get ⟨instHAdd.hAdd j.val 1, ⋯⟩) (f i)) Finset.univ))))",
+      "CoherentPrevisionChoquetGap.choquetIntegral_mono_capacity": "∀ {n : Nat} {P₁ P₂ : Finset (Fin n) → Real} (f : Fin n → Real),   Eq (P₁ Finset.univ) (P₂ Finset.univ) →     (∀ (A : Finset (Fin n)), Real.instLE.le (P₁ A) (P₂ A)) →       Real.instLE.le (CoherentPrevisionChoquetGap.choquetIntegral P₁ f)         (CoherentPrevisionChoquetGap.choquetIntegral P₂ f)",
+      "CoherentPrevisionChoquetGap.choquetIntegral_normalized_compl": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ {f : Fin n → Real},       (∀ (i : Fin n), Real.instLE.le 0 (f i)) →         (∀ (i : Fin n), Real.instLE.le (f i) 1) →           (Exists fun i => Eq (f i) 0) →             (Exists fun i => Eq (f i) 1) →               let X := fun i => instHSub.hSub 1 (f i);               let l := (Finset.image X Finset.univ).sort fun x1 x2 => Real.instLE.le x1 x2;               Exists fun m =>                 Exists fun _hm =>                   Exists fun hlen =>                     have v := fun j => l.get ⟨j.val, ⋯⟩;                     And (StrictMono v)                       (And (Eq (v 0) 0)                         (And (Eq (v (Fin.last m)) 1)                           (And (Eq (instHAdd.hAdd m 1) (Finset.image f Finset.univ).card)                             (Eq                               (CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f)                               (instHSub.hSub 1                                 (Finset.univ.sum fun i =>                                   instHMul.hMul (instHSub.hSub (v i.succ) (v i.castSucc))                                     (Real.instSupSet.sSup                                       (Set.image                                         (fun p =>                                           (Finset.filter (fun ω => Real.instLE.le (v i.succ) (X ω)) Finset.univ).sum                                             fun ω => p ω)                                         M))))))))",
+      "CoherentPrevisionChoquetGap.choquetIntegral_permuteCredal": "∀ {n : Nat} (σ : Equiv.Perm (Fin n)) (M : Set (Fin n → Real)) (f : Fin n → Real),   Eq     (CoherentPrevisionChoquetGap.choquetIntegral       (CoherentPrevisionChoquetGap.lowerProb (CoherentPrevisionChoquetGap.permuteCredal σ M))       (Function.comp f (EquivLike.toFunLike.coe σ)))     (CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f)",
+      "CoherentPrevisionChoquetGap.choquetIntegral_smul_pos": "∀ {n : Nat},   instLTNat.lt 0 n →     ∀ (P : Finset (Fin n) → Real) (f : Fin n → Real) {α : Real},       Real.instLT.lt 0 α →         Eq (CoherentPrevisionChoquetGap.choquetIntegral P fun i => instHMul.hMul α (f i))           (instHMul.hMul α (CoherentPrevisionChoquetGap.choquetIntegral P f))",
+      "CoherentPrevisionChoquetGap.choquetIntegral_three_monotone": "∀ {M : Set (Fin 3 → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ {g : Fin 3 → Real},       Monotone g →         Eq (CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) g)           (instHAdd.hAdd             (instHAdd.hAdd (g 0)               (instHMul.hMul (instHSub.hSub (g 1) (g 0))                 (CoherentPrevisionChoquetGap.lowerProb M                   (Finset.instInsert.insert 1 (Finset.instSingleton.singleton 2)))))             (instHMul.hMul (instHSub.hSub (g 2) (g 1))               (CoherentPrevisionChoquetGap.lowerProb M (Finset.instSingleton.singleton 2))))",
+      "CoherentPrevisionChoquetGap.choquet_le_naturalExtension": "∀ {n : Nat} (M : Set (Fin n → Real)),   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (f : Fin n → Real),       (∀ (i : Fin n), And (Real.instLE.le 0 (f i)) (Real.instLE.le (f i) 1)) →         Real.instLE.le (CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f)           (CoherentPrevisionChoquetGap.naturalExtension M f)",
+      "CoherentPrevisionChoquetGap.choquet_le_naturalExtension_real": "∀ {n : Nat} (M : Set (Fin n → Real)),   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (f : Fin n → Real),       Real.instLE.le (CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f)         (CoherentPrevisionChoquetGap.naturalExtension M f)",
+      "CoherentPrevisionChoquetGap.compact_image_sInf_attained": "∀ {n : Nat} {M : Set (Fin n → Real)},   M.Nonempty →     IsCompact M →       ∀ {g : (Fin n → Real) → Real},         Continuous g →           Exists fun p => And (Set.instMembership.mem M p) (Eq (Real.instInfSet.sInf (Set.image g M)) (g p))",
+      "CoherentPrevisionChoquetGap.compact_image_sSup_attained": "∀ {n : Nat} {M : Set (Fin n → Real)},   M.Nonempty →     IsCompact M →       ∀ {g : (Fin n → Real) → Real},         Continuous g →           Exists fun p => And (Set.instMembership.mem M p) (Eq (Real.instSupSet.sSup (Set.image g M)) (g p))",
+      "CoherentPrevisionChoquetGap.continuous_eval_gamble": "∀ {n : Nat} (f : Fin n → Real), Continuous fun p => Finset.univ.sum fun i => instHMul.hMul (p i) (f i)",
+      "CoherentPrevisionChoquetGap.continuous_eval_sum": "∀ {n : Nat} (A : Finset (Fin n)), Continuous fun p => A.sum fun i => p i",
+      "CoherentPrevisionChoquetGap.continuous_tvDist_left": "∀ {n : Nat} (q : Fin n → Real), Continuous fun p => CoherentPrevisionChoquetGap.tvDist p q",
+      "CoherentPrevisionChoquetGap.convex_isProbDist": "∀ (n : Nat), Convex Real (Set.ofPred fun p => CoherentPrevisionChoquetGap.IsProbDist p)",
+      "CoherentPrevisionChoquetGap.credal_choquet_gap_le_exact": "∀ {n : Nat},   instLENat.le 2 n →     ∀ (M : Set (Fin n → Real)),       CoherentPrevisionChoquetGap.IsCredalSet M →         ∀ (f : Fin n → Real),           (∀ (i : Fin n), And (Real.instLE.le 0 (f i)) (Real.instLE.le (f i) 1)) →             And               (Real.instLE.le                 (instHSub.hSub (CoherentPrevisionChoquetGap.lowerPrevision M f)                   (CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f))                 (instHPow.hPow (instHDiv.hDiv (instHSub.hSub n.cast 2) (instHSub.hSub n.cast 1)) (instHSub.hSub n 1)))               (Real.instLT.lt                 (instHPow.hPow (instHDiv.hDiv (instHSub.hSub n.cast 2) (instHSub.hSub n.cast 1)) (instHSub.hSub n 1))                 (Real.exp (-1)))",
+      "CoherentPrevisionChoquetGap.credal_choquet_gap_le_finite_range": "∀ {n k : Nat},   instLENat.le 2 n →     instLENat.le 2 k →       ∀ (M : Set (Fin n → Real)),         CoherentPrevisionChoquetGap.IsCredalSet M →           ∀ (f : Fin n → Real),             (∀ (i : Fin n), And (Real.instLE.le 0 (f i)) (Real.instLE.le (f i) 1)) →               instLENat.le (Finset.image f Finset.univ).card k →                 And                   (Real.instLE.le                     (instHSub.hSub (CoherentPrevisionChoquetGap.lowerPrevision M f)                       (CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f))                     (instHPow.hPow (instHDiv.hDiv (instHSub.hSub k.cast 2) (instHSub.hSub k.cast 1))                       (instHSub.hSub k 1)))                   (Real.instLT.lt                     (instHPow.hPow (instHDiv.hDiv (instHSub.hSub k.cast 2) (instHSub.hSub k.cast 1))                       (instHSub.hSub k 1))                     (Real.exp (-1)))",
+      "CoherentPrevisionChoquetGap.eventCore_permuteCredal": "∀ {n : Nat} (σ : Equiv.Perm (Fin n)) (M : Set (Fin n → Real)),   Eq (CoherentPrevisionChoquetGap.eventCore (CoherentPrevisionChoquetGap.permuteCredal σ M))     (CoherentPrevisionChoquetGap.permuteCredal σ (CoherentPrevisionChoquetGap.eventCore M))",
+      "CoherentPrevisionChoquetGap.exists_core_witness_lower_triangle": "∀ {M : Set (Fin 4 → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     Exists fun q =>       And (Set.instMembership.mem (CoherentPrevisionChoquetGap.eventCore M) q)         (And (Eq (q 3) (CoherentPrevisionChoquetGap.lowerProb M (Finset.instSingleton.singleton 3)))           (And             (Eq (instHAdd.hAdd (q 2) (q 3))               (CoherentPrevisionChoquetGap.lowerProb M (Finset.instInsert.insert 2 (Finset.instSingleton.singleton 3))))             (Eq (Finset.univ.sum fun i => instHMul.hMul (q i) (CoherentPrevisionChoquetGap.fourMidGamble i))               (CoherentPrevisionChoquetGap.naturalExtension M CoherentPrevisionChoquetGap.fourMidGamble))))",
+      "CoherentPrevisionChoquetGap.exists_core_witness_upper_triangle": "∀ {M : Set (Fin 4 → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     Exists fun q =>       And (Set.instMembership.mem (CoherentPrevisionChoquetGap.eventCore M) q)         (And           (Eq (instHAdd.hAdd (instHAdd.hAdd (q 1) (q 2)) (q 3))             (CoherentPrevisionChoquetGap.lowerProb M               (Finset.instInsert.insert 1 (Finset.instInsert.insert 2 (Finset.instSingleton.singleton 3)))))           (And             (Eq (instHAdd.hAdd (q 2) (q 3))               (CoherentPrevisionChoquetGap.lowerProb M (Finset.instInsert.insert 2 (Finset.instSingleton.singleton 3))))             (Eq (Finset.univ.sum fun i => instHMul.hMul (q i) (CoherentPrevisionChoquetGap.fourMidGamble i))               (CoherentPrevisionChoquetGap.naturalExtension M CoherentPrevisionChoquetGap.fourMidGamble))))",
+      "CoherentPrevisionChoquetGap.exists_tight_of_no_transfer": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ {q : Fin n → Real},       Set.instMembership.mem (CoherentPrevisionChoquetGap.eventCore M) q →         ∀ {i j : Fin n},           Ne i j →             (∀ (ε : Real),                 Real.instLT.lt 0 ε →                   Not                     (Set.instMembership.mem (CoherentPrevisionChoquetGap.eventCore M) fun k =>                       instHSub.hSub (instHAdd.hAdd (q k) (ite (Eq k i) ε 0)) (ite (Eq k j) ε 0))) →               Exists fun A =>                 And (SetLike.instMembership.mem A j)                   (And (Not (SetLike.instMembership.mem A i))                     (Eq (A.sum fun k => q k) (CoherentPrevisionChoquetGap.lowerProb M A)))",
+      "CoherentPrevisionChoquetGap.extremalCoreWitness_expectation": "∀ {r : Nat},   instLENat.le 1 r →     Eq       (Finset.univ.sum fun i =>         instHMul.hMul (CoherentPrevisionChoquetGap.extremalCoreWitness r i)           (CoherentPrevisionChoquetGap.extremalGamble r i))       (instHSub.hSub (instHSub.hSub 1 (instHPow.hPow (CoherentPrevisionChoquetGap.extremalRatio r) r))         (instHPow.hPow (CoherentPrevisionChoquetGap.extremalRatio r) (instHAdd.hAdd r 1)))",
+      "CoherentPrevisionChoquetGap.extremalCoreWitness_mem_eventCore": "∀ {r : Nat},   instLENat.le 1 r →     Set.instMembership.mem (CoherentPrevisionChoquetGap.eventCore (CoherentPrevisionChoquetGap.extremalCredal r))       (CoherentPrevisionChoquetGap.extremalCoreWitness r)",
+      "CoherentPrevisionChoquetGap.extremalCoreWitness_prefix_sum": "∀ (r k : Nat),   instLENat.le k r →     Eq       ((Finset.filter (fun i => instLENat.le i.val k) Finset.univ).sum fun i =>         CoherentPrevisionChoquetGap.extremalCoreWitness r i)       (instHPow.hPow (CoherentPrevisionChoquetGap.extremalRatio r) (instHSub.hSub r k))",
+      "CoherentPrevisionChoquetGap.extremalCredal_lowerPrevision": "∀ {r : Nat},   instLENat.le 1 r →     Eq       (CoherentPrevisionChoquetGap.lowerPrevision (CoherentPrevisionChoquetGap.extremalCredal r)         (CoherentPrevisionChoquetGap.extremalGamble r))       (instHSub.hSub 1 (instHPow.hPow (CoherentPrevisionChoquetGap.extremalRatio r) r))",
+      "CoherentPrevisionChoquetGap.extremalGamble_unit": "∀ {r : Nat},   instLENat.le 1 r →     ∀ (i : Fin (instHAdd.hAdd r 2)),       And (Real.instLE.le 0 (CoherentPrevisionChoquetGap.extremalGamble r i))         (Real.instLE.le (CoherentPrevisionChoquetGap.extremalGamble r i) 1)",
+      "CoherentPrevisionChoquetGap.extremalRatio_lt_one": "∀ (r : Nat), Real.instLT.lt (CoherentPrevisionChoquetGap.extremalRatio r) 1",
+      "CoherentPrevisionChoquetGap.extremalRatio_pos": "∀ {r : Nat}, instLENat.le 1 r → Real.instLT.lt 0 (CoherentPrevisionChoquetGap.extremalRatio r)",
+      "CoherentPrevisionChoquetGap.extremalVertex_expectation": "∀ (r : Nat) (j : Fin (instHAdd.hAdd r 1)),   Eq     (Finset.univ.sum fun i =>       instHMul.hMul (CoherentPrevisionChoquetGap.extremalVertex r j i) (CoherentPrevisionChoquetGap.extremalGamble r i))     (instHSub.hSub 1 (instHPow.hPow (CoherentPrevisionChoquetGap.extremalRatio r) r))",
+      "CoherentPrevisionChoquetGap.extremal_exact_identities": "∀ {r : Nat},   instLENat.le 1 r →     And       (Eq         (instHSub.hSub           (CoherentPrevisionChoquetGap.lowerPrevision (CoherentPrevisionChoquetGap.extremalCredal r)             (CoherentPrevisionChoquetGap.extremalGamble r))           (CoherentPrevisionChoquetGap.choquetIntegral             (CoherentPrevisionChoquetGap.lowerProb (CoherentPrevisionChoquetGap.extremalCredal r))             (CoherentPrevisionChoquetGap.extremalGamble r)))         (instHPow.hPow (instHDiv.hDiv r.cast (instHAdd.hAdd r.cast 1)) (instHAdd.hAdd r 1)))       (And         (Eq           (instHSub.hSub             (CoherentPrevisionChoquetGap.lowerPrevision (CoherentPrevisionChoquetGap.extremalCredal r)               (CoherentPrevisionChoquetGap.extremalGamble r))             (CoherentPrevisionChoquetGap.naturalExtension (CoherentPrevisionChoquetGap.extremalCredal r)               (CoherentPrevisionChoquetGap.extremalGamble r)))           (instHPow.hPow (instHDiv.hDiv r.cast (instHAdd.hAdd r.cast 1)) (instHAdd.hAdd r 1)))         (Eq (CoherentPrevisionChoquetGap.tvHausdorffCore (CoherentPrevisionChoquetGap.extremalCredal r))           (instHPow.hPow (instHDiv.hDiv r.cast (instHAdd.hAdd r.cast 1)) (instHAdd.hAdd r 1))))",
+      "CoherentPrevisionChoquetGap.fin_vec_eq_sum_single": "∀ {n : Nat} (v : Fin n → Real), Eq v (Finset.univ.sum fun i => instHSMul.hSMul (v i) (Pi.single i 1))",
+      "CoherentPrevisionChoquetGap.fourMidGamble_gap_le_quarter": "∀ {M : Set (Fin 4 → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     Real.instLE.le       (instHSub.hSub (CoherentPrevisionChoquetGap.naturalExtension M CoherentPrevisionChoquetGap.fourMidGamble)         (CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M)           CoherentPrevisionChoquetGap.fourMidGamble))       (1 / 4)",
+      "CoherentPrevisionChoquetGap.hill_kertz_amgm": "∀ {r : Nat},   instLENat.le 1 r →     ∀ {x : Real},       Real.instLT.lt 0 x →         ∀ (ρ : Fin r → Real),           (∀ (j : Fin r), Real.instLT.lt 0 (ρ j)) →             Real.instLE.le x (Finset.univ.prod fun j => ρ j) →               Real.instLE.le (instHMul.hMul x (instHSub.hSub r.cast (Finset.univ.sum fun j => ρ j)))                 (instHPow.hPow (instHDiv.hDiv r.cast (instHAdd.hAdd r.cast 1)) (instHAdd.hAdd r 1))",
+      "CoherentPrevisionChoquetGap.hill_kertz_lt_inv_exp": "∀ {k : Nat},   instLENat.le 2 k →     Real.instLT.lt (instHPow.hPow (instHDiv.hDiv (instHSub.hSub k.cast 2) (instHSub.hSub k.cast 1)) (instHSub.hSub k 1))       (Real.exp (-1))",
+      "CoherentPrevisionChoquetGap.hill_kertz_mono": "∀ {k₁ k₂ : Nat},   instLENat.le 2 k₁ →     instLENat.le k₁ k₂ →       Real.instLE.le         (instHPow.hPow (instHDiv.hDiv (instHSub.hSub k₁.cast 2) (instHSub.hSub k₁.cast 1)) (instHSub.hSub k₁ 1))         (instHPow.hPow (instHDiv.hDiv (instHSub.hSub k₂.cast 2) (instHSub.hSub k₂.cast 1)) (instHSub.hSub k₂ 1))",
+      "CoherentPrevisionChoquetGap.hill_kertz_step_mono": "∀ (r : Nat),   Real.instLE.le (instHPow.hPow (instHDiv.hDiv r.cast (instHAdd.hAdd r.cast 1)) (instHAdd.hAdd r 1))     (instHPow.hPow (instHDiv.hDiv (instHAdd.hAdd r 1).cast (instHAdd.hAdd (instHAdd.hAdd r 1).cast 1))       (instHAdd.hAdd r 2))",
+      "CoherentPrevisionChoquetGap.isClosed_isProbDist": "∀ (n : Nat), IsClosed (Set.ofPred fun p => CoherentPrevisionChoquetGap.IsProbDist p)",
+      "CoherentPrevisionChoquetGap.isCompact_isProbDist": "∀ (n : Nat), IsCompact (Set.ofPred fun p => CoherentPrevisionChoquetGap.IsProbDist p)",
+      "CoherentPrevisionChoquetGap.isCredalSet_convexHull_range": "∀ {n m : Nat},   instLTNat.lt 0 m →     ∀ (v : Fin m → Fin n → Real),       (∀ (j : Fin m), CoherentPrevisionChoquetGap.IsProbDist (v j)) →         CoherentPrevisionChoquetGap.IsCredalSet           ((ClosureOperator.instFunLike (Set (Fin n → Real))).coe (convexHull Real) (Set.range v))",
+      "CoherentPrevisionChoquetGap.isCredalSet_eventCore": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     CoherentPrevisionChoquetGap.IsCredalSet (CoherentPrevisionChoquetGap.eventCore M)",
+      "CoherentPrevisionChoquetGap.isCredalSet_extremalCredal": "∀ {r : Nat}, instLENat.le 1 r → CoherentPrevisionChoquetGap.IsCredalSet (CoherentPrevisionChoquetGap.extremalCredal r)",
+      "CoherentPrevisionChoquetGap.isCredalSet_permuteCredal": "∀ {n : Nat} (σ : Equiv.Perm (Fin n)) {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     CoherentPrevisionChoquetGap.IsCredalSet (CoherentPrevisionChoquetGap.permuteCredal σ M)",
+      "CoherentPrevisionChoquetGap.isCredalSet_pos_dim": "∀ {n : Nat} {M : Set (Fin n → Real)}, CoherentPrevisionChoquetGap.IsCredalSet M → instLTNat.lt 0 n",
+      "CoherentPrevisionChoquetGap.isCredalSet_singleton": "∀ {n : Nat} {p : Fin n → Real},   CoherentPrevisionChoquetGap.IsProbDist p → CoherentPrevisionChoquetGap.IsCredalSet (Set.instSingletonSet.singleton p)",
+      "CoherentPrevisionChoquetGap.isProbDist_comp_equiv": "∀ {n : Nat} (σ : Equiv.Perm (Fin n)) {p : Fin n → Real},   CoherentPrevisionChoquetGap.IsProbDist p →     CoherentPrevisionChoquetGap.IsProbDist (Function.comp p (EquivLike.toFunLike.coe σ))",
+      "CoherentPrevisionChoquetGap.isProbDist_extremalCoreWitness": "∀ {r : Nat},   instLENat.le 1 r → CoherentPrevisionChoquetGap.IsProbDist (CoherentPrevisionChoquetGap.extremalCoreWitness r)",
+      "CoherentPrevisionChoquetGap.isProbDist_extremalVertex": "∀ {r : Nat},   instLENat.le 1 r →     ∀ (j : Fin (instHAdd.hAdd r 1)),       CoherentPrevisionChoquetGap.IsProbDist (CoherentPrevisionChoquetGap.extremalVertex r j)",
+      "CoherentPrevisionChoquetGap.isProbDist_le_one": "∀ {n : Nat} {p : Fin n → Real}, CoherentPrevisionChoquetGap.IsProbDist p → ∀ (i : Fin n), Real.instLE.le (p i) 1",
+      "CoherentPrevisionChoquetGap.isProbDist_pos_dim": "∀ {n : Nat} {p : Fin n → Real}, CoherentPrevisionChoquetGap.IsProbDist p → instLTNat.lt 0 n",
+      "CoherentPrevisionChoquetGap.isProbDist_sum_le_one": "∀ {n : Nat} {p : Fin n → Real},   CoherentPrevisionChoquetGap.IsProbDist p → ∀ (A : Finset (Fin n)), Real.instLE.le (A.sum fun i => p i) 1",
+      "CoherentPrevisionChoquetGap.isProbDist_sum_nonneg": "∀ {n : Nat} {p : Fin n → Real},   CoherentPrevisionChoquetGap.IsProbDist p → ∀ (A : Finset (Fin n)), Real.instLE.le 0 (A.sum fun i => p i)",
+      "CoherentPrevisionChoquetGap.le_lowerPrevision": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (f : Fin n → Real) {r : Real},       (∀ (p : Fin n → Real),           Set.instMembership.mem M p → Real.instLE.le r (Finset.univ.sum fun i => instHMul.hMul (p i) (f i))) →         Real.instLE.le r (CoherentPrevisionChoquetGap.lowerPrevision M f)",
+      "CoherentPrevisionChoquetGap.le_lowerProb": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (A : Finset (Fin n)) {r : Real},       (∀ (p : Fin n → Real), Set.instMembership.mem M p → Real.instLE.le r (A.sum fun i => p i)) →         Real.instLE.le r (CoherentPrevisionChoquetGap.lowerProb M A)",
+      "CoherentPrevisionChoquetGap.le_naturalExtension": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (f : Fin n → Real) {r : Real},       (∀ (q : Fin n → Real),           Set.instMembership.mem (CoherentPrevisionChoquetGap.eventCore M) q →             Real.instLE.le r (Finset.univ.sum fun i => instHMul.hMul (q i) (f i))) →         Real.instLE.le r (CoherentPrevisionChoquetGap.naturalExtension M f)",
+      "CoherentPrevisionChoquetGap.list_eq_of_perm_of_pairwise_le": "∀ {l₁ l₂ : List Real},   l₁.Perm l₂ →     List.Pairwise (fun x1 x2 => Real.instLE.le x1 x2) l₁ →       List.Pairwise (fun x1 x2 => Real.instLE.le x1 x2) l₂ → Eq l₁ l₂",
+      "CoherentPrevisionChoquetGap.list_zipWith_congr": "∀ {α : Type u_1} {β : Type u_2} {γ : Type u_3} {f g : α → β → γ},   (∀ (a : α) (b : β), Eq (f a b) (g a b)) →     ∀ (l₁ : List α) (l₂ : List β), Eq (List.zipWith f l₁ l₂) (List.zipWith g l₁ l₂)",
+      "CoherentPrevisionChoquetGap.list_zipWith_indicator_sum": "∀ (x v₀ : Real) (vs : List Real),   List.Pairwise (fun x1 x2 => Real.instLT.lt x1 x2) (List.cons v₀ vs) →     List.instMembership.mem (List.cons v₀ vs) x →       Eq         (instHAdd.hAdd v₀           (List.zipWith (fun a b => ite (Real.instLE.le b x) (instHSub.hSub b a) 0) (List.cons v₀ vs) vs).sum)         x",
+      "CoherentPrevisionChoquetGap.list_zipWith_sum_eq_fin_sum": "∀ (g : Real → Real → Real) (l : List Real),   Ne l List.nil →     Eq       (CoherentPrevisionChoquetGap.list_zipWith_sum_eq_fin_sum.match_1 (fun l => Real) l (fun _ => 0) fun v₀ vs =>         (List.zipWith g (List.cons v₀ vs) vs).sum)       (Finset.univ.sum fun i => g (l.get ⟨i.val, ⋯⟩) (l.get ⟨instHAdd.hAdd i.val 1, ⋯⟩))",
+      "CoherentPrevisionChoquetGap.lowerPrevision_add_const": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (f : Fin n → Real) (c : Real),       Eq (CoherentPrevisionChoquetGap.lowerPrevision M fun i => instHAdd.hAdd (f i) c)         (instHAdd.hAdd (CoherentPrevisionChoquetGap.lowerPrevision M f) c)",
+      "CoherentPrevisionChoquetGap.lowerPrevision_attained": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (f : Fin n → Real),       Exists fun p =>         And (Set.instMembership.mem M p)           (Eq (CoherentPrevisionChoquetGap.lowerPrevision M f) (Finset.univ.sum fun i => instHMul.hMul (p i) (f i)))",
+      "CoherentPrevisionChoquetGap.lowerPrevision_const": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (c : Real), Eq (CoherentPrevisionChoquetGap.lowerPrevision M fun x => c) c",
+      "CoherentPrevisionChoquetGap.lowerPrevision_le": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (f : Fin n → Real) {p : Fin n → Real},       Set.instMembership.mem M p →         Real.instLE.le (CoherentPrevisionChoquetGap.lowerPrevision M f)           (Finset.univ.sum fun i => instHMul.hMul (p i) (f i))",
+      "CoherentPrevisionChoquetGap.lowerPrevision_one_sub": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (f : Fin n → Real),       Eq (CoherentPrevisionChoquetGap.lowerPrevision M f)         (instHSub.hSub 1           (Real.instSupSet.sSup             (Set.image (fun p => Finset.univ.sum fun i => instHMul.hMul (p i) (instHSub.hSub 1 (f i))) M)))",
+      "CoherentPrevisionChoquetGap.lowerPrevision_permuteCredal": "∀ {n : Nat} (σ : Equiv.Perm (Fin n)) (M : Set (Fin n → Real)) (f : Fin n → Real),   Eq     (CoherentPrevisionChoquetGap.lowerPrevision (CoherentPrevisionChoquetGap.permuteCredal σ M)       (Function.comp f (EquivLike.toFunLike.coe σ)))     (CoherentPrevisionChoquetGap.lowerPrevision M f)",
+      "CoherentPrevisionChoquetGap.lowerPrevision_smul_nonneg": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (f : Fin n → Real) {α : Real},       Real.instLE.le 0 α →         Eq (CoherentPrevisionChoquetGap.lowerPrevision M fun i => instHMul.hMul α (f i))           (instHMul.hMul α (CoherentPrevisionChoquetGap.lowerPrevision M f))",
+      "CoherentPrevisionChoquetGap.lowerProb_attained": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (A : Finset (Fin n)),       Exists fun p =>         And (Set.instMembership.mem M p) (Eq (CoherentPrevisionChoquetGap.lowerProb M A) (A.sum fun i => p i))",
+      "CoherentPrevisionChoquetGap.lowerProb_compl": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (A : Finset (Fin n)),       Eq (CoherentPrevisionChoquetGap.lowerProb M (Finset.booleanAlgebra.compl A))         (instHSub.hSub 1 (Real.instSupSet.sSup (Set.image (fun p => A.sum fun i => p i) M)))",
+      "CoherentPrevisionChoquetGap.lowerProb_empty": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     Eq (CoherentPrevisionChoquetGap.lowerProb M Finset.instEmptyCollection.emptyCollection) 0",
+      "CoherentPrevisionChoquetGap.lowerProb_eventCore": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (A : Finset (Fin n)),       Eq (CoherentPrevisionChoquetGap.lowerProb (CoherentPrevisionChoquetGap.eventCore M) A)         (CoherentPrevisionChoquetGap.lowerProb M A)",
+      "CoherentPrevisionChoquetGap.lowerProb_le": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (A : Finset (Fin n)) {p : Fin n → Real},       Set.instMembership.mem M p → Real.instLE.le (CoherentPrevisionChoquetGap.lowerProb M A) (A.sum fun i => p i)",
+      "CoherentPrevisionChoquetGap.lowerProb_le_one": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (A : Finset (Fin n)), Real.instLE.le (CoherentPrevisionChoquetGap.lowerProb M A) 1",
+      "CoherentPrevisionChoquetGap.lowerProb_mono": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ {A B : Finset (Fin n)},       Finset.instPartialOrder.le A B →         Real.instLE.le (CoherentPrevisionChoquetGap.lowerProb M A) (CoherentPrevisionChoquetGap.lowerProb M B)",
+      "CoherentPrevisionChoquetGap.lowerProb_nonneg": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (A : Finset (Fin n)), Real.instLE.le 0 (CoherentPrevisionChoquetGap.lowerProb M A)",
+      "CoherentPrevisionChoquetGap.lowerProb_permuteCredal": "∀ {n : Nat} (σ : Equiv.Perm (Fin n)) (M : Set (Fin n → Real)) (A : Finset (Fin n)),   Eq (CoherentPrevisionChoquetGap.lowerProb (CoherentPrevisionChoquetGap.permuteCredal σ M) A)     (CoherentPrevisionChoquetGap.lowerProb M (Finset.map (Equiv.toEmbedding σ) A))",
+      "CoherentPrevisionChoquetGap.lowerProb_univ": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M → Eq (CoherentPrevisionChoquetGap.lowerProb M Finset.univ) 1",
+      "CoherentPrevisionChoquetGap.naturalExtension_attained": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (f : Fin n → Real),       Exists fun q =>         And (Set.instMembership.mem (CoherentPrevisionChoquetGap.eventCore M) q)           (Eq (CoherentPrevisionChoquetGap.naturalExtension M f) (Finset.univ.sum fun i => instHMul.hMul (q i) (f i)))",
+      "CoherentPrevisionChoquetGap.naturalExtension_le": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (f : Fin n → Real) {q : Fin n → Real},       Set.instMembership.mem (CoherentPrevisionChoquetGap.eventCore M) q →         Real.instLE.le (CoherentPrevisionChoquetGap.naturalExtension M f)           (Finset.univ.sum fun i => instHMul.hMul (q i) (f i))",
+      "CoherentPrevisionChoquetGap.naturalExtension_le_lowerPrevision": "∀ {n : Nat} (M : Set (Fin n → Real)),   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (f : Fin n → Real),       (∀ (i : Fin n), And (Real.instLE.le 0 (f i)) (Real.instLE.le (f i) 1)) →         Real.instLE.le (CoherentPrevisionChoquetGap.naturalExtension M f)           (CoherentPrevisionChoquetGap.lowerPrevision M f)",
+      "CoherentPrevisionChoquetGap.naturalExtension_le_lowerPrevision_real": "∀ {n : Nat} (M : Set (Fin n → Real)),   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (f : Fin n → Real),       Real.instLE.le (CoherentPrevisionChoquetGap.naturalExtension M f) (CoherentPrevisionChoquetGap.lowerPrevision M f)",
+      "CoherentPrevisionChoquetGap.naturalExtension_permuteCredal": "∀ {n : Nat} (σ : Equiv.Perm (Fin n)) (M : Set (Fin n → Real)) (f : Fin n → Real),   Eq     (CoherentPrevisionChoquetGap.naturalExtension (CoherentPrevisionChoquetGap.permuteCredal σ M)       (Function.comp f (EquivLike.toFunLike.coe σ)))     (CoherentPrevisionChoquetGap.naturalExtension M f)",
+      "CoherentPrevisionChoquetGap.one_sub_extremalRatio": "∀ (r : Nat),   Eq (instHSub.hSub 1 (CoherentPrevisionChoquetGap.extremalRatio r)) (instHDiv.hDiv 1 (instHAdd.hAdd r.cast 1))",
+      "CoherentPrevisionChoquetGap.prod_le_mean_pow": "∀ {m : Nat},   instLTNat.lt 0 m →     ∀ (a : Fin m → Real),       (∀ (i : Fin m), Real.instLE.le 0 (a i)) →         Real.instLE.le (Finset.univ.prod fun i => a i)           (instHPow.hPow (instHDiv.hDiv (Finset.univ.sum fun i => a i) m.cast) m)",
+      "CoherentPrevisionChoquetGap.prod_telescope_fin": "∀ {r : Nat} (w : Fin (instHAdd.hAdd r 1) → Real),   (∀ (i : Fin (instHAdd.hAdd r 1)), Ne (w i) 0) →     Eq (Finset.univ.prod fun j => instHDiv.hDiv (w j.castSucc) (w j.succ)) (instHDiv.hDiv (w 0) (w (Fin.last r)))",
+      "CoherentPrevisionChoquetGap.pure_event_family_attains_exact": "∀ {r : Nat},   instLENat.le 1 r →     Exists fun M =>       Exists fun f =>         And (CoherentPrevisionChoquetGap.IsCredalSet M)           (And             (∀ (i : Fin (instHAdd.hAdd 2 ((Finset.Icc 1 r).sum fun j => instHPow.hPow (instHAdd.hAdd r 1) j))),               And (Real.instLE.le 0 (f i)) (Real.instLE.le (f i) 1))             (Eq               (instHSub.hSub (CoherentPrevisionChoquetGap.naturalExtension M f)                 (CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f))               (instHPow.hPow (instHDiv.hDiv r.cast (instHAdd.hAdd r.cast 1)) (instHAdd.hAdd r 1))))",
+      "CoherentPrevisionChoquetGap.pure_event_gap_four_attained": "Exists fun M =>   Exists fun f =>     And (CoherentPrevisionChoquetGap.IsCredalSet M)       (And (∀ (i : Fin 4), And (Real.instLE.le 0 (f i)) (Real.instLE.le (f i) 1))         (Eq           (instHSub.hSub (CoherentPrevisionChoquetGap.naturalExtension M f)             (CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f))           (1 / 4)))",
+      "CoherentPrevisionChoquetGap.pure_event_gap_four_le_quarter": "∀ (M : Set (Fin 4 → Real)),   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (f : Fin 4 → Real),       (∀ (i : Fin 4), And (Real.instLE.le 0 (f i)) (Real.instLE.le (f i) 1)) →         Real.instLE.le           (instHSub.hSub (CoherentPrevisionChoquetGap.naturalExtension M f)             (CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f))           (1 / 4)",
+      "CoherentPrevisionChoquetGap.pure_event_gap_le_three_eq_zero": "∀ {n : Nat},   instLENat.le n 3 →     ∀ (M : Set (Fin n → Real)),       CoherentPrevisionChoquetGap.IsCredalSet M →         ∀ (f : Fin n → Real),           (∀ (i : Fin n), And (Real.instLE.le 0 (f i)) (Real.instLE.le (f i) 1)) →             Eq               (instHSub.hSub (CoherentPrevisionChoquetGap.naturalExtension M f)                 (CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f))               0",
+      "CoherentPrevisionChoquetGap.pure_event_supremum_isLUB_and_unattained": "have S :=   Set.ofPred fun d =>     Exists fun n =>       Exists fun M =>         Exists fun f =>           And (CoherentPrevisionChoquetGap.IsCredalSet M)             (And (∀ (i : Fin n), And (Real.instLE.le 0 (f i)) (Real.instLE.le (f i) 1))               (Eq d                 (instHSub.hSub (CoherentPrevisionChoquetGap.naturalExtension M f)                   (CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f)))); And (IsLUB S (Real.exp (-1))) (Not (Set.instMembership.mem S (Real.exp (-1))))",
+      "CoherentPrevisionChoquetGap.pure_event_supremum_tendsto_inv_e": "Filter.Tendsto (fun r => instHPow.hPow (instHDiv.hDiv r.cast (instHAdd.hAdd r.cast 1)) (instHAdd.hAdd r 1)) Filter.atTop   (nhds (Real.exp (-1)))",
+      "CoherentPrevisionChoquetGap.rational_cyclic_replication": "∀ {n : Nat} (M : Set (Fin n → Real)),   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (c d : Fin n → Nat),       (∀ (i : Fin n), instLTNat.lt 0 (d i)) →         (∀ (i : Fin n), instLENat.le (c i) (d i)) →           ∀ (f : Fin n → Real),             (∀ (i : Fin n), Eq (f i) (instHDiv.hDiv (c i).cast (d i).cast)) →               Exists fun M_lift =>                 Exists fun f_lift =>                   And (CoherentPrevisionChoquetGap.IsCredalSet M_lift)                     (And                       (∀ (ω : Fin (Finset.univ.sum fun i => d i)),                         And (Real.instLE.le 0 (f_lift ω)) (Real.instLE.le (f_lift ω) 1))                       (And                         (Eq                           (CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M_lift)                             f_lift)                           (CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f))                         (Eq (CoherentPrevisionChoquetGap.naturalExtension M_lift f_lift)                           (CoherentPrevisionChoquetGap.lowerPrevision M f))))",
+      "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment": "∀ {n : Nat},   instLENat.le 2 n →     Exists fun M =>       Exists fun f =>         Exists fun q =>           And (CoherentPrevisionChoquetGap.IsCredalSet M)             (And (∀ (i : Fin n), And (Real.instLE.le 0 (f i)) (Real.instLE.le (f i) 1))               (And (Set.instMembership.mem (CoherentPrevisionChoquetGap.eventCore M) q)                 (And                   (Eq (Finset.univ.sum fun i => instHMul.hMul (q i) (f i))                     (CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f))                   (And                     (Eq (Real.instInfSet.sInf (Set.image (fun p => CoherentPrevisionChoquetGap.tvDist p q) M))                       (instHPow.hPow (instHDiv.hDiv (instHSub.hSub n.cast 2) (instHSub.hSub n.cast 1))                         (instHSub.hSub n 1)))                     (And                       (Eq                         (instHSub.hSub (CoherentPrevisionChoquetGap.lowerPrevision M f)                           (CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f))                         (instHPow.hPow (instHDiv.hDiv (instHSub.hSub n.cast 2) (instHSub.hSub n.cast 1))                           (instHSub.hSub n 1)))                       (And                         (Eq                           (instHSub.hSub (CoherentPrevisionChoquetGap.lowerPrevision M f)                             (CoherentPrevisionChoquetGap.naturalExtension M f))                           (instHPow.hPow (instHDiv.hDiv (instHSub.hSub n.cast 2) (instHSub.hSub n.cast 1))                             (instHSub.hSub n 1)))                         (Eq (CoherentPrevisionChoquetGap.tvHausdorffCore M)                           (instHPow.hPow (instHDiv.hDiv (instHSub.hSub n.cast 2) (instHSub.hSub n.cast 1))                             (instHSub.hSub n 1)))))))))",
+      "CoherentPrevisionChoquetGap.sort_eq_of_strictMono_map": "∀ {s : Finset Real} {g : Real → Real},   StrictMono g →     Eq ((Finset.image g s).sort fun x1 x2 => Real.instLE.le x1 x2)       (List.map g (s.sort fun x1 x2 => Real.instLE.le x1 x2))",
+      "CoherentPrevisionChoquetGap.sort_image_nonempty": "∀ {n : Nat},   instLTNat.lt 0 n →     ∀ (f : Fin n → Real), Ne ((Finset.image f Finset.univ).sort fun x1 x2 => Real.instLE.le x1 x2) List.nil",
+      "CoherentPrevisionChoquetGap.sort_image_pairwise_lt": "∀ {n : Nat} (f : Fin n → Real),   List.Pairwise (fun x1 x2 => Real.instLT.lt x1 x2)     ((Finset.image f Finset.univ).sort fun x1 x2 => Real.instLE.le x1 x2)",
+      "CoherentPrevisionChoquetGap.sort_one_sub_eq": "∀ {s : Finset Real},   Eq ((Finset.image (fun x => instHSub.hSub 1 x) s).sort fun x1 x2 => Real.instLE.le x1 x2)     (List.map (fun x => instHSub.hSub 1 x) (s.sort fun x1 x2 => Real.instLE.le x1 x2)).reverse",
+      "CoherentPrevisionChoquetGap.staircase_gap_le": "∀ {m : Nat},   instLENat.le 1 m →     ∀ (v : Fin (instHAdd.hAdd m 1) → Real),       StrictMono v →         Eq (v 0) 0 →           Eq (v (Fin.last m)) 1 →             ∀ (x : Real),               Real.instLE.le 0 x →                 Real.instLE.le x 1 →                   ∀ (S : Fin m → Real),                     (∀ (i : Fin m), Real.instLE.le 0 (S i)) →                       (∀ (i : Fin m), Real.instLE.le (S i) 1) →                         (∀ (i : Fin m), Real.instLE.le (instHMul.hMul (v i.succ) (S i)) x) →                           Real.instLE.le                             (instHSub.hSub                               (Finset.univ.sum fun i => instHMul.hMul (instHSub.hSub (v i.succ) (v i.castSucc)) (S i))                               x)                             (instHPow.hPow (instHDiv.hDiv (instHSub.hSub m.cast 1) m.cast) m)",
+      "CoherentPrevisionChoquetGap.subset_eventCore": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M → Set.instLE.le M (CoherentPrevisionChoquetGap.eventCore M)",
+      "CoherentPrevisionChoquetGap.sum_sub_mul_le_tvDist": "∀ {n : Nat} {p q : Fin n → Real},   CoherentPrevisionChoquetGap.IsProbDist p →     CoherentPrevisionChoquetGap.IsProbDist q →       ∀ {f : Fin n → Real},         (∀ (i : Fin n), And (Real.instLE.le 0 (f i)) (Real.instLE.le (f i) 1)) →           Real.instLE.le (Finset.univ.sum fun i => instHMul.hMul (instHSub.hSub (p i) (q i)) (f i))             (CoherentPrevisionChoquetGap.tvDist p q)",
+      "CoherentPrevisionChoquetGap.sum_telescope_fin": "∀ {r : Nat} (g : Fin (instHAdd.hAdd r 1) → Real),   Eq (Finset.univ.sum fun j => instHSub.hSub (g j.succ) (g j.castSucc)) (instHSub.hSub (g (Fin.last r)) (g 0))",
+      "CoherentPrevisionChoquetGap.tvDist_le_one": "∀ {n : Nat} {p q : Fin n → Real},   CoherentPrevisionChoquetGap.IsProbDist p →     CoherentPrevisionChoquetGap.IsProbDist q → Real.instLE.le (CoherentPrevisionChoquetGap.tvDist p q) 1",
+      "CoherentPrevisionChoquetGap.tvDist_nonneg": "∀ {n : Nat} (p q : Fin n → Real), Real.instLE.le 0 (CoherentPrevisionChoquetGap.tvDist p q)",
+      "CoherentPrevisionChoquetGap.tvDist_sInf_attained": "∀ {n : Nat} {M : Set (Fin n → Real)},   CoherentPrevisionChoquetGap.IsCredalSet M →     ∀ (q : Fin n → Real),       Exists fun p =>         And (Set.instMembership.mem M p)           (Eq (Real.instInfSet.sInf (Set.image (fun p => CoherentPrevisionChoquetGap.tvDist p q) M))             (CoherentPrevisionChoquetGap.tvDist p q))",
+      "CoherentPrevisionChoquetGap.tvHausdorff_duality": "∀ {n : Nat} (M : Set (Fin n → Real)),   CoherentPrevisionChoquetGap.IsCredalSet M →     Eq       (Real.instSupSet.sSup         (Set.ofPred fun d =>           Exists fun f =>             And (∀ (i : Fin n), And (Real.instLE.le 0 (f i)) (Real.instLE.le (f i) 1))               (Eq d                 (instHSub.hSub (CoherentPrevisionChoquetGap.lowerPrevision M f)                   (CoherentPrevisionChoquetGap.naturalExtension M f)))))       (CoherentPrevisionChoquetGap.tvHausdorffCore M)",
+      "CoherentPrevisionChoquetGap.zipWith_sum_eq_zero_of_all_lt": "∀ {x : Real} (v₀ : Real) (vs : List Real),   (∀ (b : Real), List.instMembership.mem vs b → Real.instLT.lt x b) →     Eq (List.zipWith (fun a b => ite (Real.instLE.le b x) (instHSub.hSub b a) 0) (List.cons v₀ vs) vs).sum 0",
+      "CoherentPrevisionChoquetGap.zipWith_sum_le_of_pairwise_lt": "∀ {n : Nat} {P₁ P₂ : Finset (Fin n) → Real} (f : Fin n → Real),   (∀ (A : Finset (Fin n)), Real.instLE.le (P₁ A) (P₂ A)) →     ∀ (v₀ : Real) (vs : List Real),       List.Pairwise (fun x1 x2 => Real.instLT.lt x1 x2) (List.cons v₀ vs) →         Real.instLE.le           (List.zipWith               (fun a b =>                 instHMul.hMul (instHSub.hSub b a) (P₁ (Finset.filter (fun i => Real.instLE.le b (f i)) Finset.univ)))               (List.cons v₀ vs) vs).sum           (List.zipWith               (fun a b =>                 instHMul.hMul (instHSub.hSub b a) (P₂ (Finset.filter (fun i => Real.instLE.le b (f i)) Finset.univ)))               (List.cons v₀ vs) vs).sum",
+      "CoherentPrevisionChoquetGap.zipWith_sum_swap": "∀ {n : Nat} (p f : Fin n → Real) (l₁ l₂ : List Real),   Eq     (List.zipWith         (fun a b =>           instHMul.hMul (instHSub.hSub b a)             ((Finset.filter (fun i => Real.instLE.le b (f i)) Finset.univ).sum fun i => p i))         l₁ l₂).sum     (Finset.univ.sum fun i =>       instHMul.hMul (p i) (List.zipWith (fun a b => ite (Real.instLE.le b (f i)) (instHSub.hSub b a) 0) l₁ l₂).sum)"
+    },
+    "verify_axiom_queries_count": 114,
+    "trusted_definition_surface": [
+      "CoherentPrevisionChoquetGap.IsCredalSet (CoherentPrevisionChoquetGap.Defs)",
+      "CoherentPrevisionChoquetGap.IsProbDist (CoherentPrevisionChoquetGap.Defs)",
+      "CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.Defs)",
+      "CoherentPrevisionChoquetGap.choquetIntegral.match_1 (CoherentPrevisionChoquetGap.Defs)",
+      "CoherentPrevisionChoquetGap.choquetIntegral_eq_monotone_sum._proof_2 (CoherentPrevisionChoquetGap.Basic)",
+      "CoherentPrevisionChoquetGap.choquetIntegral_eq_monotone_sum._proof_4 (CoherentPrevisionChoquetGap.Basic)",
+      "CoherentPrevisionChoquetGap.choquetIntegral_list_eq_fin_sum._proof_2 (CoherentPrevisionChoquetGap.UpperBound)",
+      "CoherentPrevisionChoquetGap.choquetIntegral_list_eq_fin_sum._proof_4 (CoherentPrevisionChoquetGap.UpperBound)",
+      "CoherentPrevisionChoquetGap.choquetIntegral_list_eq_fin_sum._proof_6 (CoherentPrevisionChoquetGap.UpperBound)",
+      "CoherentPrevisionChoquetGap.choquetIntegral_normalized_compl._proof_2 (CoherentPrevisionChoquetGap.UpperBound)",
+      "CoherentPrevisionChoquetGap.choquetListEval (CoherentPrevisionChoquetGap.UpperBound)",
+      "CoherentPrevisionChoquetGap.eventCore (CoherentPrevisionChoquetGap.Defs)",
+      "CoherentPrevisionChoquetGap.extremalCoreWitness (CoherentPrevisionChoquetGap.Attainment)",
+      "CoherentPrevisionChoquetGap.extremalCredal (CoherentPrevisionChoquetGap.Attainment)",
+      "CoherentPrevisionChoquetGap.extremalGamble (CoherentPrevisionChoquetGap.Attainment)",
+      "CoherentPrevisionChoquetGap.extremalRatio (CoherentPrevisionChoquetGap.Attainment)",
+      "CoherentPrevisionChoquetGap.extremalVertex (CoherentPrevisionChoquetGap.Attainment)",
+      "CoherentPrevisionChoquetGap.fourMidGamble (CoherentPrevisionChoquetGap.SmallSpace)",
+      "CoherentPrevisionChoquetGap.fourMidGamble._proof_1 (CoherentPrevisionChoquetGap.SmallSpace)",
+      "CoherentPrevisionChoquetGap.list_zipWith_sum_eq_fin_sum._proof_4 (CoherentPrevisionChoquetGap.UpperBound)",
+      "CoherentPrevisionChoquetGap.list_zipWith_sum_eq_fin_sum._proof_6 (CoherentPrevisionChoquetGap.UpperBound)",
+      "CoherentPrevisionChoquetGap.list_zipWith_sum_eq_fin_sum.match_1 (CoherentPrevisionChoquetGap.UpperBound)",
+      "CoherentPrevisionChoquetGap.lowerPrevision (CoherentPrevisionChoquetGap.Defs)",
+      "CoherentPrevisionChoquetGap.lowerProb (CoherentPrevisionChoquetGap.Defs)",
+      "CoherentPrevisionChoquetGap.naturalExtension (CoherentPrevisionChoquetGap.Defs)",
+      "CoherentPrevisionChoquetGap.permuteCredal (CoherentPrevisionChoquetGap.Basic)",
+      "CoherentPrevisionChoquetGap.tvDist (CoherentPrevisionChoquetGap.Defs)",
+      "CoherentPrevisionChoquetGap.tvDist._proof_1 (CoherentPrevisionChoquetGap.Defs)",
+      "CoherentPrevisionChoquetGap.tvHausdorffCore (CoherentPrevisionChoquetGap.Defs)"
+    ],
+    "custom_definition_count": 29,
+    "spec_comparator_checked": 25,
+    "spec_comparator_theorems_checked": 15,
+    "spec_comparator_definitions_checked": 10,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "CoherentPrevisionChoquetGap.choquetIntegral_eq_sorted_perm_sum": "∀ {m : ℕ} (P : Finset (Fin (m + 1)) → ℝ), P Finset.univ = 1 → ∀ (f : Fin (m + 1) → ℝ) (σ : Equiv.Perm (Fin (m + 1))), Monotone (f ∘ ⇑σ) → CoherentPrevisionChoquetGap.choquetIntegral P f = f (σ 0) + ∑ k : Fin m, (f (σ k.succ) - f (σ k.castSucc)) * P {i : Fin (m + 1) | f (σ k.succ) ≤ f i}",
+      "CoherentPrevisionChoquetGap.choquet_le_naturalExtension": "∀ {n : ℕ} (M : Set (Fin n → ℝ)), CoherentPrevisionChoquetGap.IsCredalSet M → ∀ (f : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) → CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f ≤ CoherentPrevisionChoquetGap.naturalExtension M f",
+      "CoherentPrevisionChoquetGap.naturalExtension_le_lowerPrevision": "∀ {n : ℕ} (M : Set (Fin n → ℝ)), CoherentPrevisionChoquetGap.IsCredalSet M → ∀ (f : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) → CoherentPrevisionChoquetGap.naturalExtension M f ≤ CoherentPrevisionChoquetGap.lowerPrevision M f",
+      "CoherentPrevisionChoquetGap.credal_choquet_gap_le_finite_range": "∀ {n k : ℕ}, 2 ≤ n → 2 ≤ k → ∀ (M : Set (Fin n → ℝ)), CoherentPrevisionChoquetGap.IsCredalSet M → ∀ (f : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) → (Finset.image f Finset.univ).card ≤ k → CoherentPrevisionChoquetGap.lowerPrevision M f - CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f ≤ ((↑k - 2) / (↑k - 1)) ^ (k - 1) ∧ ((↑k - 2) / (↑k - 1)) ^ (k - 1) < Real.exp (-1)",
+      "CoherentPrevisionChoquetGap.credal_choquet_gap_le_exact": "∀ {n : ℕ}, 2 ≤ n → ∀ (M : Set (Fin n → ℝ)), CoherentPrevisionChoquetGap.IsCredalSet M → ∀ (f : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) → CoherentPrevisionChoquetGap.lowerPrevision M f - CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f ≤ ((↑n - 2) / (↑n - 1)) ^ (n - 1) ∧ ((↑n - 2) / (↑n - 1)) ^ (n - 1) < Real.exp (-1)",
+      "CoherentPrevisionChoquetGap.tvHausdorff_duality": "∀ {n : ℕ} (M : Set (Fin n → ℝ)), CoherentPrevisionChoquetGap.IsCredalSet M → sSup {d : ℝ | ∃ (f : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) ∧ d = CoherentPrevisionChoquetGap.lowerPrevision M f - CoherentPrevisionChoquetGap.naturalExtension M f} = CoherentPrevisionChoquetGap.tvHausdorffCore M",
+      "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment": "∀ {n : ℕ}, 2 ≤ n → ∃ (M : Set (Fin n → ℝ)) (f : Fin n → ℝ) (q : Fin n → ℝ), CoherentPrevisionChoquetGap.IsCredalSet M ∧ (∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) ∧ q ∈ CoherentPrevisionChoquetGap.eventCore M ∧ ∑ i : Fin n, q i * f i = CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f ∧ sInf ((fun (p : Fin n → ℝ) => CoherentPrevisionChoquetGap.tvDist p q) '' M) = ((↑n - 2) / (↑n - 1)) ^ (n - 1) ∧ CoherentPrevisionChoquetGap.lowerPrevision M f - CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f = ((↑n - 2) / (↑n - 1)) ^ (n - 1) ∧ CoherentPrevisionChoquetGap.lowerPrevision M f - CoherentPrevisionChoquetGap.naturalExtension M f = ((↑n - 2) / (↑n - 1)) ^ (n - 1) ∧ CoherentPrevisionChoquetGap.tvHausdorffCore M = ((↑n - 2) / (↑n - 1)) ^ (n - 1)",
+      "CoherentPrevisionChoquetGap.pure_event_gap_le_three_eq_zero": "∀ {n : ℕ}, n ≤ 3 → ∀ (M : Set (Fin n → ℝ)), CoherentPrevisionChoquetGap.IsCredalSet M → ∀ (f : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) → CoherentPrevisionChoquetGap.naturalExtension M f - CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f = 0",
+      "CoherentPrevisionChoquetGap.exists_tight_of_no_transfer": "∀ {n : ℕ} {M : Set (Fin n → ℝ)}, CoherentPrevisionChoquetGap.IsCredalSet M → ∀ {q : Fin n → ℝ}, q ∈ CoherentPrevisionChoquetGap.eventCore M → ∀ {i j : Fin n}, i ≠ j → (∀ (ε : ℝ), 0 < ε → (fun (k : Fin n) => (q k + if k = i then ε else 0) - if k = j then ε else 0) ∉ CoherentPrevisionChoquetGap.eventCore M) → ∃ (A : Finset (Fin n)), j ∈ A ∧ i ∉ A ∧ ∑ k ∈ A, q k = CoherentPrevisionChoquetGap.lowerProb M A",
+      "CoherentPrevisionChoquetGap.pure_event_gap_four_le_quarter": "∀ (M : Set (Fin 4 → ℝ)), CoherentPrevisionChoquetGap.IsCredalSet M → ∀ (f : Fin 4 → ℝ), (∀ (i : Fin 4), 0 ≤ f i ∧ f i ≤ 1) → CoherentPrevisionChoquetGap.naturalExtension M f - CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f ≤ 1 / 4",
+      "CoherentPrevisionChoquetGap.pure_event_gap_four_attained": "∃ (M : Set (Fin 4 → ℝ)) (f : Fin 4 → ℝ), CoherentPrevisionChoquetGap.IsCredalSet M ∧ (∀ (i : Fin 4), 0 ≤ f i ∧ f i ≤ 1) ∧ CoherentPrevisionChoquetGap.naturalExtension M f - CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f = 1 / 4",
+      "CoherentPrevisionChoquetGap.rational_cyclic_replication": "∀ {n : ℕ} (M : Set (Fin n → ℝ)), CoherentPrevisionChoquetGap.IsCredalSet M → ∀ (c d : Fin n → ℕ), (∀ (i : Fin n), 0 < d i) → (∀ (i : Fin n), c i ≤ d i) → ∀ (f : Fin n → ℝ), (∀ (i : Fin n), f i = ↑(c i) / ↑(d i)) → ∃ (M_lift : Set (Fin (∑ i : Fin n, d i) → ℝ)) (f_lift : Fin (∑ i : Fin n, d i) → ℝ), CoherentPrevisionChoquetGap.IsCredalSet M_lift ∧ (∀ (ω : Fin (∑ i : Fin n, d i)), 0 ≤ f_lift ω ∧ f_lift ω ≤ 1) ∧ CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M_lift) f_lift = CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f ∧ CoherentPrevisionChoquetGap.naturalExtension M_lift f_lift = CoherentPrevisionChoquetGap.lowerPrevision M f",
+      "CoherentPrevisionChoquetGap.pure_event_family_attains_exact": "∀ {r : ℕ}, 1 ≤ r → ∃ (M : Set (Fin (2 + ∑ j ∈ Finset.Icc 1 r, (r + 1) ^ j) → ℝ)) (f : Fin (2 + ∑ j ∈ Finset.Icc 1 r, (r + 1) ^ j) → ℝ), CoherentPrevisionChoquetGap.IsCredalSet M ∧ (∀ (i : Fin (2 + ∑ j ∈ Finset.Icc 1 r, (r + 1) ^ j)), 0 ≤ f i ∧ f i ≤ 1) ∧ CoherentPrevisionChoquetGap.naturalExtension M f - CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f = (↑r / (↑r + 1)) ^ (r + 1)",
+      "CoherentPrevisionChoquetGap.pure_event_supremum_tendsto_inv_e": "Filter.Tendsto (fun (r : ℕ) => (↑r / (↑r + 1)) ^ (r + 1)) Filter.atTop (nhds (Real.exp (-1)))",
+      "CoherentPrevisionChoquetGap.pure_event_supremum_isLUB_and_unattained": "have S := {d : ℝ | ∃ (n : ℕ) (M : Set (Fin n → ℝ)) (f : Fin n → ℝ), CoherentPrevisionChoquetGap.IsCredalSet M ∧ (∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) ∧ d = CoherentPrevisionChoquetGap.naturalExtension M f - CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f};\nIsLUB S (Real.exp (-1)) ∧ Real.exp (-1) ∉ S"
+    },
+    "statement_sha256": {
+      "CoherentPrevisionChoquetGap.choquetIntegral_eq_sorted_perm_sum": "0716f8f125f06af1a3ce557eb37ef17636f8540ce6d64b2d4fc3c225963c16a9",
+      "CoherentPrevisionChoquetGap.choquet_le_naturalExtension": "4330af726002c53ce6b2c712dc007abd7a3cc578780af13d508a5cfe8512b91f",
+      "CoherentPrevisionChoquetGap.naturalExtension_le_lowerPrevision": "78276172c5b40d34eafe866fbaace247d8cca117fb6fd478b2eed7144b05e6b2",
+      "CoherentPrevisionChoquetGap.credal_choquet_gap_le_finite_range": "847d32be56ef815462cb40151e28d1c92d3fa65d9ac9583e0a8879a21167d586",
+      "CoherentPrevisionChoquetGap.credal_choquet_gap_le_exact": "81e955bc0ba8e80fe64b05bbb201e161756309c261c8f1c68494e782c4c4e75a",
+      "CoherentPrevisionChoquetGap.tvHausdorff_duality": "98188a4d96de6c23711779f019fac29168b59df82a3b0b9c7ca853b6dc95f45d",
+      "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment": "4a443c424e5daa8ede83df7fc09ec660068c1427218a0c25e9472e87d436b23e",
+      "CoherentPrevisionChoquetGap.pure_event_gap_le_three_eq_zero": "03123099faa236f1c1568a44d01f8a11c81d22f7be744f5f8c9c905a733c72e3",
+      "CoherentPrevisionChoquetGap.exists_tight_of_no_transfer": "7f08c26d58984568f3b84e895fb901bae1200d87b53bc5a6c3573e48aefeb1ba",
+      "CoherentPrevisionChoquetGap.pure_event_gap_four_le_quarter": "45a896b65ef1e15878369231a1e8063ad67a49ddf8f0b48f6c2b58d6c102ce1b",
+      "CoherentPrevisionChoquetGap.pure_event_gap_four_attained": "dedea27ea2a9063873e3cbdd5c57f15849f611262215a6d9310481ef60aa921f",
+      "CoherentPrevisionChoquetGap.rational_cyclic_replication": "23c6f358b34288994493a87c9318422b5726d1d5cdf0867a1dc11f474f360a3b",
+      "CoherentPrevisionChoquetGap.pure_event_family_attains_exact": "f199844685de676a2a1a833ec8af886e233ef9429900e2127860c3aa9813e786",
+      "CoherentPrevisionChoquetGap.pure_event_supremum_tendsto_inv_e": "75afaf37f7e64bd5a8b42475197b6c82cf092f589753cef71ed383c0bac430b4",
+      "CoherentPrevisionChoquetGap.pure_event_supremum_isLUB_and_unattained": "cc90904a623401f41705c2b77abb8605afada6ed5936d3333e0049545322c760"
+    },
+    "binders": {
+      "CoherentPrevisionChoquetGap.choquetIntegral_eq_sorted_perm_sum": 6,
+      "CoherentPrevisionChoquetGap.choquet_le_naturalExtension": 5,
+      "CoherentPrevisionChoquetGap.naturalExtension_le_lowerPrevision": 5,
+      "CoherentPrevisionChoquetGap.credal_choquet_gap_le_finite_range": 9,
+      "CoherentPrevisionChoquetGap.credal_choquet_gap_le_exact": 6,
+      "CoherentPrevisionChoquetGap.tvHausdorff_duality": 3,
+      "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment": 2,
+      "CoherentPrevisionChoquetGap.pure_event_gap_le_three_eq_zero": 6,
+      "CoherentPrevisionChoquetGap.exists_tight_of_no_transfer": 9,
+      "CoherentPrevisionChoquetGap.pure_event_gap_four_le_quarter": 4,
+      "CoherentPrevisionChoquetGap.pure_event_gap_four_attained": 0,
+      "CoherentPrevisionChoquetGap.rational_cyclic_replication": 9,
+      "CoherentPrevisionChoquetGap.pure_event_family_attains_exact": 2,
+      "CoherentPrevisionChoquetGap.pure_event_supremum_tendsto_inv_e": 0,
+      "CoherentPrevisionChoquetGap.pure_event_supremum_isLUB_and_unattained": 0
+    },
+    "witness_coverage": {
+      "CoherentPrevisionChoquetGap.choquetIntegral_eq_sorted_perm_sum": "required",
+      "CoherentPrevisionChoquetGap.choquet_le_naturalExtension": "required",
+      "CoherentPrevisionChoquetGap.naturalExtension_le_lowerPrevision": "required",
+      "CoherentPrevisionChoquetGap.credal_choquet_gap_le_finite_range": "required",
+      "CoherentPrevisionChoquetGap.credal_choquet_gap_le_exact": "required",
+      "CoherentPrevisionChoquetGap.tvHausdorff_duality": "required",
+      "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment": "required",
+      "CoherentPrevisionChoquetGap.pure_event_gap_le_three_eq_zero": "required",
+      "CoherentPrevisionChoquetGap.exists_tight_of_no_transfer": "required",
+      "CoherentPrevisionChoquetGap.pure_event_gap_four_le_quarter": "required",
+      "CoherentPrevisionChoquetGap.pure_event_gap_four_attained": "inapplicable",
+      "CoherentPrevisionChoquetGap.rational_cyclic_replication": "required",
+      "CoherentPrevisionChoquetGap.pure_event_family_attains_exact": "required",
+      "CoherentPrevisionChoquetGap.pure_event_supremum_tendsto_inv_e": "inapplicable",
+      "CoherentPrevisionChoquetGap.pure_event_supremum_isLUB_and_unattained": "inapplicable"
+    },
+    "nonvacuity": {
+      "CoherentPrevisionChoquetGap.choquetIntegral_eq_sorted_perm_sum": "∃ (m : ℕ) (P : Finset (Fin (m + 1)) → ℝ) (_ : P Finset.univ = 1) (f : Fin (m + 1) → ℝ) (σ : Equiv.Perm (Fin (m + 1))) (_ : Monotone (f ∘ ⇑σ)), True",
+      "CoherentPrevisionChoquetGap.choquet_le_naturalExtension": "∃ (n : ℕ) (M : Set (Fin n → ℝ)) (_ : CoherentPrevisionChoquetGap.IsCredalSet M) (f : Fin n → ℝ) (_ : ∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1), True",
+      "CoherentPrevisionChoquetGap.naturalExtension_le_lowerPrevision": "∃ (n : ℕ) (M : Set (Fin n → ℝ)) (_ : CoherentPrevisionChoquetGap.IsCredalSet M) (f : Fin n → ℝ) (_ : ∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1), True",
+      "CoherentPrevisionChoquetGap.credal_choquet_gap_le_finite_range": "∃ (n : ℕ) (k : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ k) (M : Set (Fin n → ℝ)) (_ : CoherentPrevisionChoquetGap.IsCredalSet M) (f : Fin n → ℝ) (_ : ∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) (_ : (Finset.image f Finset.univ).card ≤ k), True",
+      "CoherentPrevisionChoquetGap.credal_choquet_gap_le_exact": "∃ (n : ℕ) (_ : 2 ≤ n) (M : Set (Fin n → ℝ)) (_ : CoherentPrevisionChoquetGap.IsCredalSet M) (f : Fin n → ℝ) (_ : ∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1), True",
+      "CoherentPrevisionChoquetGap.tvHausdorff_duality": "∃ (n : ℕ) (M : Set (Fin n → ℝ)) (_ : CoherentPrevisionChoquetGap.IsCredalSet M), True",
+      "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment": "∃ (n : ℕ) (_ : 2 ≤ n), True",
+      "CoherentPrevisionChoquetGap.pure_event_gap_le_three_eq_zero": "∃ (n : ℕ) (_ : n ≤ 3) (M : Set (Fin n → ℝ)) (_ : CoherentPrevisionChoquetGap.IsCredalSet M) (f : Fin n → ℝ) (_ : ∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1), True",
+      "CoherentPrevisionChoquetGap.exists_tight_of_no_transfer": "∃ (n : ℕ) (M : Set (Fin n → ℝ)) (_ : CoherentPrevisionChoquetGap.IsCredalSet M) (q : Fin n → ℝ) (_ : q ∈ CoherentPrevisionChoquetGap.eventCore M) (i : Fin n) (j : Fin n) (_ : i ≠ j) (_ : ∀ (ε : ℝ), 0 < ε → (fun (k : Fin n) => (q k + if k = i then ε else 0) - if k = j then ε else 0) ∉ CoherentPrevisionChoquetGap.eventCore M), True",
+      "CoherentPrevisionChoquetGap.pure_event_gap_four_le_quarter": "∃ (M : Set (Fin 4 → ℝ)) (_ : CoherentPrevisionChoquetGap.IsCredalSet M) (f : Fin 4 → ℝ) (_ : ∀ (i : Fin 4), 0 ≤ f i ∧ f i ≤ 1), True",
+      "CoherentPrevisionChoquetGap.pure_event_gap_four_attained": "True",
+      "CoherentPrevisionChoquetGap.rational_cyclic_replication": "∃ (n : ℕ) (M : Set (Fin n → ℝ)) (_ : CoherentPrevisionChoquetGap.IsCredalSet M) (c : Fin n → ℕ) (d : Fin n → ℕ) (_ : ∀ (i : Fin n), 0 < d i) (_ : ∀ (i : Fin n), c i ≤ d i) (f : Fin n → ℝ) (_ : ∀ (i : Fin n), f i = ↑(c i) / ↑(d i)), True",
+      "CoherentPrevisionChoquetGap.pure_event_family_attains_exact": "∃ (r : ℕ) (_ : 1 ≤ r), True",
+      "CoherentPrevisionChoquetGap.pure_event_supremum_tendsto_inv_e": "True",
+      "CoherentPrevisionChoquetGap.pure_event_supremum_isLUB_and_unattained": "True"
+    },
+    "witnesses": {
+      "CoherentPrevisionChoquetGap.choquetIntegral_eq_sorted_perm_sum": [
+        "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_eq_sorted_perm_sum_nonvacuous"
+      ],
+      "CoherentPrevisionChoquetGap.choquet_le_naturalExtension": [
+        "CoherentPrevisionChoquetGap.Sanity.choquet_le_naturalExtension_nonvacuous",
+        "CoherentPrevisionChoquetGap.Sanity.naturalExtension_le_lowerPrevision_nonvacuous"
+      ],
+      "CoherentPrevisionChoquetGap.credal_choquet_gap_le_exact": [
+        "CoherentPrevisionChoquetGap.Sanity.credal_choquet_gap_le_exact_nonvacuous"
+      ],
+      "CoherentPrevisionChoquetGap.credal_choquet_gap_le_finite_range": [
+        "CoherentPrevisionChoquetGap.Sanity.credal_choquet_gap_le_finite_range_nonvacuous"
+      ],
+      "CoherentPrevisionChoquetGap.exists_tight_of_no_transfer": [
+        "CoherentPrevisionChoquetGap.Sanity.exists_tight_of_no_transfer_nonvacuous"
+      ],
+      "CoherentPrevisionChoquetGap.naturalExtension_le_lowerPrevision": [
+        "CoherentPrevisionChoquetGap.Sanity.choquet_le_naturalExtension_nonvacuous",
+        "CoherentPrevisionChoquetGap.Sanity.naturalExtension_le_lowerPrevision_nonvacuous"
+      ],
+      "CoherentPrevisionChoquetGap.pure_event_family_attains_exact": [
+        "CoherentPrevisionChoquetGap.Sanity.pure_event_family_attains_exact_nonvacuous"
+      ],
+      "CoherentPrevisionChoquetGap.pure_event_gap_four_attained": [],
+      "CoherentPrevisionChoquetGap.pure_event_gap_four_le_quarter": [
+        "CoherentPrevisionChoquetGap.Sanity.pure_event_gap_four_le_quarter_nonvacuous"
+      ],
+      "CoherentPrevisionChoquetGap.pure_event_gap_le_three_eq_zero": [
+        "CoherentPrevisionChoquetGap.Sanity.pure_event_gap_le_three_eq_zero_nonvacuous"
+      ],
+      "CoherentPrevisionChoquetGap.pure_event_supremum_isLUB_and_unattained": [],
+      "CoherentPrevisionChoquetGap.pure_event_supremum_tendsto_inv_e": [],
+      "CoherentPrevisionChoquetGap.rational_cyclic_replication": [
+        "CoherentPrevisionChoquetGap.Sanity.rational_cyclic_replication_nonvacuous"
+      ],
+      "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment": [
+        "CoherentPrevisionChoquetGap.Sanity.simultaneous_event_core_attainment_nonvacuous"
+      ],
+      "CoherentPrevisionChoquetGap.tvHausdorff_duality": [
+        "CoherentPrevisionChoquetGap.Sanity.tvHausdorff_duality_nonvacuous"
+      ]
+    },
+    "surface": [
+      "CoherentPrevisionChoquetGap.choquetIntegral",
+      "CoherentPrevisionChoquetGap.naturalExtension",
+      "CoherentPrevisionChoquetGap.eventCore",
+      "CoherentPrevisionChoquetGap.lowerProb",
+      "CoherentPrevisionChoquetGap.IsProbDist",
+      "CoherentPrevisionChoquetGap.lowerPrevision",
+      "CoherentPrevisionChoquetGap.IsCredalSet",
+      "CoherentPrevisionChoquetGap.tvHausdorffCore",
+      "CoherentPrevisionChoquetGap.tvDist"
+    ],
+    "domain_model_surface": [
+      "CoherentPrevisionChoquetGap.choquetIntegral",
+      "CoherentPrevisionChoquetGap.naturalExtension",
+      "CoherentPrevisionChoquetGap.eventCore",
+      "CoherentPrevisionChoquetGap.lowerProb",
+      "CoherentPrevisionChoquetGap.IsProbDist",
+      "CoherentPrevisionChoquetGap.lowerPrevision",
+      "CoherentPrevisionChoquetGap.IsCredalSet",
+      "CoherentPrevisionChoquetGap.tvHausdorffCore",
+      "CoherentPrevisionChoquetGap.tvDist"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CoherentPrevisionChoquetGap.credal_choquet_gap_le_exact",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "CoherentPrevisionChoquetGap.credal_choquet_gap_le_exact",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CoherentPrevisionChoquetGap.credal_choquet_gap_le_finite_range",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "CoherentPrevisionChoquetGap.credal_choquet_gap_le_finite_range",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "CoherentPrevisionChoquetGap.lowerPrevision",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "CoherentPrevisionChoquetGap.lowerProb",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CoherentPrevisionChoquetGap.pure_event_family_attains_exact",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CoherentPrevisionChoquetGap.pure_event_gap_four_attained",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CoherentPrevisionChoquetGap.pure_event_gap_four_le_quarter",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CoherentPrevisionChoquetGap.pure_event_supremum_tendsto_inv_e",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CoherentPrevisionChoquetGap.rational_cyclic_replication",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CoherentPrevisionChoquetGap.tvDist",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "CoherentPrevisionChoquetGap.tvHausdorffCore",
+        "details": [
+          "InfSet.sInf",
+          "SupSet.sSup"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "CoherentPrevisionChoquetGap.tvHausdorff_duality",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.tvHausdorffCore",
+          "CoherentPrevisionChoquetGap.extremalCredal"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.tvHausdorffCore_extremal_one_ne_zero",
+        "statement": "CoherentPrevisionChoquetGap.tvHausdorffCore (CoherentPrevisionChoquetGap.extremalCredal 1) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "CoherentPrevisionChoquetGap.Sanity.simultaneous_event_core_attainment_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 2 ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.IsCredalSet"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.credal_choquet_gap_le_finite_range_nonvacuous",
+        "statement": "∃ (n : ℕ) (k : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ k) (M : Set (Fin n → ℝ)) (_ : CoherentPrevisionChoquetGap.IsCredalSet M) (f : Fin n → ℝ) (_ : ∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) (_ : (Finset.image f Finset.univ).card ≤ k), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.choquetIntegral",
+          "CoherentPrevisionChoquetGap.lowerProb",
+          "CoherentPrevisionChoquetGap.extremalCredal",
+          "CoherentPrevisionChoquetGap.extremalGamble",
+          "CoherentPrevisionChoquetGap.lowerPrevision"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_extremal_one_ne_lowerPrevision",
+        "statement": "CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb (CoherentPrevisionChoquetGap.extremalCredal 1)) (CoherentPrevisionChoquetGap.extremalGamble 1) ≠ CoherentPrevisionChoquetGap.lowerPrevision (CoherentPrevisionChoquetGap.extremalCredal 1) (CoherentPrevisionChoquetGap.extremalGamble 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.tvHausdorffCore",
+          "CoherentPrevisionChoquetGap.extremalCredal"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.tvHausdorffCore_extremal_one",
+        "statement": "CoherentPrevisionChoquetGap.tvHausdorffCore (CoherentPrevisionChoquetGap.extremalCredal 1) = 1 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.IsCredalSet"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.not_isCredalSet_two_points",
+        "statement": "¬CoherentPrevisionChoquetGap.IsCredalSet {![1, 0], ![0, 1]}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.IsProbDist"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.not_isProbDist_bad_sum",
+        "statement": "¬CoherentPrevisionChoquetGap.IsProbDist ![1 / 2, 1 / 3]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.choquetIntegral"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_additive_sanity",
+        "statement": "CoherentPrevisionChoquetGap.choquetIntegral (fun (A : Finset (Fin 2)) => ∑ i ∈ A, ![1 / 3, 2 / 3] i) ![0, 1] = 2 / 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.IsCredalSet"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.choquet_le_naturalExtension_nonvacuous",
+        "statement": "∃ (n : ℕ) (M : Set (Fin n → ℝ)) (_ : CoherentPrevisionChoquetGap.IsCredalSet M) (f : Fin n → ℝ) (_ : ∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.IsCredalSet"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.credal_choquet_gap_le_exact_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 2 ≤ n) (M : Set (Fin n → ℝ)) (_ : CoherentPrevisionChoquetGap.IsCredalSet M) (f : Fin n → ℝ) (_ : ∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.IsCredalSet"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.pure_event_gap_le_three_eq_zero_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : n ≤ 3) (M : Set (Fin n → ℝ)) (_ : CoherentPrevisionChoquetGap.IsCredalSet M) (f : Fin n → ℝ) (_ : ∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.tvDist"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.tvDist_self_eq_zero",
+        "statement": "∀ (p : Fin 2 → ℝ), CoherentPrevisionChoquetGap.tvDist p p = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.naturalExtension",
+          "CoherentPrevisionChoquetGap.extremalCredal",
+          "CoherentPrevisionChoquetGap.extremalGamble",
+          "CoherentPrevisionChoquetGap.lowerPrevision"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.naturalExtension_ne_lowerPrevision_extremal_one",
+        "statement": "CoherentPrevisionChoquetGap.naturalExtension (CoherentPrevisionChoquetGap.extremalCredal 1) (CoherentPrevisionChoquetGap.extremalGamble 1) ≠ CoherentPrevisionChoquetGap.lowerPrevision (CoherentPrevisionChoquetGap.extremalCredal 1) (CoherentPrevisionChoquetGap.extremalGamble 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.IsCredalSet"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.rational_cyclic_replication_nonvacuous",
+        "statement": "∃ (n : ℕ) (M : Set (Fin n → ℝ)) (_ : CoherentPrevisionChoquetGap.IsCredalSet M) (c : Fin n → ℕ) (d : Fin n → ℕ) (_ : ∀ (i : Fin n), 0 < d i) (_ : ∀ (i : Fin n), c i ≤ d i) (f : Fin n → ℝ) (_ : ∀ (i : Fin n), f i = ↑(c i) / ↑(d i)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.lowerPrevision",
+          "CoherentPrevisionChoquetGap.extremalCredal",
+          "CoherentPrevisionChoquetGap.extremalGamble"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.lowerPrevision_extremal_one_ne_zero",
+        "statement": "CoherentPrevisionChoquetGap.lowerPrevision (CoherentPrevisionChoquetGap.extremalCredal 1) (CoherentPrevisionChoquetGap.extremalGamble 1) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.IsCredalSet"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.not_isCredalSet_empty",
+        "statement": "¬CoherentPrevisionChoquetGap.IsCredalSet ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_eq_sorted_perm_sum_nonvacuous",
+        "statement": "∃ (m : ℕ) (P : Finset (Fin (m + 1)) → ℝ) (_ : P Finset.univ = 1) (f : Fin (m + 1) → ℝ) (σ : Equiv.Perm (Fin (m + 1))) (_ : Monotone (f ∘ ⇑σ)), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "CoherentPrevisionChoquetGap.Sanity.pure_event_family_attains_exact_nonvacuous",
+        "statement": "∃ (r : ℕ) (_ : 1 ≤ r), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.tvDist"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.tvDist_point_masses_ne_zero",
+        "statement": "CoherentPrevisionChoquetGap.tvDist ![1, 0] ![0, 1] ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.eventCore",
+          "CoherentPrevisionChoquetGap.extremalCredal",
+          "CoherentPrevisionChoquetGap.extremalCoreWitness"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.eventCore_contains_off_chain_witness",
+        "statement": "CoherentPrevisionChoquetGap.extremalCoreWitness 1 ∈ CoherentPrevisionChoquetGap.eventCore (CoherentPrevisionChoquetGap.extremalCredal 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.lowerPrevision",
+          "CoherentPrevisionChoquetGap.extremalCredal",
+          "CoherentPrevisionChoquetGap.extremalGamble"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.lowerPrevision_extremal_one",
+        "statement": "CoherentPrevisionChoquetGap.lowerPrevision (CoherentPrevisionChoquetGap.extremalCredal 1) (CoherentPrevisionChoquetGap.extremalGamble 1) = 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.eventCore"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.not_mem_eventCore_violating_singleton",
+        "statement": "![0, 1] ∉ CoherentPrevisionChoquetGap.eventCore {![1, 0]}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.IsProbDist"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.isProbDist_uniform_two",
+        "statement": "CoherentPrevisionChoquetGap.IsProbDist ![1 / 2, 1 / 2]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.choquetIntegral",
+          "CoherentPrevisionChoquetGap.lowerProb",
+          "CoherentPrevisionChoquetGap.extremalCredal",
+          "CoherentPrevisionChoquetGap.extremalGamble"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_extremal_one",
+        "statement": "CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb (CoherentPrevisionChoquetGap.extremalCredal 1)) (CoherentPrevisionChoquetGap.extremalGamble 1) = 1 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.IsCredalSet",
+          "CoherentPrevisionChoquetGap.choquetIntegral",
+          "CoherentPrevisionChoquetGap.lowerProb",
+          "CoherentPrevisionChoquetGap.naturalExtension"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_ne_naturalExtension_four_witness",
+        "statement": "∃ (M : Set (Fin 4 → ℝ)) (f : Fin 4 → ℝ), CoherentPrevisionChoquetGap.IsCredalSet M ∧ CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f ≠ CoherentPrevisionChoquetGap.naturalExtension M f"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.IsProbDist"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.not_isProbDist_neg_entry",
+        "statement": "¬CoherentPrevisionChoquetGap.IsProbDist ![-1, 2]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.lowerProb"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.lowerProb_singleton_event",
+        "statement": "CoherentPrevisionChoquetGap.lowerProb {![1 / 2, 1 / 2]} {0} = 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.naturalExtension",
+          "CoherentPrevisionChoquetGap.extremalCredal",
+          "CoherentPrevisionChoquetGap.extremalGamble"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.naturalExtension_extremal_one",
+        "statement": "CoherentPrevisionChoquetGap.naturalExtension (CoherentPrevisionChoquetGap.extremalCredal 1) (CoherentPrevisionChoquetGap.extremalGamble 1) = 1 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.tvDist"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.tvDist_point_masses_eq_one",
+        "statement": "CoherentPrevisionChoquetGap.tvDist ![1, 0] ![0, 1] = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.lowerProb",
+          "CoherentPrevisionChoquetGap.extremalCredal"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.lowerProb_extremal_three_ne_one",
+        "statement": "CoherentPrevisionChoquetGap.lowerProb (CoherentPrevisionChoquetGap.extremalCredal 1) {2} ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.IsCredalSet",
+          "CoherentPrevisionChoquetGap.eventCore"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.exists_tight_of_no_transfer_nonvacuous",
+        "statement": "∃ (n : ℕ) (M : Set (Fin n → ℝ)) (_ : CoherentPrevisionChoquetGap.IsCredalSet M) (q : Fin n → ℝ) (_ : q ∈ CoherentPrevisionChoquetGap.eventCore M) (i : Fin n) (j : Fin n) (_ : i ≠ j) (_ : ∀ (ε : ℝ), 0 < ε → (fun (k : Fin n) => (q k + if k = i then ε else 0) - if k = j then ε else 0) ∉ CoherentPrevisionChoquetGap.eventCore M), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.IsCredalSet"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.isCredalSet_singleton_point",
+        "statement": "CoherentPrevisionChoquetGap.IsCredalSet {![1, 0]}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.IsCredalSet"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.tvHausdorff_duality_nonvacuous",
+        "statement": "∃ (n : ℕ) (M : Set (Fin n → ℝ)) (_ : CoherentPrevisionChoquetGap.IsCredalSet M), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.IsCredalSet"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.naturalExtension_le_lowerPrevision_nonvacuous",
+        "statement": "∃ (n : ℕ) (M : Set (Fin n → ℝ)) (_ : CoherentPrevisionChoquetGap.IsCredalSet M) (f : Fin n → ℝ) (_ : ∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.IsProbDist"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.isProbDist_point_zero",
+        "statement": "CoherentPrevisionChoquetGap.IsProbDist ![1, 0]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CoherentPrevisionChoquetGap.IsCredalSet"
+        ],
+        "name": "CoherentPrevisionChoquetGap.Sanity.pure_event_gap_four_le_quarter_nonvacuous",
+        "statement": "∃ (M : Set (Fin 4 → ℝ)) (_ : CoherentPrevisionChoquetGap.IsCredalSet M) (f : Fin 4 → ℝ) (_ : ∀ (i : Fin 4), 0 ≤ f i ∧ f i ≤ 1), True"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_additive_sanity",
+        "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_extremal_one",
+        "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_ne_naturalExtension_four_witness",
+        "CoherentPrevisionChoquetGap.Sanity.eventCore_contains_off_chain_witness",
+        "CoherentPrevisionChoquetGap.Sanity.isCredalSet_singleton_point",
+        "CoherentPrevisionChoquetGap.Sanity.isProbDist_point_zero",
+        "CoherentPrevisionChoquetGap.Sanity.isProbDist_uniform_two",
+        "CoherentPrevisionChoquetGap.Sanity.lowerPrevision_extremal_one",
+        "CoherentPrevisionChoquetGap.Sanity.lowerProb_singleton_event",
+        "CoherentPrevisionChoquetGap.Sanity.naturalExtension_extremal_one",
+        "CoherentPrevisionChoquetGap.Sanity.tvDist_point_masses_eq_one",
+        "CoherentPrevisionChoquetGap.Sanity.tvDist_self_eq_zero",
+        "CoherentPrevisionChoquetGap.Sanity.tvHausdorffCore_extremal_one"
+      ],
+      "negative": [
+        "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_extremal_one_ne_lowerPrevision",
+        "CoherentPrevisionChoquetGap.Sanity.lowerPrevision_extremal_one_ne_zero",
+        "CoherentPrevisionChoquetGap.Sanity.lowerProb_extremal_three_ne_one",
+        "CoherentPrevisionChoquetGap.Sanity.naturalExtension_ne_lowerPrevision_extremal_one",
+        "CoherentPrevisionChoquetGap.Sanity.not_isCredalSet_empty",
+        "CoherentPrevisionChoquetGap.Sanity.not_isCredalSet_two_points",
+        "CoherentPrevisionChoquetGap.Sanity.not_isProbDist_bad_sum",
+        "CoherentPrevisionChoquetGap.Sanity.not_isProbDist_neg_entry",
+        "CoherentPrevisionChoquetGap.Sanity.not_mem_eventCore_violating_singleton",
+        "CoherentPrevisionChoquetGap.Sanity.tvDist_point_masses_ne_zero",
+        "CoherentPrevisionChoquetGap.Sanity.tvHausdorffCore_extremal_one_ne_zero"
+      ]
+    }
+  },
+  "reader_copy_rewrites": {
+    "lake-manifest.json": {
+      "source_sha256": "60fc603f17442e55b6a08b1f31e7b8ecd767dcb5fd95b6d20de67357910733d4",
+      "reader_sha256": "3683f9f8cdd0d2a85f13968664361f754d1baab1f5086bb0f692b2f9ef6c85db",
+      "reason": "manifest-name-sync"
+    }
+  }
+}

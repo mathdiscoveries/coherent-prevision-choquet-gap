@@ -1,0 +1,136 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Exact Finite-Space Bounds and the Pure-Event 1/e Law for Coherent Lower Previsions, Event Sufficiency, and Choquet Integration",
+  "description": "For a credal set M on n states with lower prevision \\underline{P}, the Choquet integral C and natural extension \\underline{E} of its lower probability satisfy C<=\\underline{E}<=\\underline{P} on gambles with values in [0,1]. For such gambles taking at most k>= 2 values on n>= 2 states, \\underline{P}-C<=((k-2)/(k-1))^{k-1}<1/e, Hill and Kertz's stop-rule curve, attained with k=n for every n>= 2. Adapting a duality of \u0160kulj and Hable, the supremum of \\underline{P}-\\underline{E} over f in [0,1]^n equals the total-variation Hausdorff distance from the event core to M. The pure-event gap \\underline{E}-C vanishes for n<= 3 (known from de Cooman, Troffaes and Miranda) and has maximum 1/4 at n=4. A cyclic replication lemma for gambles with rational values c_i/d_i (0<= c_i<= d_i, d_i>0) gives \\underline{E}-C=(r/(r+1))^{r+1} on 2+\\sum_{j=1}^r(r+1)^j states for every r>= 1, tending to 1/e, so the pure-event supremum over all finite spaces is 1/e, never attained. Nine main results and six supporting statements are checked in Lean 4. Companion page and archive: https://mathdiscoveries.org/results/coherent-prevision-choquet-gap",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "coherent lower prevision",
+    "credal set",
+    "natural extension",
+    "Choquet integral",
+    "total variation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/coherent-prevision-choquet-gap",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.jmaa.2008.05.071",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/0801.1962",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "http://www.sipta.org/isipta09/proceedings/papers/s039.pdf",
+      "relation": "references",
+      "resource_type": "publication-conferencepaper"
+    },
+    {
+      "identifier": "https://doi.org/10.1090/S0002-9947-1983-0697070-7",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s00184-011-0378-0",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.5802/aif.53",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/BF01753431",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/S0888-613X(96)00078-3",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/S0165-0114(02)00545-6",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s00199-007-0302-z",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1080/03081079.2012.697733",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s00199-013-0780-0",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1002/9781118762622",
+      "relation": "references",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.ijar.2018.07.004",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.3390/axioms9020043",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1142/S0218488525400112",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1602.08901",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1609.05661",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2201.10161",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2510.04769",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2603.27270",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "notes": "Generated and checked by AI systems directed by the author. Covers 9 of 9 main results, 12 of 12 abstract claims, and 15 of 18 tracked statements in pure-kernel Lean 4; three elementary lemmas have written proofs outside Lean. No human mathematician has yet refereed the proof."
+}

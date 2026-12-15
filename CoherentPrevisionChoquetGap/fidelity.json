@@ -1,0 +1,687 @@
+{
+  "schema_version": 2,
+  "target": "CoherentPrevisionChoquetGap",
+  "sources_sha256": "bbf1ae6ef95ab3d4869f36163c64d95e36ad9fd863197bcb09c8ac387826be39",
+  "external_hypotheses": [],
+  "open_problems": [],
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "discipline": "econ-finance",
+  "scope": {
+    "axiom_reports": 114,
+    "specification_definitions": 0,
+    "compared_theorems": 15,
+    "supporting": 99,
+    "note": "The reports cover 15 compared theorems (nine main and six supporting) plus 99 other theorems. The nine public definitions are audited separately. The YAML description says eight plus five despite its 15 listed names."
+  },
+  "domain_model_checks": [
+    {
+      "decl": "CoherentPrevisionChoquetGap.IsCredalSet",
+      "discipline": "econ-finance",
+      "canonical_reference": "P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, Chapman & Hall. M. C. M. Troffaes and G. de Cooman (2014), Lower Previsions, Wiley, doi:10.1002/9781118762622.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "M must be nonempty, compact, real convex and contained in the probability simplex. In finite dimension that simplex is compact, so closedness there is equivalent to compactness. The closed convex hull of any nonempty family of laws preserves every linear infimum. No finite list of vertices or full support is imposed."
+    },
+    {
+      "decl": "CoherentPrevisionChoquetGap.IsProbDist",
+      "discipline": "econ-finance",
+      "canonical_reference": "P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, Chapman & Hall. M. C. M. Troffaes and G. de Cooman (2014), Lower Previsions, Wiley, doi:10.1002/9781118762622.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Coordinatewise nonnegativity and total mass one give exactly the finite probability simplex. Each coordinate is then at most one. Zero coordinates are allowed. The empty sum excludes n = 0."
+    },
+    {
+      "decl": "CoherentPrevisionChoquetGap.choquetIntegral",
+      "discipline": "econ-finance",
+      "canonical_reference": "G. Choquet (1954), Theory of capacities, Annales de l’Institut Fourier 5, 131-295, doi:10.5802/aif.53. Z. Wang and G. J. Klir (1997), Choquet integrals and natural extensions of lower probabilities, IJAR 16, 137-147.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Sorting the image removes ties. Zipping the list with its tail gives consecutive level differences and the event at the upper endpoint. On each interval (a,b] between levels the upper section is {f ≥ b}. The term min(f)P(Ω) handles signed constants. For normalized capacities this is the finite Choquet formula. Arbitrary P uses the stated algebraic extension, with zero on an empty list. No general coherence of arbitrary P is claimed."
+    },
+    {
+      "decl": "CoherentPrevisionChoquetGap.eventCore",
+      "discipline": "econ-finance",
+      "canonical_reference": "P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, Chapman & Hall. M. C. M. Troffaes and G. de Cooman (2014), Lower Previsions, Wiley, doi:10.1002/9781118762622.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Every event is a Finset. The core K intersects the simplex with all halfspaces q(A) ≥ lowerProb M A. Complements also impose the conjugate upper bounds. M ⊆ K, so K is nonempty for credal M, compact and convex. Its event minima equal those of M by containment and domination. Enforcing only singleton bounds would change the model."
+    },
+    {
+      "decl": "CoherentPrevisionChoquetGap.lowerPrevision",
+      "discipline": "econ-finance",
+      "canonical_reference": "P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, Chapman & Hall. M. C. M. Troffaes and G. de Cooman (2014), Lower Previsions, Wiley, doi:10.1002/9781118762622.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "The infimum of p·f over M is attained by compactness. The lower envelope preserves constants, dominates min f, is positively homogeneous and is superadditive. This represents coherent lower expectations on the whole finite gamble space. The unit cube restricts the gap theorems only."
+    },
+    {
+      "decl": "CoherentPrevisionChoquetGap.lowerProb",
+      "discipline": "econ-finance",
+      "canonical_reference": "P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, Chapman & Hall. M. C. M. Troffaes and G. de Cooman (2014), Lower Previsions, Wiley, doi:10.1002/9781118762622.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "The event sum is the expectation of its indicator. Taking a separate minimum for each event gives a normalized monotone coherent lower probability. Different events may have different minimizers. Additivity and 2-monotonicity are not assumed."
+    },
+    {
+      "decl": "CoherentPrevisionChoquetGap.naturalExtension",
+      "discipline": "econ-finance",
+      "canonical_reference": "P. Walley (1991), Statistical Reasoning with Imprecise Probabilities, Chapman & Hall. M. C. M. Troffaes and G. de Cooman (2014), Lower Previsions, Wiley, doi:10.1002/9781118762622.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "The minimization is over K, the largest set of linear previsions compatible with the event assessments. Its envelope matches each indicator. Any coherent extension has representing laws in K, hence gives at least this value on every gamble. This verifies minimality and allows a strict loss relative to M."
+    },
+    {
+      "decl": "CoherentPrevisionChoquetGap.tvDist",
+      "discipline": "econ-finance",
+      "canonical_reference": "D. Škulj and R. Hable (2009), Coefficients of ergodicity for imprecise Markov chains, ISIPTA, Theorem 1. D. Škulj and R. Hable (2013), Coefficients of ergodicity for Markov chains with uncertain parameters, Metrika 76, 107-133, doi:10.1007/s00184-011-0378-0.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "The real factor 1/2 multiplies the full absolute coordinate sum, also in tvDist.eq_1. For laws the signed difference sums to zero, so its positive mass equals half its ℓ¹ norm and equals the maximal absolute event difference. Opposite point masses are distance one."
+    },
+    {
+      "decl": "CoherentPrevisionChoquetGap.tvHausdorffCore",
+      "discipline": "econ-finance",
+      "canonical_reference": "D. Škulj and R. Hable (2009), Coefficients of ergodicity for imprecise Markov chains, ISIPTA, Theorem 1. D. Škulj and R. Hable (2013), Coefficients of ergodicity for Markov chains with uncertain parameters, Metrika 76, 107-133, doi:10.1007/s00184-011-0378-0.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "For each q in K take the minimum TV to p in M, then the supremum over K. This is the directed excess from K to M. The reverse excess vanishes since M ⊆ K, so the symmetric Hausdorff metric agrees here. Maximizing over both laws would give a different quantity."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "claim_id": "C1",
+      "lean_theorem": "CoherentPrevisionChoquetGap.choquetIntegral_eq_sorted_perm_sum",
+      "is_main": false,
+      "informal_statement": "For every natural number `m`, every set function `P : Finset (Fin (m + 1)) -> R` with `P(univ) = 1`, every gamble `f : Fin (m + 1) -> R`, and every permutation `sigma` of `Fin (m + 1)` such that `f o sigma` is monotone nondecreasing, the canonical Choquet integral `choquetIntegral P f` equals `f(sigma(0)) + sum_{k=0}^{m-1} (f(sigma(k+1)) - f(sigma(k))) * P({i | f(i) >= f(sigma(k+1))})`.",
+      "lean_statement_sha256": "0716f8f125f06af1a3ce557eb37ef17636f8540ce6d64b2d4fc3c225963c16a9",
+      "nonvacuous_witness": "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_eq_sorted_perm_sum_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "id": "C2",
+      "claim_id": "C2",
+      "lean_theorem": "CoherentPrevisionChoquetGap.choquet_le_naturalExtension",
+      "is_main": false,
+      "informal_statement": "For every natural number `n`, every credal set `M` on `Fin n`, and every unit-range gamble `f : Fin n -> [0, 1]`, the Choquet integral `choquetIntegral (lowerProb M) f` is at most the event natural extension `naturalExtension M f`.",
+      "lean_statement_sha256": "4330af726002c53ce6b2c712dc007abd7a3cc578780af13d508a5cfe8512b91f",
+      "nonvacuous_witness": "CoherentPrevisionChoquetGap.Sanity.choquet_le_naturalExtension_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "id": "C3",
+      "claim_id": "C3",
+      "lean_theorem": "CoherentPrevisionChoquetGap.naturalExtension_le_lowerPrevision",
+      "is_main": false,
+      "informal_statement": "For every natural number `n`, every credal set `M` on `Fin n`, and every unit-range gamble `f : Fin n -> [0, 1]`, the event natural extension `naturalExtension M f` is at most the coherent lower prevision `lowerPrevision M f`.",
+      "lean_statement_sha256": "78276172c5b40d34eafe866fbaace247d8cca117fb6fd478b2eed7144b05e6b2",
+      "nonvacuous_witness": "CoherentPrevisionChoquetGap.Sanity.naturalExtension_le_lowerPrevision_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "id": "C4",
+      "claim_id": "C4",
+      "lean_theorem": "CoherentPrevisionChoquetGap.credal_choquet_gap_le_finite_range",
+      "is_main": true,
+      "informal_statement": "For all integers `n >= 2` and `k >= 2`, every credal set `M` on `Fin n`, and every unit-range gamble `f : Fin n -> [0, 1]` taking at most `k` distinct values, `lowerPrevision M f - choquetIntegral (lowerProb M) f <= ((k - 2) / (k - 1)) ^ (k - 1) < exp(-1)`. (The scalar upper curve `((k - 2) / (k - 1)) ^ (k - 1)` matches the optimal stopping curve of Hill and Kertz, 1983.)",
+      "lean_statement_sha256": "847d32be56ef815462cb40151e28d1c92d3fa65d9ac9583e0a8879a21167d586",
+      "nonvacuous_witness": "CoherentPrevisionChoquetGap.Sanity.credal_choquet_gap_le_finite_range_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "id": "C5",
+      "claim_id": "C5",
+      "lean_theorem": "CoherentPrevisionChoquetGap.credal_choquet_gap_le_exact",
+      "is_main": false,
+      "informal_statement": "For every integer `n >= 2`, every credal set `M` on `Fin n`, and every unit-range gamble `f : Fin n -> [0, 1]`, `lowerPrevision M f - choquetIntegral (lowerProb M) f <= ((n - 2) / (n - 1)) ^ (n - 1) < exp(-1)`.",
+      "lean_statement_sha256": "81e955bc0ba8e80fe64b05bbb201e161756309c261c8f1c68494e782c4c4e75a",
+      "nonvacuous_witness": "CoherentPrevisionChoquetGap.Sanity.credal_choquet_gap_le_exact_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "id": "C6",
+      "claim_id": "C6",
+      "lean_theorem": "CoherentPrevisionChoquetGap.tvHausdorff_duality",
+      "is_main": true,
+      "informal_statement": "For every natural number `n` and every credal set `M` on `Fin n`, the supremum over unit-range gambles `f : Fin n -> [0, 1]` of `lowerPrevision M f - naturalExtension M f` equals the directed total-variation Hausdorff distance `tvHausdorffCore M` from `eventCore M` to `M`. (This adapts the total-variation Hausdorff metric identity of Skulj and Hable 2009, Theorem 1 / 2013, who attribute a similar statement to R. Hable's 2009 thesis, to `eventCore M` and `[0, 1]^n`.)",
+      "lean_statement_sha256": "98188a4d96de6c23711779f019fac29168b59df82a3b0b9c7ca853b6dc95f45d",
+      "nonvacuous_witness": "CoherentPrevisionChoquetGap.Sanity.tvHausdorff_duality_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "id": "C7",
+      "claim_id": "C7",
+      "lean_theorem": "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment",
+      "is_main": true,
+      "informal_statement": "For every integer `n >= 2`, there exist a credal set `M` on `Fin n`, a unit-range gamble `f : Fin n -> [0, 1]`, and a distribution `q` in `eventCore M` such that `sum_i q i * f i = choquetIntegral (lowerProb M) f` and all four quantities `inf_{p in M} tvDist p q`, `lowerPrevision M f - choquetIntegral (lowerProb M) f`, `lowerPrevision M f - naturalExtension M f`, and `tvHausdorffCore M` simultaneously equal `((n - 2) / (n - 1)) ^ (n - 1)`.",
+      "lean_statement_sha256": "4a443c424e5daa8ede83df7fc09ec660068c1427218a0c25e9472e87d436b23e",
+      "nonvacuous_witness": "CoherentPrevisionChoquetGap.Sanity.simultaneous_event_core_attainment_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "id": "C8",
+      "claim_id": "C8",
+      "lean_theorem": "CoherentPrevisionChoquetGap.pure_event_gap_le_three_eq_zero",
+      "is_main": true,
+      "informal_statement": "For every natural number `n <= 3`, every credal set `M` on `Fin n`, and every unit-range gamble `f : Fin n -> [0, 1]`, the pure-event natural-extension-minus-Choquet gap satisfies `naturalExtension M f - choquetIntegral (lowerProb M) f = 0`.",
+      "lean_statement_sha256": "03123099faa236f1c1568a44d01f8a11c81d22f7be744f5f8c9c905a733c72e3",
+      "nonvacuous_witness": "CoherentPrevisionChoquetGap.Sanity.pure_event_gap_le_three_eq_zero_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "id": "C9",
+      "claim_id": "C9",
+      "lean_theorem": "CoherentPrevisionChoquetGap.pure_event_gap_four_le_quarter",
+      "is_main": true,
+      "informal_statement": "For every credal set `M` on `Fin 4` and every unit-range gamble `f : Fin 4 -> [0, 1]`, `naturalExtension M f - choquetIntegral (lowerProb M) f <= 1 / 4`.",
+      "lean_statement_sha256": "45a896b65ef1e15878369231a1e8063ad67a49ddf8f0b48f6c2b58d6c102ce1b",
+      "nonvacuous_witness": "CoherentPrevisionChoquetGap.Sanity.pure_event_gap_four_le_quarter_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "id": "C10",
+      "claim_id": "C10",
+      "lean_theorem": "CoherentPrevisionChoquetGap.pure_event_gap_four_attained",
+      "is_main": true,
+      "informal_statement": "There exist a credal set `M` on `Fin 4` and a unit-range gamble `f : Fin 4 -> [0, 1]` such that `naturalExtension M f - choquetIntegral (lowerProb M) f = 1 / 4`.",
+      "lean_statement_sha256": "dedea27ea2a9063873e3cbdd5c57f15849f611262215a6d9310481ef60aa921f",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "id": "C11",
+      "claim_id": "C11",
+      "lean_theorem": "CoherentPrevisionChoquetGap.rational_cyclic_replication",
+      "is_main": true,
+      "informal_statement": "For every natural number `n`, every credal set `M` on `Fin n`, every pair of natural-number vectors `c, d : Fin n -> N` with `0 < d i` and `c i <= d i` for all `i`, and every gamble `f : Fin n -> R` satisfying `f i = c i / d i` for all `i`, there exist a credal set `M_lift` and a unit-range gamble `f_lift` on `Fin (sum_i d i)` such that `choquetIntegral (lowerProb M_lift) f_lift = choquetIntegral (lowerProb M) f` and `naturalExtension M_lift f_lift = lowerPrevision M f`.",
+      "lean_statement_sha256": "23c6f358b34288994493a87c9318422b5726d1d5cdf0867a1dc11f474f360a3b",
+      "nonvacuous_witness": "CoherentPrevisionChoquetGap.Sanity.rational_cyclic_replication_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "id": "C12",
+      "claim_id": "C12",
+      "lean_theorem": "CoherentPrevisionChoquetGap.pure_event_family_attains_exact",
+      "is_main": true,
+      "informal_statement": "For every integer `r >= 1`, there exist a credal set `M` and a unit-range gamble `f` on `Fin (2 + sum_{j=1}^r (r + 1)^j)` such that `naturalExtension M f - choquetIntegral (lowerProb M) f = (r / (r + 1)) ^ (r + 1)`.",
+      "lean_statement_sha256": "f199844685de676a2a1a833ec8af886e233ef9429900e2127860c3aa9813e786",
+      "nonvacuous_witness": "CoherentPrevisionChoquetGap.Sanity.pure_event_family_attains_exact_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "id": "C13",
+      "claim_id": "C13",
+      "lean_theorem": "CoherentPrevisionChoquetGap.pure_event_supremum_tendsto_inv_e",
+      "is_main": false,
+      "informal_statement": "As `r -> infinity` over the natural numbers, the sequence `(r / (r + 1)) ^ (r + 1)` converges to `exp(-1)`.",
+      "lean_statement_sha256": "75afaf37f7e64bd5a8b42475197b6c82cf092f589753cef71ed383c0bac430b4",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "id": "C14",
+      "claim_id": "C14",
+      "lean_theorem": "CoherentPrevisionChoquetGap.exists_tight_of_no_transfer",
+      "is_main": false,
+      "informal_statement": "For every natural number `n`, credal set `M` on `Fin n`, core distribution `q` in `eventCore M`, and distinct states `i != j`, if transferring any positive mass `epsilon > 0` from state `j` to state `i` leaves `eventCore M`, then there exists an event `A subseteq Fin n` with `j in A`, `i not in A`, and `sum_{k in A} q k = lowerProb M A`.",
+      "lean_statement_sha256": "7f08c26d58984568f3b84e895fb901bae1200d87b53bc5a6c3573e48aefeb1ba",
+      "nonvacuous_witness": "CoherentPrevisionChoquetGap.Sanity.exists_tight_of_no_transfer_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "id": "C15",
+      "claim_id": "C15",
+      "lean_theorem": "CoherentPrevisionChoquetGap.pure_event_supremum_isLUB_and_unattained",
+      "is_main": true,
+      "informal_statement": "Over all finite state spaces `Fin n`, credal sets `M`, and unit-range gambles `f : Fin n -> [0, 1]`, the set of pure-event gaps `naturalExtension M f - choquetIntegral (lowerProb M) f` has least upper bound `exp(-1)` and does not attain `exp(-1)`.",
+      "lean_statement_sha256": "cc90904a623401f41705c2b77abb8605afada6ed5936d3333e0049545322c760",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "file": "Challenge.lean",
+      "line": 62,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.choquetIntegral",
+      "snippet": "(fun a b => (b - a) * P (Finset.univ.filter fun i => b ≤ f i))",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "The sorted values a,b are real. The increment b − a is ordinary real subtraction of adjacent levels."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 84,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.choquetIntegral_eq_sorted_perm_sum",
+      "snippet": "(f (σ k.succ) - f (σ k.castSucc)) *",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "Both evaluations of f are real. The ranks are Fin embeddings, and no rank subtraction occurs."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 124,
+      "kind": "division_operator",
+      "declaration": "CoherentPrevisionChoquetGap.credal_choquet_gap_le_exact",
+      "snippet": "(((n : ℝ) - 2) / ((n : ℝ) - 1)) ^ (n - 1) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ],
+      "justification": "Both copies of the base use real division. From n ≥ 2 the denominator ↑n − 1 is at least one."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 123,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.credal_choquet_gap_le_exact",
+      "snippet": "lowerPrevision M f - choquetIntegral (lowerProb M) f ≤",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ],
+      "justification": "L − C and the base differences are real. The Nat operation in the declaration is n − 1 in both exponents, positive by hn."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 114,
+      "kind": "division_operator",
+      "declaration": "CoherentPrevisionChoquetGap.credal_choquet_gap_le_finite_range",
+      "snippet": "(((k : ℝ) - 2) / ((k : ℝ) - 1)) ^ (k - 1) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ],
+      "justification": "Both divisions are real with ↑k − 1 ≥ 1 by hk. At k = 2 only the numerator vanishes."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 113,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.credal_choquet_gap_le_finite_range",
+      "snippet": "lowerPrevision M f - choquetIntegral (lowerProb M) f ≤",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ],
+      "justification": "The displayed gap is real. Nat subtraction occurs in k − 1 in both powers and cannot truncate because k ≥ 2."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 171,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.exists_tight_of_no_transfer",
+      "snippet": "(fun k => q k + (if k = i then ε else 0) - (if k = j then ε else 0)) ∉ eventCore M) :",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "The transfer subtracts a real ε or real zero. A negative coordinate remains negative and excludes the proposed law from the core."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 45,
+      "kind": "junk_value_api",
+      "declaration": "CoherentPrevisionChoquetGap.lowerPrevision",
+      "snippet": "sInf ((fun p : Fin n → ℝ => ∑ i, p i * f i) '' M)",
+      "details": [
+        "sInf",
+        "InfSet.sInf"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ],
+      "justification": "For credal M or its core, the image under p ↦ p·f is nonempty compact and bounded below by min f. The real infimum is a minimum."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 35,
+      "kind": "junk_value_api",
+      "declaration": "CoherentPrevisionChoquetGap.lowerProb",
+      "snippet": "sInf ((fun p : Fin n → ℝ => ∑ i ∈ A, p i) '' M)",
+      "details": [
+        "sInf",
+        "InfSet.sInf"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ],
+      "justification": "Event masses on credal M form a nonempty compact subset of [0,1], including for ∅ and Ω. The infimum is genuine."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 219,
+      "kind": "division_operator",
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_family_attains_exact",
+      "snippet": "((r : ℝ) / ((r : ℝ) + 1)) ^ (r + 1)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ],
+      "justification": "The cast precedes division, and ↑r + 1 is positive for all r ≥ 1. The state count uses separate natural arithmetic."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 218,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_family_attains_exact",
+      "snippet": "naturalExtension M f - choquetIntegral (lowerProb M) f =",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "Both N and C have codomain ℝ. The natural index expressions use addition and powers, with no truncated gap."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 190,
+      "kind": "division_operator",
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_gap_four_attained",
+      "snippet": "naturalExtension M f - choquetIntegral (lowerProb M) f = 1 / 4",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ],
+      "justification": "Equality is in ℝ, so the quarter is real division by nonzero four."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 190,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_gap_four_attained",
+      "snippet": "naturalExtension M f - choquetIntegral (lowerProb M) f = 1 / 4",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "The attained N − C is real subtraction. The numeral four in Fin 4 only specifies dimension."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 180,
+      "kind": "division_operator",
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_gap_four_le_quarter",
+      "snippet": "naturalExtension M f - choquetIntegral (lowerProb M) f ≤ 1 / 4",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ],
+      "justification": "The left side forces a real upper bound. The divisor four is positive in ℝ."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 180,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_gap_four_le_quarter",
+      "snippet": "naturalExtension M f - choquetIntegral (lowerProb M) f ≤ 1 / 4",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "The four-state inequality compares a signed real difference with a real quarter."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 162,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_gap_le_three_eq_zero",
+      "snippet": "naturalExtension M f - choquetIntegral (lowerProb M) f = 0",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "The zero on the right is real. The equality cannot hold merely by truncating a negative difference."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 236,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_supremum_isLUB_and_unattained",
+      "snippet": "d = naturalExtension M f - choquetIntegral (lowerProb M) f}",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "The comprehension binds d in ℝ and uses real N − C. Natural n indexes the space only."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 224,
+      "kind": "division_operator",
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_supremum_tendsto_inv_e",
+      "snippet": "Filter.Tendsto (fun r : ℕ => ((r : ℝ) / ((r : ℝ) + 1)) ^ (r + 1))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ],
+      "justification": "For every natural r, including zero, the real denominator ↑r + 1 is at least one. The exponent r + 1 is natural."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 201,
+      "kind": "division_operator",
+      "declaration": "CoherentPrevisionChoquetGap.rational_cyclic_replication",
+      "snippet": "(f : Fin n → ℝ) (hf : ∀ i, f i = (c i : ℝ) / (d i : ℝ)) :",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ],
+      "justification": "Both c i and d i are cast to ℝ. The premise hd gives d i > 0 at every coordinate."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 149,
+      "kind": "division_operator",
+      "declaration": "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment",
+      "snippet": "sInf ((fun p => tvDist p q) '' M) = (((n : ℝ) - 2) / ((n : ℝ) - 1)) ^ (n - 1) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ],
+      "justification": "All four copies of the common base divide real quantities by ↑n − 1 ≥ 1 under hn."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 149,
+      "kind": "junk_value_api",
+      "declaration": "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment",
+      "snippet": "sInf ((fun p => tvDist p q) '' M) = (((n : ℝ) - 2) / ((n : ℝ) - 1)) ^ (n - 1) ∧",
+      "details": [
+        "sInf",
+        "InfSet.sInf"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ],
+      "justification": "The same existential M is credal and q is a core law. The continuous distance image of M is nonempty compact in [0,1]."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 149,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment",
+      "snippet": "sInf ((fun p => tvDist p q) '' M) = (((n : ℝ) - 2) / ((n : ℝ) - 1)) ^ (n - 1) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ],
+      "justification": "Only each exponent n − 1 uses Nat subtraction, with n ≥ 2. The bases and both prevision differences are real."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 67,
+      "kind": "division_operator",
+      "declaration": "CoherentPrevisionChoquetGap.tvDist",
+      "snippet": "(1 / 2 : ℝ) * ∑ i, |p i - q i|",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ],
+      "justification": "The explicit ℝ annotation gives one half, with denominator two nonzero."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 67,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.tvDist",
+      "snippet": "(1 / 2 : ℝ) * ∑ i, |p i - q i|",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "The absolute value is applied after signed real subtraction, retaining changes of either sign."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 72,
+      "kind": "junk_value_api",
+      "declaration": "CoherentPrevisionChoquetGap.tvHausdorffCore",
+      "snippet": "sSup ((fun q => sInf ((fun p => tvDist p q) '' M)) '' eventCore M)",
+      "details": [
+        "sSup",
+        "sInf",
+        "InfSet.sInf",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ],
+      "justification": "M and K are nonempty. Each inner TV image has a minimum in [0,1], so the outer set is also nonempty and bounded above by one."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 133,
+      "kind": "junk_value_api",
+      "declaration": "CoherentPrevisionChoquetGap.tvHausdorff_duality",
+      "snippet": "sSup {d : ℝ | ∃ f : Fin n → ℝ, (∀ i, 0 ≤ f i ∧ f i ≤ 1) ∧",
+      "details": [
+        "sSup",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ],
+      "justification": "The zero gamble gives a member. For each unit gamble both envelopes lie in [0,1], hence L − N ≤ 1."
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 134,
+      "kind": "nat_truncating_sub",
+      "declaration": "CoherentPrevisionChoquetGap.tvHausdorff_duality",
+      "snippet": "d = lowerPrevision M f - naturalExtension M f} = tvHausdorffCore M",
+      "details": [],
+      "sources": [
+        "static"
+      ],
+      "justification": "The set element d is real and records ordinary L − N. Nesting of M in K explains its sign."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CoherentPrevisionChoquetGap.choquetIntegral_eq_sorted_perm_sum",
+    "CoherentPrevisionChoquetGap.choquet_le_naturalExtension",
+    "CoherentPrevisionChoquetGap.naturalExtension_le_lowerPrevision",
+    "CoherentPrevisionChoquetGap.credal_choquet_gap_le_finite_range",
+    "CoherentPrevisionChoquetGap.credal_choquet_gap_le_exact",
+    "CoherentPrevisionChoquetGap.tvHausdorff_duality",
+    "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment",
+    "CoherentPrevisionChoquetGap.pure_event_gap_le_three_eq_zero",
+    "CoherentPrevisionChoquetGap.exists_tight_of_no_transfer",
+    "CoherentPrevisionChoquetGap.pure_event_gap_four_le_quarter",
+    "CoherentPrevisionChoquetGap.pure_event_gap_four_attained",
+    "CoherentPrevisionChoquetGap.rational_cyclic_replication",
+    "CoherentPrevisionChoquetGap.pure_event_family_attains_exact",
+    "CoherentPrevisionChoquetGap.pure_event_supremum_tendsto_inv_e",
+    "CoherentPrevisionChoquetGap.pure_event_supremum_isLUB_and_unattained"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}

@@ -1,0 +1,300 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "CoherentPrevisionChoquetGap.IsCredalSet",
+      "type": "{n : ℕ} → Set (Fin n → ℝ) → Prop",
+      "value": "fun {n : ℕ} (M : Set (Fin n → ℝ)) =>\n  M.Nonempty ∧ IsCompact M ∧ Convex ℝ M ∧ ∀ p ∈ M, CoherentPrevisionChoquetGap.IsProbDist p"
+    },
+    {
+      "kind": "def",
+      "name": "CoherentPrevisionChoquetGap.IsProbDist",
+      "type": "{n : ℕ} → (Fin n → ℝ) → Prop",
+      "value": "fun {n : ℕ} (p : Fin n → ℝ) => (∀ (i : Fin n), 0 ≤ p i) ∧ ∑ i : Fin n, p i = 1"
+    },
+    {
+      "kind": "def",
+      "name": "CoherentPrevisionChoquetGap.choquetIntegral",
+      "type": "{n : ℕ} → (Finset (Fin n) → ℝ) → (Fin n → ℝ) → ℝ",
+      "value": "fun {n : ℕ} (P : Finset (Fin n) → ℝ) (f : Fin n → ℝ) =>\n  match (Finset.image f Finset.univ).sort fun (x1 x2 : ℝ) => x1 ≤ x2 with\n  | [] => 0\n  | v₀ :: vs =>\n    v₀ * P Finset.univ + (List.zipWith (fun (a b : ℝ) => (b - a) * P {i : Fin n | b ≤ f i}) (v₀ :: vs) vs).sum"
+    },
+    {
+      "kind": "def",
+      "name": "CoherentPrevisionChoquetGap.eventCore",
+      "type": "{n : ℕ} → Set (Fin n → ℝ) → Set (Fin n → ℝ)",
+      "value": "fun {n : ℕ} (M : Set (Fin n → ℝ)) =>\n  {q : Fin n → ℝ |\n    CoherentPrevisionChoquetGap.IsProbDist q ∧\n      ∀ (A : Finset (Fin n)), CoherentPrevisionChoquetGap.lowerProb M A ≤ ∑ i ∈ A, q i}"
+    },
+    {
+      "kind": "def",
+      "name": "CoherentPrevisionChoquetGap.lowerPrevision",
+      "type": "{n : ℕ} → Set (Fin n → ℝ) → (Fin n → ℝ) → ℝ",
+      "value": "fun {n : ℕ} (M : Set (Fin n → ℝ)) (f : Fin n → ℝ) => sInf ((fun (p : Fin n → ℝ) => ∑ i : Fin n, p i * f i) '' M)"
+    },
+    {
+      "kind": "def",
+      "name": "CoherentPrevisionChoquetGap.lowerProb",
+      "type": "{n : ℕ} → Set (Fin n → ℝ) → Finset (Fin n) → ℝ",
+      "value": "fun {n : ℕ} (M : Set (Fin n → ℝ)) (A : Finset (Fin n)) => sInf ((fun (p : Fin n → ℝ) => ∑ i ∈ A, p i) '' M)"
+    },
+    {
+      "kind": "def",
+      "name": "CoherentPrevisionChoquetGap.naturalExtension",
+      "type": "{n : ℕ} → Set (Fin n → ℝ) → (Fin n → ℝ) → ℝ",
+      "value": "fun {n : ℕ} (M : Set (Fin n → ℝ)) (f : Fin n → ℝ) =>\n  CoherentPrevisionChoquetGap.lowerPrevision (CoherentPrevisionChoquetGap.eventCore M) f"
+    },
+    {
+      "equations": [
+        {
+          "name": "CoherentPrevisionChoquetGap.tvDist.eq_1",
+          "statement": "∀ {n : ℕ} (p q : Fin n → ℝ), CoherentPrevisionChoquetGap.tvDist p q = 1 / 2 * ∑ i : Fin n, |p i - q i|"
+        }
+      ],
+      "kind": "def",
+      "name": "CoherentPrevisionChoquetGap.tvDist",
+      "type": "{n : ℕ} → (Fin n → ℝ) → (Fin n → ℝ) → ℝ",
+      "value": "fun {n : ℕ} (p q : Fin n → ℝ) => 1 / 2 * ∑ i : Fin n, |p i - q i|"
+    },
+    {
+      "kind": "def",
+      "name": "CoherentPrevisionChoquetGap.tvHausdorffCore",
+      "type": "{n : ℕ} → Set (Fin n → ℝ) → ℝ",
+      "value": "fun {n : ℕ} (M : Set (Fin n → ℝ)) =>\n  sSup\n    ((fun (q : Fin n → ℝ) => sInf ((fun (p : Fin n → ℝ) => CoherentPrevisionChoquetGap.tvDist p q) '' M)) ''\n      CoherentPrevisionChoquetGap.eventCore M)"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "CoherentPrevisionChoquetGap.credal_choquet_gap_le_exact",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CoherentPrevisionChoquetGap.credal_choquet_gap_le_exact",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "CoherentPrevisionChoquetGap.credal_choquet_gap_le_finite_range",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CoherentPrevisionChoquetGap.credal_choquet_gap_le_finite_range",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "CoherentPrevisionChoquetGap.lowerPrevision",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "CoherentPrevisionChoquetGap.lowerProb",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_family_attains_exact",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_gap_four_attained",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_gap_four_le_quarter",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CoherentPrevisionChoquetGap.pure_event_supremum_tendsto_inv_e",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CoherentPrevisionChoquetGap.rational_cyclic_replication",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "CoherentPrevisionChoquetGap.tvDist",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CoherentPrevisionChoquetGap.tvHausdorffCore",
+      "details": [
+        "InfSet.sInf",
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "CoherentPrevisionChoquetGap.tvHausdorff_duality",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "CoherentPrevisionChoquetGap.choquetIntegral_eq_sorted_perm_sum",
+      "statement": "∀ {m : ℕ} (P : Finset (Fin (m + 1)) → ℝ), P Finset.univ = 1 → ∀ (f : Fin (m + 1) → ℝ) (σ : Equiv.Perm (Fin (m + 1))), Monotone (f ∘ ⇑σ) → CoherentPrevisionChoquetGap.choquetIntegral P f = f (σ 0) + ∑ k : Fin m, (f (σ k.succ) - f (σ k.castSucc)) * P {i : Fin (m + 1) | f (σ k.succ) ≤ f i}",
+      "statement_sha256": "0716f8f125f06af1a3ce557eb37ef17636f8540ce6d64b2d4fc3c225963c16a9",
+      "statement_typed": "∀ {m : ℕ} (P : Finset (Fin (m + 1)) → ℝ), P Finset.univ = 1 → ∀ (f : Fin (m + 1) → ℝ) (σ : Equiv.Perm (Fin (m + 1))), Monotone (f ∘ (⇑σ : Fin (m + 1) → Fin (m + 1))) → CoherentPrevisionChoquetGap.choquetIntegral P f = f ((σ : Fin (m + 1) → Fin (m + 1)) 0) + ∑ k : Fin m, (f ((σ : Fin (m + 1) → Fin (m + 1)) k.succ) - f ((σ : Fin (m + 1) → Fin (m + 1)) k.castSucc)) * P {i : Fin (m + 1) | f ((σ : Fin (m + 1) → Fin (m + 1)) k.succ) ≤ f i}"
+    },
+    {
+      "name": "CoherentPrevisionChoquetGap.choquet_le_naturalExtension",
+      "statement": "∀ {n : ℕ} (M : Set (Fin n → ℝ)), CoherentPrevisionChoquetGap.IsCredalSet M → ∀ (f : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) → CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f ≤ CoherentPrevisionChoquetGap.naturalExtension M f",
+      "statement_sha256": "4330af726002c53ce6b2c712dc007abd7a3cc578780af13d508a5cfe8512b91f"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "CoherentPrevisionChoquetGap.credal_choquet_gap_le_exact",
+      "statement": "∀ {n : ℕ}, 2 ≤ n → ∀ (M : Set (Fin n → ℝ)), CoherentPrevisionChoquetGap.IsCredalSet M → ∀ (f : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) → CoherentPrevisionChoquetGap.lowerPrevision M f - CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f ≤ ((↑n - 2) / (↑n - 1)) ^ (n - 1) ∧ ((↑n - 2) / (↑n - 1)) ^ (n - 1) < Real.exp (-1)",
+      "statement_sha256": "81e955bc0ba8e80fe64b05bbb201e161756309c261c8f1c68494e782c4c4e75a",
+      "statement_typed": "∀ {n : ℕ}, 2 ≤ n → ∀ (M : Set (Fin n → ℝ)), CoherentPrevisionChoquetGap.IsCredalSet M → ∀ (f : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) → CoherentPrevisionChoquetGap.lowerPrevision M f - CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f ≤ (((↑n : ℝ) - 2) / ((↑n : ℝ) - 1)) ^ (n - 1) ∧ (((↑n : ℝ) - 2) / ((↑n : ℝ) - 1)) ^ (n - 1) < Real.exp (-1)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "CoherentPrevisionChoquetGap.credal_choquet_gap_le_finite_range",
+      "statement": "∀ {n k : ℕ}, 2 ≤ n → 2 ≤ k → ∀ (M : Set (Fin n → ℝ)), CoherentPrevisionChoquetGap.IsCredalSet M → ∀ (f : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) → (Finset.image f Finset.univ).card ≤ k → CoherentPrevisionChoquetGap.lowerPrevision M f - CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f ≤ ((↑k - 2) / (↑k - 1)) ^ (k - 1) ∧ ((↑k - 2) / (↑k - 1)) ^ (k - 1) < Real.exp (-1)",
+      "statement_sha256": "847d32be56ef815462cb40151e28d1c92d3fa65d9ac9583e0a8879a21167d586",
+      "statement_typed": "∀ {n k : ℕ}, 2 ≤ n → 2 ≤ k → ∀ (M : Set (Fin n → ℝ)), CoherentPrevisionChoquetGap.IsCredalSet M → ∀ (f : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) → (Finset.image f Finset.univ).card ≤ k → CoherentPrevisionChoquetGap.lowerPrevision M f - CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f ≤ (((↑k : ℝ) - 2) / ((↑k : ℝ) - 1)) ^ (k - 1) ∧ (((↑k : ℝ) - 2) / ((↑k : ℝ) - 1)) ^ (k - 1) < Real.exp (-1)"
+    },
+    {
+      "name": "CoherentPrevisionChoquetGap.exists_tight_of_no_transfer",
+      "statement": "∀ {n : ℕ} {M : Set (Fin n → ℝ)}, CoherentPrevisionChoquetGap.IsCredalSet M → ∀ {q : Fin n → ℝ}, q ∈ CoherentPrevisionChoquetGap.eventCore M → ∀ {i j : Fin n}, i ≠ j → (∀ (ε : ℝ), 0 < ε → (fun (k : Fin n) => (q k + if k = i then ε else 0) - if k = j then ε else 0) ∉ CoherentPrevisionChoquetGap.eventCore M) → ∃ (A : Finset (Fin n)), j ∈ A ∧ i ∉ A ∧ ∑ k ∈ A, q k = CoherentPrevisionChoquetGap.lowerProb M A",
+      "statement_sha256": "7f08c26d58984568f3b84e895fb901bae1200d87b53bc5a6c3573e48aefeb1ba"
+    },
+    {
+      "name": "CoherentPrevisionChoquetGap.naturalExtension_le_lowerPrevision",
+      "statement": "∀ {n : ℕ} (M : Set (Fin n → ℝ)), CoherentPrevisionChoquetGap.IsCredalSet M → ∀ (f : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) → CoherentPrevisionChoquetGap.naturalExtension M f ≤ CoherentPrevisionChoquetGap.lowerPrevision M f",
+      "statement_sha256": "78276172c5b40d34eafe866fbaace247d8cca117fb6fd478b2eed7144b05e6b2"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "CoherentPrevisionChoquetGap.pure_event_family_attains_exact",
+      "statement": "∀ {r : ℕ}, 1 ≤ r → ∃ (M : Set (Fin (2 + ∑ j ∈ Finset.Icc 1 r, (r + 1) ^ j) → ℝ)) (f : Fin (2 + ∑ j ∈ Finset.Icc 1 r, (r + 1) ^ j) → ℝ), CoherentPrevisionChoquetGap.IsCredalSet M ∧ (∀ (i : Fin (2 + ∑ j ∈ Finset.Icc 1 r, (r + 1) ^ j)), 0 ≤ f i ∧ f i ≤ 1) ∧ CoherentPrevisionChoquetGap.naturalExtension M f - CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f = (↑r / (↑r + 1)) ^ (r + 1)",
+      "statement_sha256": "f199844685de676a2a1a833ec8af886e233ef9429900e2127860c3aa9813e786",
+      "statement_typed": "∀ {r : ℕ}, 1 ≤ r → ∃ (M : Set (Fin (2 + ∑ j ∈ Finset.Icc 1 r, (r + 1) ^ j) → ℝ)) (f : Fin (2 + ∑ j ∈ Finset.Icc 1 r, (r + 1) ^ j) → ℝ), CoherentPrevisionChoquetGap.IsCredalSet M ∧ (∀ (i : Fin (2 + ∑ j ∈ Finset.Icc 1 r, (r + 1) ^ j)), 0 ≤ f i ∧ f i ≤ 1) ∧ CoherentPrevisionChoquetGap.naturalExtension M f - CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f = ((↑r : ℝ) / ((↑r : ℝ) + 1)) ^ (r + 1)"
+    },
+    {
+      "name": "CoherentPrevisionChoquetGap.pure_event_gap_four_attained",
+      "statement": "∃ (M : Set (Fin 4 → ℝ)) (f : Fin 4 → ℝ), CoherentPrevisionChoquetGap.IsCredalSet M ∧ (∀ (i : Fin 4), 0 ≤ f i ∧ f i ≤ 1) ∧ CoherentPrevisionChoquetGap.naturalExtension M f - CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f = 1 / 4",
+      "statement_sha256": "dedea27ea2a9063873e3cbdd5c57f15849f611262215a6d9310481ef60aa921f"
+    },
+    {
+      "name": "CoherentPrevisionChoquetGap.pure_event_gap_four_le_quarter",
+      "statement": "∀ (M : Set (Fin 4 → ℝ)), CoherentPrevisionChoquetGap.IsCredalSet M → ∀ (f : Fin 4 → ℝ), (∀ (i : Fin 4), 0 ≤ f i ∧ f i ≤ 1) → CoherentPrevisionChoquetGap.naturalExtension M f - CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f ≤ 1 / 4",
+      "statement_sha256": "45a896b65ef1e15878369231a1e8063ad67a49ddf8f0b48f6c2b58d6c102ce1b"
+    },
+    {
+      "name": "CoherentPrevisionChoquetGap.pure_event_gap_le_three_eq_zero",
+      "statement": "∀ {n : ℕ}, n ≤ 3 → ∀ (M : Set (Fin n → ℝ)), CoherentPrevisionChoquetGap.IsCredalSet M → ∀ (f : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) → CoherentPrevisionChoquetGap.naturalExtension M f - CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f = 0",
+      "statement_sha256": "03123099faa236f1c1568a44d01f8a11c81d22f7be744f5f8c9c905a733c72e3"
+    },
+    {
+      "name": "CoherentPrevisionChoquetGap.pure_event_supremum_isLUB_and_unattained",
+      "statement": "have S := {d : ℝ | ∃ (n : ℕ) (M : Set (Fin n → ℝ)) (f : Fin n → ℝ), CoherentPrevisionChoquetGap.IsCredalSet M ∧ (∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) ∧ d = CoherentPrevisionChoquetGap.naturalExtension M f - CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f};\nIsLUB S (Real.exp (-1)) ∧ Real.exp (-1) ∉ S",
+      "statement_sha256": "cc90904a623401f41705c2b77abb8605afada6ed5936d3333e0049545322c760"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "CoherentPrevisionChoquetGap.pure_event_supremum_tendsto_inv_e",
+      "statement": "Filter.Tendsto (fun (r : ℕ) => (↑r / (↑r + 1)) ^ (r + 1)) Filter.atTop (nhds (Real.exp (-1)))",
+      "statement_sha256": "75afaf37f7e64bd5a8b42475197b6c82cf092f589753cef71ed383c0bac430b4",
+      "statement_typed": "Filter.Tendsto (fun (r : ℕ) => ((↑r : ℝ) / ((↑r : ℝ) + 1)) ^ (r + 1)) Filter.atTop (nhds (Real.exp (-1)))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "CoherentPrevisionChoquetGap.rational_cyclic_replication",
+      "statement": "∀ {n : ℕ} (M : Set (Fin n → ℝ)), CoherentPrevisionChoquetGap.IsCredalSet M → ∀ (c d : Fin n → ℕ), (∀ (i : Fin n), 0 < d i) → (∀ (i : Fin n), c i ≤ d i) → ∀ (f : Fin n → ℝ), (∀ (i : Fin n), f i = ↑(c i) / ↑(d i)) → ∃ (M_lift : Set (Fin (∑ i : Fin n, d i) → ℝ)) (f_lift : Fin (∑ i : Fin n, d i) → ℝ), CoherentPrevisionChoquetGap.IsCredalSet M_lift ∧ (∀ (ω : Fin (∑ i : Fin n, d i)), 0 ≤ f_lift ω ∧ f_lift ω ≤ 1) ∧ CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M_lift) f_lift = CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f ∧ CoherentPrevisionChoquetGap.naturalExtension M_lift f_lift = CoherentPrevisionChoquetGap.lowerPrevision M f",
+      "statement_sha256": "23c6f358b34288994493a87c9318422b5726d1d5cdf0867a1dc11f474f360a3b",
+      "statement_typed": "∀ {n : ℕ} (M : Set (Fin n → ℝ)), CoherentPrevisionChoquetGap.IsCredalSet M → ∀ (c d : Fin n → ℕ), (∀ (i : Fin n), 0 < d i) → (∀ (i : Fin n), c i ≤ d i) → ∀ (f : Fin n → ℝ), (∀ (i : Fin n), f i = (↑(c i) : ℝ) / (↑(d i) : ℝ)) → ∃ (M_lift : Set (Fin (∑ i : Fin n, d i) → ℝ)) (f_lift : Fin (∑ i : Fin n, d i) → ℝ), CoherentPrevisionChoquetGap.IsCredalSet M_lift ∧ (∀ (ω : Fin (∑ i : Fin n, d i)), 0 ≤ f_lift ω ∧ f_lift ω ≤ 1) ∧ CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M_lift) f_lift = CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f ∧ CoherentPrevisionChoquetGap.naturalExtension M_lift f_lift = CoherentPrevisionChoquetGap.lowerPrevision M f"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "CoherentPrevisionChoquetGap.simultaneous_event_core_attainment",
+      "statement": "∀ {n : ℕ}, 2 ≤ n → ∃ (M : Set (Fin n → ℝ)) (f : Fin n → ℝ) (q : Fin n → ℝ), CoherentPrevisionChoquetGap.IsCredalSet M ∧ (∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) ∧ q ∈ CoherentPrevisionChoquetGap.eventCore M ∧ ∑ i : Fin n, q i * f i = CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f ∧ sInf ((fun (p : Fin n → ℝ) => CoherentPrevisionChoquetGap.tvDist p q) '' M) = ((↑n - 2) / (↑n - 1)) ^ (n - 1) ∧ CoherentPrevisionChoquetGap.lowerPrevision M f - CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f = ((↑n - 2) / (↑n - 1)) ^ (n - 1) ∧ CoherentPrevisionChoquetGap.lowerPrevision M f - CoherentPrevisionChoquetGap.naturalExtension M f = ((↑n - 2) / (↑n - 1)) ^ (n - 1) ∧ CoherentPrevisionChoquetGap.tvHausdorffCore M = ((↑n - 2) / (↑n - 1)) ^ (n - 1)",
+      "statement_sha256": "4a443c424e5daa8ede83df7fc09ec660068c1427218a0c25e9472e87d436b23e",
+      "statement_typed": "∀ {n : ℕ}, 2 ≤ n → ∃ (M : Set (Fin n → ℝ)) (f : Fin n → ℝ) (q : Fin n → ℝ), CoherentPrevisionChoquetGap.IsCredalSet M ∧ (∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) ∧ q ∈ CoherentPrevisionChoquetGap.eventCore M ∧ ∑ i : Fin n, q i * f i = CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f ∧ sInf ((fun (p : Fin n → ℝ) => CoherentPrevisionChoquetGap.tvDist p q) '' M) = (((↑n : ℝ) - 2) / ((↑n : ℝ) - 1)) ^ (n - 1) ∧ CoherentPrevisionChoquetGap.lowerPrevision M f - CoherentPrevisionChoquetGap.choquetIntegral (CoherentPrevisionChoquetGap.lowerProb M) f = (((↑n : ℝ) - 2) / ((↑n : ℝ) - 1)) ^ (n - 1) ∧ CoherentPrevisionChoquetGap.lowerPrevision M f - CoherentPrevisionChoquetGap.naturalExtension M f = (((↑n : ℝ) - 2) / ((↑n : ℝ) - 1)) ^ (n - 1) ∧ CoherentPrevisionChoquetGap.tvHausdorffCore M = (((↑n : ℝ) - 2) / ((↑n : ℝ) - 1)) ^ (n - 1)"
+    },
+    {
+      "name": "CoherentPrevisionChoquetGap.tvHausdorff_duality",
+      "statement": "∀ {n : ℕ} (M : Set (Fin n → ℝ)), CoherentPrevisionChoquetGap.IsCredalSet M → sSup {d : ℝ | ∃ (f : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ f i ∧ f i ≤ 1) ∧ d = CoherentPrevisionChoquetGap.lowerPrevision M f - CoherentPrevisionChoquetGap.naturalExtension M f} = CoherentPrevisionChoquetGap.tvHausdorffCore M",
+      "statement_sha256": "98188a4d96de6c23711779f019fac29168b59df82a3b0b9c7ca853b6dc95f45d"
+    }
+  ]
+}

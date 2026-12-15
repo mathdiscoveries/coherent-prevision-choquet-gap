@@ -1,0 +1,284 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Exact Finite-Space Bounds and the Pure-Event 1/e Law for Coherent Lower Previsions, Event Sufficiency, and Choquet Integration"
+  description: "For a credal set M on n states with lower prevision \\underline{P}, the Choquet integral C and natural extension \\underline{E} of its lower probability satisfy C<=\\underline{E}<=\\underline{P} on gambles with values in [0,1]. For such gambles taking at most k>= 2 values on n>= 2 states, \\underline{P}-C<=((k-2)/(k-1))^{k-1}<1/e, Hill and Kertz's stop-rule curve, attained with k=n for every n>= 2. Adapting a duality of Škulj and Hable, the supremum of \\underline{P}-\\underline{E} over f in [0,1]^n equals the total-variation Hausdorff distance from the event core to M. The pure-event gap \\underline{E}-C vanishes for n<= 3 (known from de Cooman, Troffaes and Miranda) and has maximum 1/4 at n=4. A cyclic replication lemma for gambles with rational values c_i/d_i (0<= c_i<= d_i, d_i>0) gives \\underline{E}-C=(r/(r+1))^{r+1} on 2+\\sum_{j=1}^r(r+1)^j states for every r>= 1, tending to 1/e, so the pure-event supremum over all finite spaces is 1/e, never attained. Nine main results and six supporting statements are checked in Lean 4. Companion page and archive: https://mathdiscoveries.org/results/coherent-prevision-choquet-gap"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.PR", "math.FA"]
+  msc2020: ["28E10", "60A86", "91B06"]
+
+sources:
+  - title: "Exact Finite-Space Bounds and the Pure-Event 1/e Law for Coherent Lower Previsions, Event Sufficiency, and Choquet Integration"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/coherent-prevision-choquet-gap"
+    type: paper
+    location: "https://mathdiscoveries.org/results/coherent-prevision-choquet-gap"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion preprint. Covers 9 of 9 main results, 12 of 12 abstract claims, and 15 of 18 tracked statements in pure-kernel Lean 4; three elementary supporting lemmas have written proofs in the preprint. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "n-Monotone exact functionals"
+    authors:
+      - "Gert de Cooman"
+      - "Matthias C. M. Troffaes"
+      - "Enrique Miranda"
+    id: "https://doi.org/10.1016/j.jmaa.2008.05.071"
+    type: paper
+    location: "https://arxiv.org/abs/0801.1962"
+    relationship: independently-proves
+    note: "Journal of Mathematical Analysis and Applications 347(1) (2008), 143-156; arXiv:0801.1962 full text read directly. Counterexample 1 (p. 8, citing P. Walley, Warwick Statistics Research Report 22, 1981, as secondary attribution) and Section 5.2 Eq. (4) / Theorem 11 (pp. 11-12) imply the known n <= 3 vanishing pure_event_gap_le_three_eq_zero, which this package reproves directly."
+  - title: "Coefficients of ergodicity for imprecise Markov chains"
+    authors:
+      - "Damjan Škulj"
+      - "Robert Hable"
+    id: "http://www.sipta.org/isipta09/proceedings/papers/s039.pdf"
+    type: paper
+    location: "http://www.sipta.org/isipta09/proceedings/papers/s039.pdf"
+    relationship: independently-proves
+    note: "ISIPTA '09, Durham (2009), Theorem 1 (full text read). Identifies the uniform distance between lower expectation operators with the Hausdorff total-variation distance between credal sets; Duality.lean proves tvHausdorff_duality independently for the event core and M via finite-dimensional hyperplane separation."
+  - title: "Stop rule inequalities for uniformly bounded sequences of random variables"
+    authors:
+      - "Theodore P. Hill"
+      - "Robert P. Kertz"
+    id: "https://doi.org/10.1090/S0002-9947-1983-0697070-7"
+    type: paper
+    location: "https://doi.org/10.1090/S0002-9947-1983-0697070-7"
+    relationship: background
+    note: "Trans. Amer. Math. Soc. 278 (1983), 197-207 (zbMATH record and abstract read; full PDF paywalled). The sharp scalar curve ((k-2)/(k-1))^(k-1) and its limit 1/e appear in their stop-rule inequalities and are credited to them."
+  - title: "Coefficients of ergodicity for Markov chains with uncertain parameters"
+    authors:
+      - "Damjan Škulj"
+      - "Robert Hable"
+    id: "https://doi.org/10.1007/s00184-011-0378-0"
+    type: paper
+    location: "https://doi.org/10.1007/s00184-011-0378-0"
+    relationship: background
+    note: "Metrika 76 (2013), 107-133 (zbMATH record and abstract read; paywalled). Journal version of the metric identity adapted in tvHausdorff_duality."
+  - title: "Data-based decisions under complex uncertainty"
+    authors:
+      - "Robert Hable"
+    id: "Hable-2009-LMU-PhD-thesis"
+    type: other
+    location: "https://edoc.ub.uni-muenchen.de/"
+    relationship: background
+    note: "PhD thesis, LMU Munich (2009), Lemma 6.7 (secondary attribution via Škulj and Hable 2009; full text unread)."
+  - title: "Theory of capacities"
+    authors:
+      - "Gustave Choquet"
+    id: "https://doi.org/10.5802/aif.53"
+    type: paper
+    location: "https://doi.org/10.5802/aif.53"
+    relationship: background
+    note: "Annales de l'Institut Fourier 5 (1954), 131-295. Standard definition of the Choquet integral."
+  - title: "Cores of convex games"
+    authors:
+      - "Lloyd S. Shapley"
+    id: "https://doi.org/10.1007/BF01753431"
+    type: paper
+    location: "https://doi.org/10.1007/BF01753431"
+    relationship: background
+    note: "Internat. J. Game Theory 1 (1971), 11-26. Background on cores of convex (2-monotone) games."
+  - title: "Choquet integrals and natural extensions of lower probabilities"
+    authors:
+      - "Zhenyuan Wang"
+      - "George J. Klir"
+    id: "https://doi.org/10.1016/S0888-613X(96)00078-3"
+    type: paper
+    location: "https://doi.org/10.1016/S0888-613X(96)00078-3"
+    relationship: background
+    note: "International Journal of Approximate Reasoning 16 (1997), 137-147. Background on non-coincidence of Choquet integrals and natural extensions."
+  - title: "Coherent lower previsions and Choquet integrals"
+    authors:
+      - "Volker Krätschmer"
+    id: "https://doi.org/10.1016/S0165-0114(02)00545-6"
+    type: paper
+    location: "https://doi.org/10.1016/S0165-0114(02)00545-6"
+    relationship: background
+    note: "Fuzzy Sets and Systems (2003). Related literature on coherent lower previsions and Choquet integrals."
+  - title: "A new integral for capacities"
+    authors:
+      - "Ehud Lehrer"
+    id: "https://doi.org/10.1007/s00199-007-0302-z"
+    type: paper
+    location: "https://doi.org/10.1007/s00199-007-0302-z"
+    relationship: background
+    note: "Economic Theory 39 (2009), 157-176. Concave integral for capacities, distinct from the event natural extension."
+  - title: "Concave integral with respect to imprecise probabilities"
+    authors:
+      - "Gang Li"
+    id: "https://doi.org/10.1080/03081079.2012.697733"
+    type: paper
+    location: "https://doi.org/10.1080/03081079.2012.697733"
+    relationship: background
+    note: "International Journal of General Systems 41(7) (2012), 683-695. Studies the concave integral in the imprecise-probability setting."
+  - title: "Decomposition-integral: unifying Choquet and the concave integrals"
+    authors:
+      - "Yaarit Even"
+      - "Ehud Lehrer"
+    id: "https://doi.org/10.1007/s00199-013-0780-0"
+    type: paper
+    location: "https://doi.org/10.1007/s00199-013-0780-0"
+    relationship: background
+    note: "Economic Theory (2014). Related decomposition-integral background."
+  - title: "Lower Previsions"
+    authors:
+      - "Matthias C. M. Troffaes"
+      - "Gert de Cooman"
+    id: "https://doi.org/10.1002/9781118762622"
+    type: book
+    location: "https://doi.org/10.1002/9781118762622"
+    relationship: background
+    note: "Wiley, Chichester (2014). Standard textbook reference for coherent lower previsions, natural extension, and Choquet integration."
+  - title: "2-monotone outer approximations of coherent lower probabilities"
+    authors:
+      - "Ignacio Montes"
+      - "Enrique Miranda"
+      - "Paolo Vicig"
+    id: "https://doi.org/10.1016/j.ijar.2018.07.004"
+    type: paper
+    location: "https://doi.org/10.1016/j.ijar.2018.07.004"
+    relationship: background
+    note: "International Journal of Approximate Reasoning 101 (2018), 181-205. Background on 2-monotone outer approximations."
+  - title: "Integral representation of coherent lower previsions by super-additive integrals"
+    authors:
+      - "Serena Doria"
+      - "Radko Mesiar"
+      - "Adam Šeliga"
+    id: "https://doi.org/10.3390/axioms9020043"
+    type: paper
+    location: "https://doi.org/10.3390/axioms9020043"
+    relationship: background
+    note: "Axioms 9(2) (2020), 43. Related literature on super-additive integrals for coherent lower previsions."
+  - title: "The total variation distance for comparing non-additive measures"
+    authors:
+      - "David Nieto-Barba"
+      - "Enrique Miranda"
+      - "Ignacio Montes"
+    id: "https://doi.org/10.1142/S0218488525400112"
+    type: paper
+    location: "https://doi.org/10.1142/S0218488525400112"
+    relationship: background
+    note: "Internat. J. Uncertain. Fuzziness Knowledge-Based Systems 33(7) (2025), 827-853 (full text read). Related background on total-variation distances for non-additive measures."
+  - title: "Perturbation bounds for imprecise Markov chains"
+    authors:
+      - "Damjan Škulj"
+    id: "https://arxiv.org/abs/1602.08901"
+    type: paper
+    location: "https://arxiv.org/abs/1602.08901"
+    relationship: background
+    note: "arXiv:1602.08901 (2016). Related background logged in the prior-work review."
+  - title: "Error bounds for finite approximations of coherent lower previsions on finite probability spaces"
+    authors:
+      - "Damjan Škulj"
+    id: "https://arxiv.org/abs/1609.05661"
+    type: paper
+    location: "https://arxiv.org/abs/1609.05661"
+    relationship: background
+    note: "arXiv:1609.05661 (2019). Related background logged in the prior-work review."
+  - title: "Normal cones corresponding to credal sets of lower probabilities"
+    authors:
+      - "Damjan Škulj"
+    id: "https://arxiv.org/abs/2201.10161"
+    type: paper
+    location: "https://arxiv.org/abs/2201.10161"
+    relationship: background
+    note: "arXiv:2201.10161 (2022). Related background logged in the prior-work review."
+  - title: "Fixed points and envelope dynamics on credal hyperspaces"
+    authors:
+      - "Michele Caprio"
+      - "Mengqi Chen"
+      - "Siu Lun Chau"
+      - "Krikamol Muandet"
+    id: "https://arxiv.org/abs/2510.04769"
+    type: paper
+    location: "https://arxiv.org/abs/2510.04769"
+    relationship: background
+    note: "arXiv:2510.04769 (2025). Related background logged in the prior-work review."
+  - title: "Quantification of credal uncertainty: a distance-based approach"
+    authors:
+      - "Xabier Gonzalez-Garcia"
+      - "Siu Lun Chau"
+      - "Julian Rodemann"
+      - "Michele Caprio"
+      - "Krikamol Muandet"
+      - "Humberto Bustince"
+      - "Sébastien Destercke"
+      - "Eyke Hüllermeier"
+      - "Yusuf Sale"
+    id: "https://arxiv.org/abs/2603.27270"
+    type: paper
+    location: "https://arxiv.org/abs/2603.27270"
+    relationship: background
+    note: "arXiv:2603.27270 (2026). Related background logged in the prior-work review."
+
+related_formalizations: []
+
+status:
+  scope: "Pure-kernel Lean 4 formalization (zero sorry, zero native_decide, standard axioms only). Covers 9 of 9 main results, 12 of 12 abstract claims, and 15 of 18 tracked statements of the companion preprint; three elementary supporting lemmas have written proofs outside Lean."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems operated by the author"
+      tool_setup: "The human author handled problem selection, workflow operation, and release curation; AI systems drafted proofs and Lean 4 code (specific AI model identities and versions are unrecorded in this manifest where models is empty); mechanical checking was performed by the Lean 4 v4.35.0 kernel via lake build, CoherentPrevisionChoquetGap/Verify.lean, and comparator."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Goal-directed mathematical discovery and pure-kernel Lean 4 formalization."
+  spend_usd: "not tracked"
+  notes: "The human author performed problem selection, workflow operation, and release curation; AI systems generated and revised the formalization (specific AI model identities and versions are unrecorded where models: []). Mechanical verification used the Lean 4 v4.35.0 kernel (lake build, CoherentPrevisionChoquetGap/Verify.lean, and comparator). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI review systems operated by the author"
+  notes: "In addition to mechanical kernel checking via lake build, CoherentPrevisionChoquetGap/Verify.lean (114 declarations, zero sorry, zero native_decide, standard axioms only), and comparator, an automated statement-fidelity assessment recorded in CoherentPrevisionChoquetGap/fidelity.json examined all 9 public definitions, all 15 compared theorem statements in Challenge.lean, all 12 hypothesis-satisfiability witnesses in CoherentPrevisionChoquetGap/Sanity.lean, and semantic domain guards by mapping and comparing each formal declaration against the informal mathematical statements of the companion preprint (15 of 15 exact, 0 blocking findings). Covers 9 of 9 main results, 12 of 12 abstract claims, and 15 of 18 tracked statements; three elementary lemmas have written proofs outside Lean. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "CoherentPrevisionChoquetGap"
+  theorems:
+    - name: "choquetIntegral_eq_sorted_perm_sum"
+      informal: "Lemma 5 (Sorted formula): Choquet integral equals the sorted-permutation increment sum."
+    - name: "choquet_le_naturalExtension"
+      informal: "Proposition 6 (Choquet below natural extension): C(f) <= E(f) for every credal set M and gamble f in [0,1]^n."
+    - name: "naturalExtension_le_lowerPrevision"
+      informal: "Proposition 7 (Natural extension below lower prevision): E(f) <= P(f) for every credal set M and gamble f in [0,1]^n."
+    - name: "credal_choquet_gap_le_finite_range"
+      informal: "Theorem 10 (Finite-range bound): P(f) - C(f) <= ((k-2)/(k-1))^(k-1) < 1/e for gambles taking at most k >= 2 values on n >= 2 states."
+    - name: "credal_choquet_gap_le_exact"
+      informal: "Corollary 11 (Exact finite-space bound): P(f) - C(f) <= ((n-2)/(n-1))^(n-1) < 1/e on n >= 2 states."
+    - name: "tvHausdorff_duality"
+      informal: "Theorem 12 (Total-variation Hausdorff duality): sup_{f in [0,1]^n} (P(f) - E(f)) equals the directed TV Hausdorff distance from the event core to M."
+    - name: "simultaneous_event_core_attainment"
+      informal: "Theorem 13 (Simultaneous attainment): for every n >= 2, explicit M, f, and event-core witness q simultaneously attain a_{n-2} for d(q), P(f)-C(f), P(f)-E(f), and H(M)."
+    - name: "pure_event_gap_le_three_eq_zero"
+      informal: "Theorem 14 (No pure-event gap on three states): E(f) = C(f) for every n <= 3, credal set M, and f in [0,1]^n."
+    - name: "exists_tight_of_no_transfer"
+      informal: "Lemma 15 (Transfer): blocked mass transfer in the event core forces a tight event separating donor and recipient."
+    - name: "pure_event_gap_four_le_quarter"
+      informal: "Theorem 16 (Four-state bound): E(f) - C(f) <= 1/4 for every credal set on 4 states and f in [0,1]^4."
+    - name: "pure_event_gap_four_attained"
+      informal: "Proposition 17 (Four-state attainment): explicit 4-state credal set and gamble attaining E(g) - C(g) = 1/4."
+    - name: "rational_cyclic_replication"
+      informal: "Theorem 18 (Cyclic replication): rational-gamble block lifting preserves the Choquet integral and turns P(f) into the lifted natural extension."
+    - name: "pure_event_family_attains_exact"
+      informal: "Theorem 19 (Pure-event family): for every r >= 1, explicit space of 2 + sum_{j=1}^r (r+1)^j states attaining E(f) - C(f) = (r/(r+1))^(r+1)."
+    - name: "pure_event_supremum_tendsto_inv_e"
+      informal: "Proposition 20 (The 1/e limit): (r/(r+1))^(r+1) -> 1/e as r -> infinity."
+    - name: "pure_event_supremum_isLUB_and_unattained"
+      informal: "Corollary 21 (Pure-event supremum): the pure-event supremum over all finite spaces equals 1/e and is never attained."
