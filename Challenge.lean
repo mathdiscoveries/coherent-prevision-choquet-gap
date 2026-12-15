@@ -195,7 +195,7 @@ credal set `M` on `Fin n` and rational gamble `f i = c i / d i ∈ [0, 1]` (`d i
 there exist a credal set `M_lift` and unit-range gamble `f_lift` on `∑ i, d i` states satisfying
 `choquetIntegral (lowerProb M_lift) f_lift = choquetIntegral (lowerProb M) f` and
 `naturalExtension M_lift f_lift = lowerPrevision M f`. The compared type does not pin the lift;
-the Solution constructs it by uniform block replication and `L = lcm d` balanced cyclic events. -/
+the Solution supplies a uniform block lift (preserving level probabilities; `L = lcm d` cyclic events give the lower bound on `naturalExtension`). -/
 theorem rational_cyclic_replication {n : ℕ} (M : Set (Fin n → ℝ)) (hM : IsCredalSet M)
     (c d : Fin n → ℕ) (hd : ∀ i, 0 < d i) (hc : ∀ i, c i ≤ d i)
     (f : Fin n → ℝ) (hf : ∀ i, f i = (c i : ℝ) / (d i : ℝ)) :

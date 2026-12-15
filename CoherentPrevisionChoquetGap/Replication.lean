@@ -21,9 +21,13 @@ import Mathlib.Tactic.Ring
 Proves the cyclic replication and pure-event `1 / e` results:
 1. `rational_cyclic_replication` (existence-only comparison): given any credal set `M` on
    `Fin n` and rational gamble `f i = c i / d i ∈ [0, 1]`, proves existence of a credal set
-   `M_lift` and unit-range gamble `f_lift` on `∑ i, d i` states preserving the Choquet integral
-   with `naturalExtension M_lift f_lift = lowerPrevision M f`; the proof constructs the uniform
-   block-replicated lift and establishes both equalities via `L = lcm_i d_i` cyclic balanced events.
+   `M_lift` and unit-range gamble `f_lift` on `∑ i, d i` states with
+   `choquetIntegral (lowerProb M_lift) f_lift = choquetIntegral (lowerProb M) f` and
+   `naturalExtension M_lift f_lift = lowerPrevision M f`. The proof constructs the uniform
+   block-replicated lift: Choquet preservation follows directly because block replication
+   preserves all upper-level event lower probabilities, while the lifted natural-extension
+   equality combines `naturalExtension_le_lowerPrevision` (upper bound, via lifted prevision
+   preservation) with `L = lcm_i d_i` balanced cyclic events (lower bound).
 2. `pure_event_family_attains_exact` (existence-only comparison): specializes the replication
    construction to `extremalCredal r` and `extremalGamble r`, proving for every `r ≥ 1` the
    existence of a credal set and unit-range gamble on `N_r = 2 + ∑ j ∈ Icc 1 r, (r + 1)^j`
@@ -135,7 +139,9 @@ credal set `M` on `Fin n` and rational gamble `f i = c i / d i ∈ [0, 1]` (`d i
 there exist a credal set `M_lift` and unit-range gamble `f_lift` on `∑ i, d i` states satisfying
 `choquetIntegral (lowerProb M_lift) f_lift = choquetIntegral (lowerProb M) f` and
 `naturalExtension M_lift f_lift = lowerPrevision M f`. The compared type does not pin the lift;
-this proof constructs it by uniform block replication and `L = lcm d` balanced cyclic events. -/
+this proof constructs the uniform block-replicated lift (preserving upper-level event lower
+probabilities for the Choquet equality, and pairing lifted prevision equality with `L = lcm d`
+balanced cyclic events for the natural-extension equality). -/
 theorem rational_cyclic_replication {n : ℕ} (M : Set (Fin n → ℝ)) (hM : IsCredalSet M)
     (c d : Fin n → ℕ) (hd : ∀ i, 0 < d i) (hc : ∀ i, c i ≤ d i)
     (f : Fin n → ℝ) (hf : ∀ i, f i = (c i : ℝ) / (d i : ℝ)) :
