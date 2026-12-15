@@ -6,7 +6,7 @@
     }
   ],
   "title": "Exact Finite-Space Bounds and the Pure-Event 1/e Law for Coherent Lower Previsions, Event Sufficiency, and Choquet Integration",
-  "description": "For a credal set M on n states with lower prevision \\underline{P}, the Choquet integral C and natural extension \\underline{E} of its lower probability satisfy C<=\\underline{E}<=\\underline{P} on gambles with values in [0,1]. For such gambles taking at most k>= 2 values on n>= 2 states, \\underline{P}-C<=((k-2)/(k-1))^{k-1}<1/e, Hill and Kertz's stop-rule curve, attained with k=n for every n>= 2. Adapting a duality of \u0160kulj and Hable, the supremum of \\underline{P}-\\underline{E} over f in [0,1]^n equals the total-variation Hausdorff distance from the event core to M. The pure-event gap \\underline{E}-C vanishes for n<= 3 (known from de Cooman, Troffaes and Miranda) and has maximum 1/4 at n=4. A cyclic replication lemma for gambles with rational values c_i/d_i (0<= c_i<= d_i, d_i>0) gives \\underline{E}-C=(r/(r+1))^{r+1} on 2+\\sum_{j=1}^r(r+1)^j states for every r>= 1, tending to 1/e, so the pure-event supremum over all finite spaces is 1/e, never attained. Nine main results and six supporting statements are checked in Lean 4. Companion page and archive: https://mathdiscoveries.org/results/coherent-prevision-choquet-gap",
+  "description": "For a credal set M on n states with lower prevision \\underline{P}, the Choquet integral C and natural extension \\underline{E} of its lower probability satisfy C<=\\underline{E}<=\\underline{P} on gambles with values in [0,1]. For such gambles taking at most k>= 2 values on n>= 2 states, \\underline{P}-C<=((k-2)/(k-1))^{k-1}<1/e, Hill and Kertz's stop-rule curve, attained with k=n for every n>= 2. Adapting a duality of Škulj and Hable, the supremum of \\underline{P}-\\underline{E} over f in [0,1]^n equals the total-variation Hausdorff distance from the event core to M. The pure-event gap \\underline{E}-C vanishes for n<= 3 (known from de Cooman, Troffaes and Miranda) and has maximum 1/4 at n=4. A cyclic replication lemma for gambles with rational values c_i/d_i (0<= c_i<= d_i, d_i>0) gives \\underline{E}-C=(r/(r+1))^{r+1} on 2+\\sum_{j=1}^r(r+1)^j states for every r>= 1, tending to 1/e, so the pure-event supremum over all finite spaces is 1/e, never attained. Nine main results and six supporting statements are checked in Lean 4. Companion page and archive: https://mathdiscoveries.org/results/coherent-prevision-choquet-gap",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -21,6 +21,11 @@
     "total variation"
   ],
   "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25250407",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
     {
       "identifier": "https://mathdiscoveries.org/results/coherent-prevision-choquet-gap",
       "relation": "isSupplementTo",
