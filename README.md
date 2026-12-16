@@ -12,7 +12,7 @@ Companion write-up and archive: <https://mathdiscoveries.org/results/coherent-pr
 - `Solution.lean`: Re-exports `CoherentPrevisionChoquetGap` without introducing additional axioms or `sorry`.
 - `comparator.json`: Lists all 15 compared theorems under permitted axioms `propext`, `Classical.choice`, and `Quot.sound` (`0 sorry` outside `Challenge.lean`, `0 native_decide`).
 - `CoherentPrevisionChoquetGap/Sanity.lean`: Affirmative and negative definition checks across all 9 definitions plus 12 hypothesis-satisfiability witnesses covering all 12 binder-bearing compared theorems.
-- `CoherentPrevisionChoquetGap/Verify.lean` and `CoherentPrevisionChoquetGap/axioms.out`: `#print axioms` reports for all 114 public theorems in the main `CoherentPrevisionChoquetGap` library (15 compared + 99 supporting; `CoherentPrevisionChoquetGap/Sanity.lean` is audited separately).
+- `CoherentPrevisionChoquetGap/Verify.lean` and `CoherentPrevisionChoquetGap/axioms.out`: `#print axioms` reports for the 114 explicitly listed public declarations in the main `CoherentPrevisionChoquetGap` library (15 compared + 99 supporting; `CoherentPrevisionChoquetGap/Sanity.lean` is audited separately).
 - `CoherentPrevisionChoquetGap/receipt.json` and `CoherentPrevisionChoquetGap/fidelity.json`: Kernel verification receipt and automated statement-fidelity assessment (`15 of 15` claims exact, `0` blocking reds).
 
 ## Build and Comparator Replay
