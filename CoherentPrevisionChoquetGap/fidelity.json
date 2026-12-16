@@ -12,7 +12,7 @@
     "specification_definitions": 0,
     "compared_theorems": 15,
     "supporting": 99,
-    "note": "The 114 axiom reports cover the main CoherentPrevisionChoquetGap library: 15 compared theorems (nine main and six supporting) plus 99 supporting theorems. The nine public definitions and the Sanity module are audited separately. Four existential results (C7, C10, C11, C12) are compared as existence-only statements matching their Challenge.lean types, with explicit constructions supplied as witnesses in the Solution."
+    "note": "The 114 axiom reports cover the main CoherentPrevisionChoquetGap library: 15 compared theorems (nine main and six supporting) plus 99 supporting theorems and lemmas. The nine specification definitions from Challenge.lean (assessed in domain_model_checks) and the Sanity module are audited separately. Four existential results (C7, C10, C11, C12) are compared as existence-only statements matching their Challenge.lean types, with explicit constructions supplied as witnesses in the Solution."
   },
   "domain_model_checks": [
     {

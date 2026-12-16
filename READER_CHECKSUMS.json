@@ -399,16 +399,16 @@
     },
     {
       "path": "CoherentPrevisionChoquetGap/fidelity.json",
-      "source_sha256": "8fc0f2667c6f1dac79542939c9d77e4ebdd27b27da66624dba3c1bd664a39746",
+      "source_sha256": "c366b4c261f5a4716269e473d62ef46feadeba26cb314228382ba419668297ad",
       "source_lines": 752,
-      "reader_sha256": "651cb995108650cf015884a59eab8f22574a651f15b834af70373514e68cac62",
+      "reader_sha256": "53dfe154f42e8da0b1f780c8f926552b81061d38a0ce97be4ce0d44173980397",
       "reader_lines": 688,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "CoherentPrevisionChoquetGap/receipt.json",
-      "source_sha256": "7086427b04d1890d610b6888601f24f27ad573ddab91a7f4395a68d6827249b3",
-      "source_lines": 2223,
+      "source_sha256": "eeb047e35e85d1f2b8e1aab3b3a7eb956aeb3f414f5f584bd5500c5a7b67d24a",
+      "source_lines": 2225,
       "reader_sha256": "6cae1bc6bb76034d7b14be26b8815c6eadb621932a9f5c256c100129a54c7675",
       "reader_lines": 1999,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
