@@ -217,6 +217,25 @@ sources:
     location: "https://arxiv.org/abs/2603.27270"
     relationship: background
     note: "arXiv:2603.27270 (2026). Related background logged in the prior-work review."
+  - title: "Weakly Consistent Extensions of Lower Previsions"
+    authors:
+      - "Renato Pelessoni"
+      - "Paolo Vicig"
+    id: "arXiv:1803.09940"
+    type: paper
+    location: "https://arxiv.org/abs/1803.09940"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Data-based decisions under complex uncertainty"
+    authors:
+      - "Robert Hable"
+    id: "Hable-2009-LMU-PhD-thesis"
+    type: other
+    location: "https://edoc.ub.uni-muenchen.de/"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "PhD thesis, LMU Munich (2009), Lemma 6.7 (secondary attribution via Škulj and Hable 2009; full text unread). Published/alternate record: doi:10.5282/edoc.9874."
 
 related_formalizations: []
 
