@@ -31,7 +31,7 @@ Key attributed antecedents and related literature cited in the companion preprin
 - T. P. Hill and R. P. Kertz, *Stop rule inequalities for uniformly bounded sequences of random variables*, Trans. Amer. Math. Soc. 278 (1983), 197-207, `doi:10.1090/s0002-9947-1983-0697070-7` (scalar curve `((k-2)/(k-1))^(k-1)`).
 - D. Skulj and R. Hable, *Coefficients of ergodicity for imprecise Markov chains*, ISIPTA '09, Durham (2009), `http://www.sipta.org/isipta09/proceedings/papers/s039.pdf` (total-variation Hausdorff duality, Theorem 1).
 - D. Skulj and R. Hable, *Coefficients of ergodicity for Markov chains with uncertain parameters*, Metrika 76 (2013), 107-133, `doi:10.1007/s00184-011-0378-0`.
-- R. Hable, *Data-based decisions under complex uncertainty*, PhD thesis, LMU Munich (2009), Lemma 6.7 (secondary attribution via Skulj and Hable 2009; full text unread).
+- R. Hable, *Data-based decisions under complex uncertainty*, PhD thesis, LMU Munich (2009), Lemma 6.7 (secondary attribution via Skulj and Hable 2009; full text unread) ([doi:10.5282/edoc.9874](https://doi.org/10.5282/edoc.9874)).
 - G. de Cooman, M. C. M. Troffaes, and E. Miranda, *n-Monotone exact functionals*, J. Math. Anal. Appl. 347(1) (2008), 143-156, `doi:10.1016/j.jmaa.2008.05.071`, `arXiv:0801.1962` (Counterexample 1 and Theorem 11 imply the known `n <= 3` vanishing `pure_event_gap_le_three_eq_zero`, citing P. Walley, Warwick Statistics Research Report 22, 1981, as secondary attribution; included in Lean 4 as a self-contained baseline alongside the `n = 4` optimization and pure-event `1/e` law).
 - G. Choquet, *Theory of capacities*, Ann. Inst. Fourier 5 (1954), 131-295, `doi:10.5802/aif.53`.
 - S. Doria, R. Mesiar, and A. Seliga, *Integral representation of coherent lower previsions by super-additive integrals*, Axioms (2020), `doi:10.3390/axioms9020043`.
@@ -44,12 +44,11 @@ Key attributed antecedents and related literature cited in the companion preprin
 - I. Montes, E. Miranda, and P. Vicig, *2-monotone outer approximations of coherent lower probabilities*, IJAR 101 (2018), 181-205, `doi:10.1016/j.ijar.2018.07.004`.
 - D. Nieto-Barba, E. Miranda, and I. Montes, *The total variation distance for comparing non-additive measures*, IJUFKS (2025), `doi:10.1142/s0218488525400112`.
 - L. S. Shapley, *Cores of convex games*, Int. J. Game Theory 1 (1971), 11-26, `doi:10.1007/bf01753431`.
-- D. Skulj, *Perturbation bounds for imprecise Markov chains* (2016), `arXiv:1602.08901`.
+- D. Skulj, *Perturbation bounds and degree of imprecision for uniquely convergent imprecise Markov chains* (2016), `arXiv:1602.08901`.
 - D. Skulj, *Error bounds for finite approximations of coherent lower previsions on finite probability spaces* (2019), `arXiv:1609.05661`.
 - D. Skulj, *Normal cones corresponding to credal sets of lower probabilities* (2022), `arXiv:2201.10161`.
 - M. C. M. Troffaes and G. de Cooman, *Lower Previsions*, Wiley (2014), `doi:10.1002/9781118762622`.
 - Z. Wang and G. J. Klir, *Choquet integrals and natural extensions of lower probabilities*, IJAR 16 (1997), 137-147, `doi:10.1016/s0888-613x(96)00078-3`.
-
-Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.
 - Renato Pelessoni, Paolo Vicig, "Weakly Consistent Extensions of Lower Previsions" ([arXiv:1803.09940](https://arxiv.org/abs/1803.09940)).
-- R. Hable, *Data-based decisions under complex uncertainty*, PhD thesis, LMU Munich (2009), Lemma 6.7 (secondary attribution via Skulj and Hable 2009; full text unread) ([doi:10.5282/edoc.9874](https://doi.org/10.5282/edoc.9874)).
+
+Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after the audit, with its Lean code unchanged, also carries its digest at the audit.
