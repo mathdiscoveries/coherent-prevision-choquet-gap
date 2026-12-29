@@ -21,7 +21,7 @@ Proves the small-space pure-event results:
    `f ∈ [0, 1]^4`, `naturalExtension M f - choquetIntegral (lowerProb M) f ≤ 1 / 4`.
 3. `pure_event_gap_four_attained` (existence-only comparison): existence of a 4-state credal
    set `M` and unit-range gamble `f` attaining `naturalExtension M f - choquetIntegral (lowerProb M) f = 1 / 4`,
-   witnessed by the 2-vertex credal set `M₄'` and `fourMidGamble`.
+   witnessed by the two-vertex hull defined locally as `M` in the proof and by `fourMidGamble`.
 
 The 4-state upper bound uses a direct 3-step lexicographic minimization on the compact event
 core `eventCore M` for each of the two sub-triangles `b + c ≤ 1` and `b + c ≥ 1` of the sorted
@@ -482,7 +482,8 @@ lemma exists_core_witness_lower_triangle {M : Set (Fin 4 → ℝ)} (hM : IsCreda
   have hq_core : q ∈ eventCore M := hqC₂.1.1
   have hq3 : q 3 = P {3} := hqC₂.1.2
   have hq23 : q 2 + q 3 = P {2, 3} := hqC₂.2
-  -- Transfer `(0, 1)` keeps `q 2, q 3` fixed (stays in `C₂`) and strictly lowers `q 1`
+  -- A positive transfer from 1 to 0 fixes `q 2, q 3` and lowers `q 1`.
+  -- If it remained in the core, it would stay in `C₂`, contradicting minimality.
   have hno01 : ∀ ε : ℝ, 0 < ε →
       (fun k : Fin 4 => q k + (if k = 0 then ε else 0) - (if k = 1 then ε else 0)) ∉
         eventCore M := by
@@ -663,7 +664,8 @@ lemma exists_core_witness_upper_triangle {M : Set (Fin 4 → ℝ)} (hM : IsCreda
   have hq_core : q ∈ eventCore M := hqD₂.1.1
   have hq123 : q 1 + q 2 + q 3 = P {1, 2, 3} := hqD₂.1.2
   have hq23 : q 2 + q 3 = P {2, 3} := hqD₂.2
-  -- Transfer `(2, 3)` preserves `q 1 + q 2 + q 3` and `q 2 + q 3` (stays in `D₂`) and lowers `q 3`
+  -- A positive transfer from 3 to 2 preserves `q 1 + q 2 + q 3` and `q 2 + q 3` and lowers `q 3`.
+  -- If it remained in the core, it would stay in `D₂`, contradicting minimality.
   have hno23 : ∀ ε : ℝ, 0 < ε →
       (fun k : Fin 4 => q k + (if k = 2 then ε else 0) - (if k = 3 then ε else 0)) ∉
         eventCore M := by

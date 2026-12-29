@@ -1,7 +1,8 @@
 {
   "status": "PASS",
   "verify_file": "CoherentPrevisionChoquetGap/Verify.lean",
-  "print_axioms_statements": 114,
+  "declarations_verified": 114,
+  "axioms_stdout_sha256": "befd95b0a80a327631aafd422556368e6b55cd8d2647c395ee1d6ca60eae4894",
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -391,560 +392,6 @@
     },
     "errors": []
   },
-  "target": "CoherentPrevisionChoquetGap",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "CoherentPrevisionChoquetGap/Sanity.lean",
-  "source_files": 10,
-  "sources_sha256": "087fa7767a842ccb42a81ea02cdb685dce8f7ae88d0d4adc65fc46d7d5c5d5ee",
-  "per_file_sha256": {
-    "CoherentPrevisionChoquetGap.lean": "9421563254652937c824d947c3cab8ae993f7a0851b8ba13c636421ef08e6a16",
-    "CoherentPrevisionChoquetGap/Attainment.lean": "e81c3635e8012038e3169f593ca35b60102cf3497b59b93129f780121787e8ad",
-    "CoherentPrevisionChoquetGap/Basic.lean": "ccc4d3d429bf5a8a39dda895b3af6596fa77b2ca08a1a82224d42ac47fa557ce",
-    "CoherentPrevisionChoquetGap/Defs.lean": "fad363c0b0447fa3aa792d892f8f10cde30d2bb3293d4cab7f8ccc2e013293ec",
-    "CoherentPrevisionChoquetGap/Duality.lean": "4bd7ea9b37ba7ec7e2015750a655104cd6bba0004afcda8183792e84eacf78d7",
-    "CoherentPrevisionChoquetGap/Replication.lean": "a5af7f12a8f472c82f0b4166df08410f9514cd1817db9f9d58c2968df58789e5",
-    "CoherentPrevisionChoquetGap/Sanity.lean": "ecea830572500933288d909e30ea3feb8dddd7a93189c9be6f095839e3088e43",
-    "CoherentPrevisionChoquetGap/SmallSpace.lean": "138f8102709fe1f89db2d8d132d89713c015f229fc649506d88595fc1789a64f",
-    "CoherentPrevisionChoquetGap/UpperBound.lean": "2ab5f9361f44072d8ae3e52da1008295574f7da1df6bdf83f65dd705e1f4fef8",
-    "CoherentPrevisionChoquetGap/Verify.lean": "65999145f217b98073da0cf6498d7353498569dee7a9f9add5025cdc9e3ae0a2"
-  },
-  "inputs_sha256": {
-    "CoherentPrevisionChoquetGap/Verify.lean": "65999145f217b98073da0cf6498d7353498569dee7a9f9add5025cdc9e3ae0a2",
-    "CoherentPrevisionChoquetGap.lean": "9421563254652937c824d947c3cab8ae993f7a0851b8ba13c636421ef08e6a16",
-    "CoherentPrevisionChoquetGap/Attainment.lean": "e81c3635e8012038e3169f593ca35b60102cf3497b59b93129f780121787e8ad",
-    "CoherentPrevisionChoquetGap/Basic.lean": "ccc4d3d429bf5a8a39dda895b3af6596fa77b2ca08a1a82224d42ac47fa557ce",
-    "CoherentPrevisionChoquetGap/Defs.lean": "fad363c0b0447fa3aa792d892f8f10cde30d2bb3293d4cab7f8ccc2e013293ec",
-    "CoherentPrevisionChoquetGap/Duality.lean": "4bd7ea9b37ba7ec7e2015750a655104cd6bba0004afcda8183792e84eacf78d7",
-    "CoherentPrevisionChoquetGap/Replication.lean": "a5af7f12a8f472c82f0b4166df08410f9514cd1817db9f9d58c2968df58789e5",
-    "CoherentPrevisionChoquetGap/SmallSpace.lean": "138f8102709fe1f89db2d8d132d89713c015f229fc649506d88595fc1789a64f",
-    "CoherentPrevisionChoquetGap/UpperBound.lean": "2ab5f9361f44072d8ae3e52da1008295574f7da1df6bdf83f65dd705e1f4fef8",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "3683f9f8cdd0d2a85f13968664361f754d1baab1f5086bb0f692b2f9ef6c85db"
-  },
-  "per_file_code_signatures": {
-    "CoherentPrevisionChoquetGap.lean": {
-      "code_sha256": "1b772256098c0236a94b53c83dd789d7a9684883cb9b160e446f2ac7708d8750",
-      "code_lines": 8,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoherentPrevisionChoquetGap/Attainment.lean": {
-      "code_sha256": "8b1ea3fd1fb8b18fcf9fe841e414802b9fb4ec9411f5fdfe7f3a9c1be392f295",
-      "code_lines": 530,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          431,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoherentPrevisionChoquetGap/Basic.lean": {
-      "code_sha256": "f76095232ece2a8d5e2292695253554aa8e463680f71433be396e2b8f0043071",
-      "code_lines": 795,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          69,
-          false,
-          "mod_doc"
-        ],
-        [
-          94,
-          false,
-          "mod_doc"
-        ],
-        [
-          250,
-          false,
-          "mod_doc"
-        ],
-        [
-          360,
-          false,
-          "mod_doc"
-        ],
-        [
-          373,
-          false,
-          "decl_doc"
-        ],
-        [
-          378,
-          false,
-          "decl_doc"
-        ],
-        [
-          383,
-          false,
-          "mod_doc"
-        ],
-        [
-          492,
-          false,
-          "mod_doc"
-        ],
-        [
-          584,
-          false,
-          "mod_doc"
-        ],
-        [
-          584,
-          false,
-          "decl_doc"
-        ],
-        [
-          748,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoherentPrevisionChoquetGap/Defs.lean": {
-      "code_sha256": "b2b0afb1007e39d8827f91ee1c329324b3a4b261210c08249bc26b23f8b89b52",
-      "code_lines": 31,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          28,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoherentPrevisionChoquetGap/Duality.lean": {
-      "code_sha256": "38eb514dce5c1ba435c99d2f2704416e6b9631484c7dc9d929862de67365efa0",
-      "code_lines": 245,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          60,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoherentPrevisionChoquetGap/Replication.lean": {
-      "code_sha256": "70b48ca28c33d18eabf73cf23400b65d763fcc2e96c604df06746c751b78d842",
-      "code_lines": 400,
-      "doc_slots": [
-        [
-          11,
-          false,
-          "mod_doc"
-        ],
-        [
-          13,
-          false,
-          "mod_doc"
-        ],
-        [
-          100,
-          false,
-          "mod_doc"
-        ],
-        [
-          100,
-          false,
-          "decl_doc"
-        ],
-        [
-          289,
-          false,
-          "mod_doc"
-        ],
-        [
-          289,
-          false,
-          "decl_doc"
-        ],
-        [
-          362,
-          false,
-          "decl_doc"
-        ],
-        [
-          373,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoherentPrevisionChoquetGap/Sanity.lean": {
-      "code_sha256": "a63625b91fb5cb683da969de0cb26fb81b8700ab9adb22036fbc8c9c9cd49318",
-      "code_lines": 199,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          25,
-          false,
-          "mod_doc"
-        ],
-        [
-          38,
-          false,
-          "mod_doc"
-        ],
-        [
-          51,
-          false,
-          "mod_doc"
-        ],
-        [
-          61,
-          false,
-          "mod_doc"
-        ],
-        [
-          70,
-          false,
-          "mod_doc"
-        ],
-        [
-          82,
-          false,
-          "mod_doc"
-        ],
-        [
-          104,
-          false,
-          "mod_doc"
-        ],
-        [
-          116,
-          false,
-          "mod_doc"
-        ],
-        [
-          125,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoherentPrevisionChoquetGap/SmallSpace.lean": {
-      "code_sha256": "d608ee2a17da1723d8c2c2394b5fe423f8a9cbfa3eb39eee962b6ff9b01d21a1",
-      "code_lines": 854,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          178,
-          false,
-          "mod_doc"
-        ],
-        [
-          233,
-          false,
-          "decl_doc"
-        ],
-        [
-          296,
-          false,
-          "decl_doc"
-        ],
-        [
-          321,
-          false,
-          "decl_doc"
-        ],
-        [
-          478,
-          false,
-          "decl_doc"
-        ],
-        [
-          662,
-          false,
-          "decl_doc"
-        ],
-        [
-          762,
-          false,
-          "mod_doc"
-        ],
-        [
-          762,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoherentPrevisionChoquetGap/UpperBound.lean": {
-      "code_sha256": "08c4202c061ad5302ee2bd6a1a37baa8cc3a23a85e562afd54e3c998382e6434",
-      "code_lines": 749,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          53,
-          false,
-          "decl_doc"
-        ],
-        [
-          188,
-          false,
-          "mod_doc"
-        ],
-        [
-          211,
-          false,
-          "decl_doc"
-        ],
-        [
-          362,
-          false,
-          "mod_doc"
-        ],
-        [
-          421,
-          false,
-          "decl_doc"
-        ],
-        [
-          596,
-          false,
-          "mod_doc"
-        ],
-        [
-          596,
-          false,
-          "decl_doc"
-        ],
-        [
-          738,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CoherentPrevisionChoquetGap/Verify.lean": {
-      "code_sha256": "9fca3e8f1485ef8c45b84a020239bf984a8bd047a6a532d2b07a8714f8c87dc0",
-      "code_lines": 116,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "3683f9f8cdd0d2a85f13968664361f754d1baab1f5086bb0f692b2f9ef6c85db",
-    "lakefile.toml": "5c5c5918ad93e8aec1ff2583abeba4cf83b18a64ce0cfe790075bbcbcd475848"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "CoherentPrevisionChoquetGap.Sanity.tvHausdorffCore_extremal_one_ne_zero",
-      "CoherentPrevisionChoquetGap.Sanity.simultaneous_event_core_attainment_nonvacuous",
-      "CoherentPrevisionChoquetGap.Sanity.credal_choquet_gap_le_finite_range_nonvacuous",
-      "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_extremal_one_ne_lowerPrevision",
-      "CoherentPrevisionChoquetGap.Sanity.tvHausdorffCore_extremal_one",
-      "CoherentPrevisionChoquetGap.Sanity.not_isCredalSet_two_points",
-      "CoherentPrevisionChoquetGap.Sanity.not_isProbDist_bad_sum",
-      "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_additive_sanity",
-      "CoherentPrevisionChoquetGap.Sanity.choquet_le_naturalExtension_nonvacuous",
-      "CoherentPrevisionChoquetGap.Sanity.credal_choquet_gap_le_exact_nonvacuous",
-      "CoherentPrevisionChoquetGap.Sanity.pure_event_gap_le_three_eq_zero_nonvacuous",
-      "CoherentPrevisionChoquetGap.Sanity.tvDist_self_eq_zero",
-      "CoherentPrevisionChoquetGap.Sanity.naturalExtension_ne_lowerPrevision_extremal_one",
-      "CoherentPrevisionChoquetGap.Sanity.rational_cyclic_replication_nonvacuous",
-      "CoherentPrevisionChoquetGap.Sanity.lowerPrevision_extremal_one_ne_zero",
-      "CoherentPrevisionChoquetGap.Sanity.not_isCredalSet_empty",
-      "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_eq_sorted_perm_sum_nonvacuous",
-      "CoherentPrevisionChoquetGap.Sanity.pure_event_family_attains_exact_nonvacuous",
-      "CoherentPrevisionChoquetGap.Sanity.tvDist_point_masses_ne_zero",
-      "CoherentPrevisionChoquetGap.Sanity.eventCore_contains_off_chain_witness",
-      "CoherentPrevisionChoquetGap.Sanity.lowerPrevision_extremal_one",
-      "CoherentPrevisionChoquetGap.Sanity.not_mem_eventCore_violating_singleton",
-      "CoherentPrevisionChoquetGap.Sanity.isProbDist_uniform_two",
-      "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_extremal_one",
-      "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_ne_naturalExtension_four_witness",
-      "CoherentPrevisionChoquetGap.Sanity.not_isProbDist_neg_entry",
-      "CoherentPrevisionChoquetGap.Sanity.lowerProb_singleton_event",
-      "CoherentPrevisionChoquetGap.Sanity.naturalExtension_extremal_one",
-      "CoherentPrevisionChoquetGap.Sanity.tvDist_point_masses_eq_one",
-      "CoherentPrevisionChoquetGap.Sanity.lowerProb_extremal_three_ne_one",
-      "CoherentPrevisionChoquetGap.Sanity.exists_tight_of_no_transfer_nonvacuous",
-      "CoherentPrevisionChoquetGap.Sanity.isCredalSet_singleton_point",
-      "CoherentPrevisionChoquetGap.Sanity.tvHausdorff_duality_nonvacuous",
-      "CoherentPrevisionChoquetGap.Sanity.naturalExtension_le_lowerPrevision_nonvacuous",
-      "CoherentPrevisionChoquetGap.Sanity.isProbDist_point_zero",
-      "CoherentPrevisionChoquetGap.Sanity.pure_event_gap_four_le_quarter_nonvacuous"
-    ],
-    "nonvacuous_witnesses": 12,
-    "positive_tests": 13,
-    "negative_tests": 11,
-    "errors": []
-  },
-  "declarations_verified": 114,
-  "axioms_stdout_sha256": "befd95b0a80a327631aafd422556368e6b55cd8d2647c395ee1d6ca60eae4894",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -1096,9 +543,10 @@
       "CoherentPrevisionChoquetGap.tvHausdorffCore (CoherentPrevisionChoquetGap.Defs)"
     ],
     "custom_definition_count": 29,
-    "spec_comparator_checked": 25,
+    "spec_comparator_checked": 26,
     "spec_comparator_theorems_checked": 15,
-    "spec_comparator_definitions_checked": 10,
+    "spec_comparator_definitions_checked": 11,
+    "spec_helpers_compared": [],
     "spec_mismatches": []
   },
   "kernel_fidelity": {
@@ -1988,6 +1436,558 @@
         "CoherentPrevisionChoquetGap.Sanity.tvHausdorffCore_extremal_one_ne_zero"
       ]
     }
+  },
+  "target": "CoherentPrevisionChoquetGap",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "CoherentPrevisionChoquetGap/Sanity.lean",
+  "source_files": 10,
+  "sources_sha256": "0a957926e52966b50b1ad1e4451653f5b547c6c2a5bde20ab7b7834cfafd518f",
+  "per_file_sha256": {
+    "CoherentPrevisionChoquetGap.lean": "9421563254652937c824d947c3cab8ae993f7a0851b8ba13c636421ef08e6a16",
+    "CoherentPrevisionChoquetGap/Attainment.lean": "e81c3635e8012038e3169f593ca35b60102cf3497b59b93129f780121787e8ad",
+    "CoherentPrevisionChoquetGap/Basic.lean": "ad0ebc9386ba38777a149d687db25c811cac6cb4c255f3680a22726efad8950b",
+    "CoherentPrevisionChoquetGap/Defs.lean": "fad363c0b0447fa3aa792d892f8f10cde30d2bb3293d4cab7f8ccc2e013293ec",
+    "CoherentPrevisionChoquetGap/Duality.lean": "4bd7ea9b37ba7ec7e2015750a655104cd6bba0004afcda8183792e84eacf78d7",
+    "CoherentPrevisionChoquetGap/Replication.lean": "125aba3a18fac5490ce74cc5435553ec0b908215d7d788747fd47618a82a4c85",
+    "CoherentPrevisionChoquetGap/Sanity.lean": "ecea830572500933288d909e30ea3feb8dddd7a93189c9be6f095839e3088e43",
+    "CoherentPrevisionChoquetGap/SmallSpace.lean": "73d8672d2facdf592d7129a5cd7e64c2d3bdcabda8e1fa00a2dd23549c98cd26",
+    "CoherentPrevisionChoquetGap/UpperBound.lean": "3e9513d6a34d91de75a71b8c8890721b574be5ac65e5dc80a3e0af1072ffb9fa",
+    "CoherentPrevisionChoquetGap/Verify.lean": "65999145f217b98073da0cf6498d7353498569dee7a9f9add5025cdc9e3ae0a2"
+  },
+  "inputs_sha256": {
+    "CoherentPrevisionChoquetGap/Verify.lean": "65999145f217b98073da0cf6498d7353498569dee7a9f9add5025cdc9e3ae0a2",
+    "CoherentPrevisionChoquetGap.lean": "9421563254652937c824d947c3cab8ae993f7a0851b8ba13c636421ef08e6a16",
+    "CoherentPrevisionChoquetGap/Attainment.lean": "e81c3635e8012038e3169f593ca35b60102cf3497b59b93129f780121787e8ad",
+    "CoherentPrevisionChoquetGap/Basic.lean": "ad0ebc9386ba38777a149d687db25c811cac6cb4c255f3680a22726efad8950b",
+    "CoherentPrevisionChoquetGap/Defs.lean": "fad363c0b0447fa3aa792d892f8f10cde30d2bb3293d4cab7f8ccc2e013293ec",
+    "CoherentPrevisionChoquetGap/Duality.lean": "4bd7ea9b37ba7ec7e2015750a655104cd6bba0004afcda8183792e84eacf78d7",
+    "CoherentPrevisionChoquetGap/Replication.lean": "125aba3a18fac5490ce74cc5435553ec0b908215d7d788747fd47618a82a4c85",
+    "CoherentPrevisionChoquetGap/SmallSpace.lean": "73d8672d2facdf592d7129a5cd7e64c2d3bdcabda8e1fa00a2dd23549c98cd26",
+    "CoherentPrevisionChoquetGap/UpperBound.lean": "3e9513d6a34d91de75a71b8c8890721b574be5ac65e5dc80a3e0af1072ffb9fa",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "3683f9f8cdd0d2a85f13968664361f754d1baab1f5086bb0f692b2f9ef6c85db"
+  },
+  "per_file_code_signatures": {
+    "CoherentPrevisionChoquetGap.lean": {
+      "code_sha256": "1b772256098c0236a94b53c83dd789d7a9684883cb9b160e446f2ac7708d8750",
+      "code_lines": 8,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoherentPrevisionChoquetGap/Attainment.lean": {
+      "code_sha256": "8b1ea3fd1fb8b18fcf9fe841e414802b9fb4ec9411f5fdfe7f3a9c1be392f295",
+      "code_lines": 530,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          431,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoherentPrevisionChoquetGap/Basic.lean": {
+      "code_sha256": "f76095232ece2a8d5e2292695253554aa8e463680f71433be396e2b8f0043071",
+      "code_lines": 795,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          69,
+          false,
+          "mod_doc"
+        ],
+        [
+          94,
+          false,
+          "mod_doc"
+        ],
+        [
+          250,
+          false,
+          "mod_doc"
+        ],
+        [
+          360,
+          false,
+          "mod_doc"
+        ],
+        [
+          373,
+          false,
+          "decl_doc"
+        ],
+        [
+          378,
+          false,
+          "decl_doc"
+        ],
+        [
+          383,
+          false,
+          "mod_doc"
+        ],
+        [
+          492,
+          false,
+          "mod_doc"
+        ],
+        [
+          584,
+          false,
+          "mod_doc"
+        ],
+        [
+          584,
+          false,
+          "decl_doc"
+        ],
+        [
+          748,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoherentPrevisionChoquetGap/Defs.lean": {
+      "code_sha256": "b2b0afb1007e39d8827f91ee1c329324b3a4b261210c08249bc26b23f8b89b52",
+      "code_lines": 31,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoherentPrevisionChoquetGap/Duality.lean": {
+      "code_sha256": "38eb514dce5c1ba435c99d2f2704416e6b9631484c7dc9d929862de67365efa0",
+      "code_lines": 245,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoherentPrevisionChoquetGap/Replication.lean": {
+      "code_sha256": "70b48ca28c33d18eabf73cf23400b65d763fcc2e96c604df06746c751b78d842",
+      "code_lines": 400,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          100,
+          false,
+          "mod_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          289,
+          false,
+          "mod_doc"
+        ],
+        [
+          289,
+          false,
+          "decl_doc"
+        ],
+        [
+          362,
+          false,
+          "decl_doc"
+        ],
+        [
+          373,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoherentPrevisionChoquetGap/Sanity.lean": {
+      "code_sha256": "a63625b91fb5cb683da969de0cb26fb81b8700ab9adb22036fbc8c9c9cd49318",
+      "code_lines": 199,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          25,
+          false,
+          "mod_doc"
+        ],
+        [
+          38,
+          false,
+          "mod_doc"
+        ],
+        [
+          51,
+          false,
+          "mod_doc"
+        ],
+        [
+          61,
+          false,
+          "mod_doc"
+        ],
+        [
+          70,
+          false,
+          "mod_doc"
+        ],
+        [
+          82,
+          false,
+          "mod_doc"
+        ],
+        [
+          104,
+          false,
+          "mod_doc"
+        ],
+        [
+          116,
+          false,
+          "mod_doc"
+        ],
+        [
+          125,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoherentPrevisionChoquetGap/SmallSpace.lean": {
+      "code_sha256": "d608ee2a17da1723d8c2c2394b5fe423f8a9cbfa3eb39eee962b6ff9b01d21a1",
+      "code_lines": 854,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          178,
+          false,
+          "mod_doc"
+        ],
+        [
+          233,
+          false,
+          "decl_doc"
+        ],
+        [
+          296,
+          false,
+          "decl_doc"
+        ],
+        [
+          321,
+          false,
+          "decl_doc"
+        ],
+        [
+          478,
+          false,
+          "decl_doc"
+        ],
+        [
+          662,
+          false,
+          "decl_doc"
+        ],
+        [
+          762,
+          false,
+          "mod_doc"
+        ],
+        [
+          762,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoherentPrevisionChoquetGap/UpperBound.lean": {
+      "code_sha256": "08c4202c061ad5302ee2bd6a1a37baa8cc3a23a85e562afd54e3c998382e6434",
+      "code_lines": 749,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          188,
+          false,
+          "mod_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          362,
+          false,
+          "mod_doc"
+        ],
+        [
+          421,
+          false,
+          "decl_doc"
+        ],
+        [
+          596,
+          false,
+          "mod_doc"
+        ],
+        [
+          596,
+          false,
+          "decl_doc"
+        ],
+        [
+          738,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CoherentPrevisionChoquetGap/Verify.lean": {
+      "code_sha256": "9fca3e8f1485ef8c45b84a020239bf984a8bd047a6a532d2b07a8714f8c87dc0",
+      "code_lines": 116,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "3683f9f8cdd0d2a85f13968664361f754d1baab1f5086bb0f692b2f9ef6c85db",
+    "lakefile.toml": "5c5c5918ad93e8aec1ff2583abeba4cf83b18a64ce0cfe790075bbcbcd475848"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "CoherentPrevisionChoquetGap.Sanity.tvHausdorffCore_extremal_one_ne_zero",
+      "CoherentPrevisionChoquetGap.Sanity.simultaneous_event_core_attainment_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.credal_choquet_gap_le_finite_range_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_extremal_one_ne_lowerPrevision",
+      "CoherentPrevisionChoquetGap.Sanity.tvHausdorffCore_extremal_one",
+      "CoherentPrevisionChoquetGap.Sanity.not_isCredalSet_two_points",
+      "CoherentPrevisionChoquetGap.Sanity.not_isProbDist_bad_sum",
+      "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_additive_sanity",
+      "CoherentPrevisionChoquetGap.Sanity.choquet_le_naturalExtension_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.credal_choquet_gap_le_exact_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.pure_event_gap_le_three_eq_zero_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.tvDist_self_eq_zero",
+      "CoherentPrevisionChoquetGap.Sanity.naturalExtension_ne_lowerPrevision_extremal_one",
+      "CoherentPrevisionChoquetGap.Sanity.rational_cyclic_replication_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.lowerPrevision_extremal_one_ne_zero",
+      "CoherentPrevisionChoquetGap.Sanity.not_isCredalSet_empty",
+      "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_eq_sorted_perm_sum_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.pure_event_family_attains_exact_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.tvDist_point_masses_ne_zero",
+      "CoherentPrevisionChoquetGap.Sanity.eventCore_contains_off_chain_witness",
+      "CoherentPrevisionChoquetGap.Sanity.lowerPrevision_extremal_one",
+      "CoherentPrevisionChoquetGap.Sanity.not_mem_eventCore_violating_singleton",
+      "CoherentPrevisionChoquetGap.Sanity.isProbDist_uniform_two",
+      "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_extremal_one",
+      "CoherentPrevisionChoquetGap.Sanity.choquetIntegral_ne_naturalExtension_four_witness",
+      "CoherentPrevisionChoquetGap.Sanity.not_isProbDist_neg_entry",
+      "CoherentPrevisionChoquetGap.Sanity.lowerProb_singleton_event",
+      "CoherentPrevisionChoquetGap.Sanity.naturalExtension_extremal_one",
+      "CoherentPrevisionChoquetGap.Sanity.tvDist_point_masses_eq_one",
+      "CoherentPrevisionChoquetGap.Sanity.lowerProb_extremal_three_ne_one",
+      "CoherentPrevisionChoquetGap.Sanity.exists_tight_of_no_transfer_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.isCredalSet_singleton_point",
+      "CoherentPrevisionChoquetGap.Sanity.tvHausdorff_duality_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.naturalExtension_le_lowerPrevision_nonvacuous",
+      "CoherentPrevisionChoquetGap.Sanity.isProbDist_point_zero",
+      "CoherentPrevisionChoquetGap.Sanity.pure_event_gap_four_le_quarter_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 12,
+    "positive_tests": 13,
+    "negative_tests": 11,
+    "errors": []
   },
   "reader_copy_rewrites": {
     "lake-manifest.json": {

@@ -19,8 +19,9 @@ import Mathlib.Tactic.Ring
 # Rational-Gamble Cyclic Replication and the Pure-Event `1 / e` Law
 
 Proves the cyclic replication and pure-event `1 / e` results:
-1. `rational_cyclic_replication` (existence-only comparison): given any credal set `M` on
-   `Fin n` and rational gamble `f i = c i / d i ∈ [0, 1]`, proves existence of a credal set
+1. `rational_cyclic_replication` (existence-only comparison) takes a credal set `M` on
+   `Fin n`, natural numbers `c i` and `d i` with `0 < d i` and `c i ≤ d i` at each state,
+   and a real gamble `f i = c i / d i`. It proves the existence of a credal set
    `M_lift` and unit-range gamble `f_lift` on `∑ i, d i` states with
    `choquetIntegral (lowerProb M_lift) f_lift = choquetIntegral (lowerProb M) f` and
    `naturalExtension M_lift f_lift = lowerPrevision M f`. The proof constructs the uniform
@@ -34,7 +35,8 @@ Proves the cyclic replication and pure-event `1 / e` results:
    states with exact pure-event gap `(r / (r + 1))^(r + 1)`.
 3. `pure_event_supremum_tendsto_inv_e` and `pure_event_supremum_isLUB_and_unattained`: prove
    `(r / (r + 1))^(r + 1) → exp (-1)` as `r → ∞` and deduce that the global finite-space
-   pure-event supremum equals `exp (-1)` and is never attained.
+   pure-event supremum over credal sets and unit-range gambles equals `exp (-1)` and is
+   never attained.
 -/
 
 @[expose] public section

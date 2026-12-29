@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Exact Finite-Space Bounds and the Pure-Event 1/e Law for Coherent Lower Previsions, Event Sufficiency, and Choquet Integration"
+  name: "Exact finite-space bounds and pure-event 1/e law for coherent lower previsions and Choquet integration"
   description: "For a credal set M on n states with lower prevision \\underline{P}, the Choquet integral C and natural extension \\underline{E} of its lower probability satisfy C<=\\underline{E}<=\\underline{P} on gambles with values in [0,1]. For such gambles taking at most k>= 2 values on n>= 2 states, \\underline{P}-C<=((k-2)/(k-1))^{k-1}<1/e, Hill and Kertz's stop-rule curve, attained with k=n for every n>= 2. Adapting a duality of Škulj and Hable, the supremum of \\underline{P}-\\underline{E} over f in [0,1]^n equals the total-variation Hausdorff distance from the event core to M. The pure-event gap \\underline{E}-C vanishes for n<= 3 (known from de Cooman, Troffaes and Miranda) and has maximum 1/4 at n=4. A cyclic replication lemma for gambles with rational values c_i/d_i (0<= c_i<= d_i, d_i>0) gives \\underline{E}-C=(r/(r+1))^{r+1} on 2+\\sum_{j=1}^r(r+1)^j states for every r>= 1, tending to 1/e, so the pure-event supremum over all finite spaces is 1/e, never attained. Nine main results and six supporting statements are checked in Lean 4. Companion page and archive: https://mathdiscoveries.org/results/coherent-prevision-choquet-gap"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["28E10", "60A86", "91B06"]
 
 sources:
-  - title: "Exact Finite-Space Bounds and the Pure-Event 1/e Law for Coherent Lower Previsions, Event Sufficiency, and Choquet Integration"
+  - title: "Exact finite-space bounds and pure-event 1/e law for coherent lower previsions and Choquet integration"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25250407"
@@ -38,11 +38,11 @@ sources:
     authors:
       - "Damjan Škulj"
       - "Robert Hable"
-    id: "http://www.sipta.org/isipta09/proceedings/papers/s039.pdf"
+    id: "Skulj-Hable-2009-ISIPTA-s039"
     type: paper
-    location: "http://www.sipta.org/isipta09/proceedings/papers/s039.pdf"
-    relationship: independently-proves
-    note: "ISIPTA '09, Durham (2009), Theorem 1 (full text read). Identifies the uniform distance between lower expectation operators with the Hausdorff total-variation distance between credal sets; Duality.lean proves tvHausdorff_duality independently for the event core and M via finite-dimensional hyperplane separation."
+    location: "https://isipta09.sipta.org/proceedings/papers/s039.pdf"
+    relationship: adapts
+    note: "ISIPTA '09, Durham (2009), Theorem 1 (full text read). Theorem 1 identifies the uniform distance between lower expectation operators with the Hausdorff total-variation distance between credal sets. In Duality.lean, tvHausdorff_duality specializes this identity to M and its event core for gambles in [0,1]^n and proves this case independently by finite-dimensional hyperplane separation."
   - title: "Stop rule inequalities for uniformly bounded sequences of random variables"
     authors:
       - "Theodore P. Hill"
@@ -50,8 +50,8 @@ sources:
     id: "https://doi.org/10.1090/S0002-9947-1983-0697070-7"
     type: paper
     location: "https://doi.org/10.1090/S0002-9947-1983-0697070-7"
-    relationship: background
-    note: "Trans. Amer. Math. Soc. 278 (1983), 197-207 (zbMATH record and abstract read; full PDF paywalled). The sharp scalar curve ((k-2)/(k-1))^(k-1) and its limit 1/e appear in their stop-rule inequalities and are credited to them."
+    relationship: independently-proves
+    note: "Trans. Amer. Math. Soc. 278 (1983), 197-207 (zbMATH record and abstract read, full PDF paywalled). The bound in credal_choquet_gap_le_finite_range uses the same scalar curve ((k-2)/(k-1))^(k-1) as their stop-rule inequalities. With k = r + 2, pure_event_supremum_tendsto_inv_e independently proves the scalar limit (r/(r+1))^(r+1) → 1/e from the exponential limit."
   - title: "Coefficients of ergodicity for Markov chains with uncertain parameters"
     authors:
       - "Damjan Škulj"
@@ -59,8 +59,8 @@ sources:
     id: "https://doi.org/10.1007/s00184-011-0378-0"
     type: paper
     location: "https://doi.org/10.1007/s00184-011-0378-0"
-    relationship: background
-    note: "Metrika 76 (2013), 107-133 (zbMATH record and abstract read; paywalled). Journal version of the metric identity adapted in tvHausdorff_duality."
+    relationship: adapts
+    note: "Metrika 76 (2013), 107-133. The zbMATH record and abstract were read. The paywalled journal full text was not read. We use the shared metric identity as quoted in Škulj and Hable, Theorem 1 of the earlier ISIPTA 2009 paper. The theorem tvHausdorff_duality adapts it to M and eventCore M and proves that case independently for gambles in [0,1]^n."
   - title: "Data-based decisions under complex uncertainty"
     authors:
       - "Robert Hable"
@@ -263,15 +263,15 @@ alignment:
   namespace: "CoherentPrevisionChoquetGap"
   theorems:
     - name: "choquetIntegral_eq_sorted_perm_sum"
-      informal: "Lemma 5 (Sorted formula): Choquet integral equals the sorted-permutation increment sum."
+      informal: "Lemma 5 (Sorted formula) gives C_P(f) = f(σ 0) + ∑_{j=1}^{n-1} (f(σ j) − f(σ (j−1))) P({i | f(i) ≥ f(σ j)}) for n ≥ 1, a real set function P with P(univ) = 1, a real gamble f and any permutation σ sorting f in nondecreasing order."
     - name: "choquet_le_naturalExtension"
       informal: "Proposition 6 (Choquet below natural extension): C(f) <= E(f) for every credal set M and gamble f in [0,1]^n."
     - name: "naturalExtension_le_lowerPrevision"
       informal: "Proposition 7 (Natural extension below lower prevision): E(f) <= P(f) for every credal set M and gamble f in [0,1]^n."
     - name: "credal_choquet_gap_le_finite_range"
-      informal: "Theorem 10 (Finite-range bound): P(f) - C(f) <= ((k-2)/(k-1))^(k-1) < 1/e for gambles taking at most k >= 2 values on n >= 2 states."
+      informal: "Theorem 10 (Finite-range bound) gives P(f) - C(f) <= ((k-2)/(k-1))^(k-1) < 1/e for every credal set on n >= 2 states and every f in [0,1]^n taking at most k distinct values, where k is a natural number with k >= 2."
     - name: "credal_choquet_gap_le_exact"
-      informal: "Corollary 11 (Exact finite-space bound): P(f) - C(f) <= ((n-2)/(n-1))^(n-1) < 1/e on n >= 2 states."
+      informal: "Corollary 11 (Exact finite-space bound) gives P(f) - C(f) <= ((n-2)/(n-1))^(n-1) < 1/e for every credal set on n >= 2 states and every f in [0,1]^n."
     - name: "tvHausdorff_duality"
       informal: "Theorem 12 (Total-variation Hausdorff duality): sup_{f in [0,1]^n} (P(f) - E(f)) equals the directed TV Hausdorff distance from the event core to M."
     - name: "simultaneous_event_core_attainment"
@@ -285,10 +285,10 @@ alignment:
     - name: "pure_event_gap_four_attained"
       informal: "Proposition 17 (Four-state attainment, existence-only comparison): there exist a 4-state credal set M and unit gamble f in [0,1]^4 attaining E(f) - C(f) = 1/4; the Solution supplies the 2-vertex hull conv{(1/2,0,0,1/2), (0,1/2,1/2,0)} and gamble (0,1/2,1/2,1) as witness."
     - name: "rational_cyclic_replication"
-      informal: "Theorem 18 (Cyclic replication, existence-only comparison): given any credal set M on Fin n and rational gamble f(i) = c(i)/d(i) in [0,1] (d(i) > 0, c(i) <= d(i)), there exist a credal set M_lift and unit gamble f_lift on sum_i d(i) states with C(M_lift, f_lift) = C(M, f) and E(M_lift, f_lift) = P(M, f); the Solution supplies the uniform block-replicated lift (preserving upper-level event probabilities for C, with balanced cyclic events proving the lower bound for E)."
+      informal: "Theorem 18 (Cyclic replication, existence-only comparison): given any credal set M on Fin n and rational gamble f(i) = c(i)/d(i) in [0,1] (natural numbers c(i), d(i) with d(i) > 0 and c(i) <= d(i)), there exist a credal set M_lift and unit gamble f_lift on sum_i d(i) states with C(M_lift, f_lift) = C(M, f) and E(M_lift, f_lift) = P(M, f); the Solution supplies the uniform block-replicated lift (preserving upper-level event probabilities for C, with balanced cyclic events proving the lower bound for E)."
     - name: "pure_event_family_attains_exact"
       informal: "Theorem 19 (Pure-event family, existence-only comparison): for every r >= 1, there exist a credal set M and unit gamble f on 2 + sum_{j=1}^r (r+1)^j states attaining E(f) - C(f) = (r/(r+1))^(r+1); constructed in the Solution by applying rational_cyclic_replication to the extremal r-parameterized witness."
     - name: "pure_event_supremum_tendsto_inv_e"
       informal: "Proposition 20 (The 1/e limit): (r/(r+1))^(r+1) -> 1/e as r -> infinity."
     - name: "pure_event_supremum_isLUB_and_unattained"
-      informal: "Corollary 21 (Pure-event supremum): the pure-event supremum over all finite spaces equals 1/e and is never attained."
+      informal: "Corollary 21 (Pure-event supremum) gives 1/e as the unattained least upper bound of E(f) - C(f) over all finite spaces, credal sets M and gambles f in [0,1]^n."

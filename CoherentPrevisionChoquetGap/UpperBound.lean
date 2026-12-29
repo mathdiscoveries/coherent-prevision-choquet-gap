@@ -246,7 +246,8 @@ lemma prod_telescope_fin {r : ℕ} (w : Fin (r + 1) → ℝ) (hw : ∀ i, w i �
     have hne := hw (Fin.last r).castSucc
     field_simp [hne, hw (Fin.last (r + 1))]
 
-/-- Core staircase inequality unifying the `v₁ ≤ x` and `x < v₁` regimes via `w_i = max x (v_i)`. -/
+/-- The staircase proof treats `v₁ ≤ x` and `x < v₁` together using
+`w_j = max x (v_{j+1})` for `0 ≤ j < m`. -/
 theorem staircase_gap_le {m : ℕ} (hm : 1 ≤ m) (v : Fin (m + 1) → ℝ)
     (hv_mono : StrictMono v) (hv0 : v 0 = 0) (hvlast : v (Fin.last m) = 1)
     (x : ℝ) (hx0 : 0 ≤ x) (hx1 : x ≤ 1)
@@ -660,7 +661,7 @@ theorem choquetIntegral_normalized_compl {n : ℕ} {M : Set (Fin n → ℝ)} (hM
     refine Finset.sum_congr rfl fun i _ => by ring
   rw [hsplit_sum, sum_telescope_fin v, hvlast, hv0, sub_zero]
 
-/-! ### Main Theorems 2 & 3: Finite-Range & Exact Credal-Choquet Upper Bounds -/
+/-! ### Finite-range and exact bounds (paper Theorem 10 and Corollary 11) -/
 
 /-- Finite-Range Credal-Choquet Upper Bound: for every `n ≥ 2`, credal set `M` on `Fin n`,
 and gamble `f : Fin n → [0, 1]` taking at most `k ≥ 2` distinct values,

@@ -14,10 +14,16 @@ import Mathlib.Tactic.Ring
 /-!
 # Basic Properties of Credal Sets, Event Cores, and Choquet Integrals
 
-Establishes compactness and convexity of the probability simplex and `eventCore M`, attainment
-of `lowerProb`, `lowerPrevision`, `naturalExtension`, and nearest-point `tvDist`, exact
-identities for `choquetIntegral` (additive expectation, shift/scale equivariance, permutation
-invariance, sorted-chain formula), and the ordering
+Establishes compactness and convexity of the probability simplex and, for a credal set `M`,
+of `eventCore M`. It proves attainment of `lowerProb`, `lowerPrevision` and `naturalExtension`
+for credal sets. The continuity and compactness lemmas here support the proof of nearest-point
+attainment for `tvDist` in `Duality.lean`.
+
+On nonempty spaces the Choquet identities cover additive weights, positive scaling, and,
+for `P univ = 1`, constant shifts and the sorted-chain formula. Simultaneous relabeling of
+the credal set and gamble preserves the Choquet integral of the gamble against the lower
+probability.
+For every credal set `M` and real gamble `f`, the ordering is
 `choquetIntegral (lowerProb M) f ≤ naturalExtension M f ≤ lowerPrevision M f`.
 -/
 
@@ -429,7 +435,7 @@ theorem choquetIntegral_mono_capacity {n : ℕ} {P₁ P₂ : Finset (Fin n) → 
     simp only [huniv]
     exact add_le_add le_rfl (zipWith_sum_le_of_pairwise_lt f hP v₀ vs hpw)
 
-/-! ### Theorem 1a: Ordering `Ch_P(f) ≤ E_P(f) ≤ E_M(f)` -/
+/-! ### Ordering (paper Propositions 6 and 7) `Ch_P(f) ≤ E_P(f) ≤ E_M(f)` -/
 
 theorem choquet_le_naturalExtension_real {n : ℕ} (M : Set (Fin n → ℝ)) (hM : IsCredalSet M)
     (f : Fin n → ℝ) :
@@ -693,7 +699,7 @@ theorem choquetIntegral_eq_monotone_sum {n : ℕ} (hn : 0 < n) (P : Finset (Fin 
           (f ⟨k.1 + 1, by omega⟩ - f ⟨k.1, by omega⟩) *
             P (Finset.univ.filter fun i => f ⟨k.1 + 1, by omega⟩ ≤ f i) := by
   -- Prove by comparing both sides on the strictly increasing list of distinct values of `f`.
-  -- We telescope over consecutive indices `0, 1, ..., n - 1` by induction on `m ≤ n`.
+  -- Induct on the last index `m < n` of the prefix, then take `m = n - 1`.
   suffices hgen : ∀ (m : ℕ) (hm : m < n),
       let S_m := (Finset.univ.filter fun i : Fin n => i.1 ≤ m).image f
       (match S_m.sort (· ≤ ·) with
