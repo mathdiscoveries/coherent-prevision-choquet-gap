@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Exact finite-space bounds and pure-event 1/e law for coherent lower previsions and Choquet integration"
-  description: "For a credal set M on n states with lower prevision \\underline{P}, the Choquet integral C and natural extension \\underline{E} of its lower probability satisfy C<=\\underline{E}<=\\underline{P} on gambles with values in [0,1]. For such gambles taking at most k>= 2 values on n>= 2 states, \\underline{P}-C<=((k-2)/(k-1))^{k-1}<1/e, Hill and Kertz's stop-rule curve, attained with k=n for every n>= 2. Adapting a duality of Škulj and Hable, the supremum of \\underline{P}-\\underline{E} over f in [0,1]^n equals the total-variation Hausdorff distance from the event core to M. The pure-event gap \\underline{E}-C vanishes for n<= 3 (known from de Cooman, Troffaes and Miranda) and has maximum 1/4 at n=4. A cyclic replication lemma for gambles with rational values c_i/d_i (0<= c_i<= d_i, d_i>0) gives \\underline{E}-C=(r/(r+1))^{r+1} on 2+\\sum_{j=1}^r(r+1)^j states for every r>= 1, tending to 1/e, so the pure-event supremum over all finite spaces is 1/e, never attained. Nine main results and six supporting statements are checked in Lean 4. Companion page and archive: https://mathdiscoveries.org/results/coherent-prevision-choquet-gap"
+  description: "For a credal set M on n states with lower prevision \\underline{P}, the Choquet integral C and natural extension \\underline{E} of its lower probability satisfy C<=\\underline{E}<=\\underline{P} on gambles with values in [0,1]. For such gambles taking at most k>= 2 values on n>= 2 states, \\underline{P}-C<=((k-2)/(k-1))^{k-1}<1/e, Hill and Kertz's stop-rule curve, attained with k=n for every n>= 2. Adapting a duality of Škulj and Hable, the supremum of \\underline{P}-\\underline{E} over f in [0,1]^n equals the total-variation Hausdorff distance from the event core to M. The pure-event gap \\underline{E}-C vanishes for n<= 3 (known from de Cooman, Troffaes and Miranda) and has maximum 1/4 at n=4. A cyclic replication lemma for gambles with rational values c_i/d_i (0<= c_i<= d_i, d_i>0) gives \\underline{E}-C=(r/(r+1))^{r+1} on 2+\\sum_{j=1}^r(r+1)^j states for every r>= 1, tending to 1/e, so the pure-event supremum over all finite spaces is 1/e, never attained. Of the 15 compared Lean 4 theorems, the paper counts 9 as main and 6 as supporting. The fidelity assessment counts 11 as main and 4 as supporting. Companion page and archive: https://mathdiscoveries.org/results/coherent-prevision-choquet-gap"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -23,7 +23,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.25250407"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion preprint. Covers 9 of 9 main results, 12 of 12 abstract claims, and 15 of 18 tracked statements in pure-kernel Lean 4; three elementary supporting lemmas have written proofs in the preprint. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/coherent-prevision-choquet-gap."
+    note: "Companion preprint. Covers all 9 of the companion preprint's main results, 12 of 12 abstract claims, and 15 of 18 tracked statements in pure-kernel Lean 4; three elementary supporting lemmas have written proofs in the preprint. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/coherent-prevision-choquet-gap."
   - title: "n-Monotone exact functionals"
     authors:
       - "Gert de Cooman"
@@ -51,7 +51,7 @@ sources:
     type: paper
     location: "https://doi.org/10.1090/S0002-9947-1983-0697070-7"
     relationship: independently-proves
-    note: "Trans. Amer. Math. Soc. 278 (1983), 197-207 (zbMATH record and abstract read, full PDF paywalled). The bound in credal_choquet_gap_le_finite_range uses the same scalar curve ((k-2)/(k-1))^(k-1) as their stop-rule inequalities. With k = r + 2, pure_event_supremum_tendsto_inv_e independently proves the scalar limit (r/(r+1))^(r+1) → 1/e from the exponential limit."
+    note: "Trans. Amer. Math. Soc. 278 (1983), 197-207 (zbMATH record and published abstract read, full text unread). The bound in credal_choquet_gap_le_finite_range uses the same scalar curve ((k-2)/(k-1))^(k-1) as their stop-rule inequalities. With k = r + 2, pure_event_supremum_tendsto_inv_e independently proves the scalar limit (r/(r+1))^(r+1) → 1/e from the exponential limit."
   - title: "Coefficients of ergodicity for Markov chains with uncertain parameters"
     authors:
       - "Damjan Škulj"
@@ -67,8 +67,8 @@ sources:
     id: "Hable-2009-LMU-PhD-thesis"
     type: other
     location: "https://edoc.ub.uni-muenchen.de/"
-    relationship: background
-    note: "PhD thesis, LMU Munich (2009), Lemma 6.7 (secondary attribution via Škulj and Hable 2009; full text unread). Published/alternate record: doi:10.5282/edoc.9874."
+    relationship: adapts
+    note: "PhD thesis, LMU Munich (2009), Lemma 6.7 (published/alternate record: doi:10.5282/edoc.9874). The original thesis was not read; we use its metric-identity statement as quoted in Škulj and Hable, Theorem 1 (ISIPTA 2009). The theorem tvHausdorff_duality adapts this identity to M and eventCore M for gambles in [0,1]^n and proves that case independently by finite-dimensional hyperplane separation."
   - title: "Theory of capacities"
     authors:
       - "Gustave Choquet"
@@ -76,7 +76,7 @@ sources:
     type: paper
     location: "https://doi.org/10.5802/aif.53"
     relationship: background
-    note: "Annales de l'Institut Fourier 5 (1954), 131-295. Standard definition of the Choquet integral."
+    note: "Annales de l'Institut Fourier 5 (1954), 131-295. Standard definition of the Choquet integral. Only the definition was consulted."
   - title: "Cores of convex games"
     authors:
       - "Lloyd S. Shapley"
@@ -84,7 +84,7 @@ sources:
     type: paper
     location: "https://doi.org/10.1007/BF01753431"
     relationship: background
-    note: "Internat. J. Game Theory 1 (1971), 11-26. Background on cores of convex (2-monotone) games."
+    note: "Internat. J. Game Theory 1 (1971), 11-26. Background on cores of convex (2-monotone) games. The companion paper lists the zbMATH record and abstract as the sources consulted."
   - title: "Choquet integrals and natural extensions of lower probabilities"
     authors:
       - "Zhenyuan Wang"
@@ -93,7 +93,7 @@ sources:
     type: paper
     location: "https://doi.org/10.1016/S0888-613X(96)00078-3"
     relationship: background
-    note: "International Journal of Approximate Reasoning 16 (1997), 137-147. Background on non-coincidence of Choquet integrals and natural extensions."
+    note: "International Journal of Approximate Reasoning 16 (1997), 137-147. Background on non-coincidence of Choquet integrals and natural extensions. The full text was not read."
   - title: "Coherent lower previsions and Choquet integrals"
     authors:
       - "Volker Krätschmer"
@@ -109,7 +109,7 @@ sources:
     type: paper
     location: "https://doi.org/10.1007/s00199-007-0302-z"
     relationship: background
-    note: "Economic Theory 39 (2009), 157-176. Concave integral for capacities, distinct from the event natural extension."
+    note: "Economic Theory 39 (2009), 157-176. Concave integral for capacities, distinct from the event natural extension. The full text was not read."
   - title: "Concave integral with respect to imprecise probabilities"
     authors:
       - "Gang Li"
@@ -117,7 +117,7 @@ sources:
     type: paper
     location: "https://doi.org/10.1080/03081079.2012.697733"
     relationship: background
-    note: "International Journal of General Systems 41(7) (2012), 683-695. Studies the concave integral in the imprecise-probability setting."
+    note: "International Journal of General Systems 41(7) (2012), 683-695. Studies the concave integral in the imprecise-probability setting. The full text was not read."
   - title: "Decomposition-integral: unifying Choquet and the concave integrals"
     authors:
       - "Yaarit Even"
@@ -135,7 +135,7 @@ sources:
     type: book
     location: "https://doi.org/10.1002/9781118762622"
     relationship: background
-    note: "Wiley, Chichester (2014). Standard textbook reference for coherent lower previsions, natural extension, and Choquet integration."
+    note: "Wiley, Chichester (2014). Standard textbook reference for coherent lower previsions, natural extension, and Choquet integration. The full text was not read."
   - title: "2-monotone outer approximations of coherent lower probabilities"
     authors:
       - "Ignacio Montes"
@@ -145,7 +145,7 @@ sources:
     type: paper
     location: "https://doi.org/10.1016/j.ijar.2018.07.004"
     relationship: background
-    note: "International Journal of Approximate Reasoning 101 (2018), 181-205. Background on 2-monotone outer approximations."
+    note: "International Journal of Approximate Reasoning 101 (2018), 181-205. Background on 2-monotone outer approximations. The full text was not read."
   - title: "Integral representation of coherent lower previsions by super-additive integrals"
     authors:
       - "Serena Doria"
@@ -231,7 +231,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "Pure-kernel Lean 4 formalization (zero sorry, zero native_decide, standard axioms only). Covers 9 of 9 main results, 12 of 12 abstract claims, and 15 of 18 tracked statements of the companion preprint; three elementary supporting lemmas have written proofs outside Lean."
+  scope: "Pure-kernel Lean 4 formalization (zero sorry, zero native_decide, standard axioms only). Covers all 9 of the companion preprint's main results, 12 of 12 abstract claims, and 15 of 18 tracked statements; three elementary supporting lemmas have written proofs outside Lean."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
@@ -257,7 +257,7 @@ review:
   status: agent-reviewed
   reviewers:
     - "AI review systems operated by the author"
-  notes: "In addition to mechanical kernel checking via lake build, CoherentPrevisionChoquetGap/Verify.lean (114 explicitly listed public theorems and lemmas in the main library, comprising 15 compared and 99 supporting theorems and lemmas and excluding library definitions, with CoherentPrevisionChoquetGap/Sanity.lean audited separately; zero sorry, zero native_decide, standard axioms only), and the kernel specification comparison against Challenge.lean recorded in CoherentPrevisionChoquetGap/receipt.json (comparator.json and .github/workflows/palomar-preflight.yml are supplied for external Comparator replay), an automated statement-fidelity assessment recorded in CoherentPrevisionChoquetGap/fidelity.json examined the 9 explicitly listed specification definitions (assessed separately in its domain_model_checks entries; scope.specification_definitions is 0 because zero standalone definitions are queried in Verify.lean or selected as standalone targets in comparator.json), all 15 compared theorem statements in Challenge.lean, all 12 hypothesis-satisfiability witnesses in CoherentPrevisionChoquetGap/Sanity.lean, and semantic domain guards by mapping and comparing each formal declaration against the informal mathematical statements of the companion preprint (15 of 15 exact, 0 blocking findings). Covers 9 of 9 main results, 12 of 12 abstract claims, and 15 of 18 tracked statements; three elementary lemmas have written proofs outside Lean. No human mathematician has yet refereed the proof."
+  notes: "In addition to mechanical kernel checking via lake build, CoherentPrevisionChoquetGap/Verify.lean (114 explicitly listed public theorems and lemmas in the main library, comprising 15 compared and 99 supporting theorems and lemmas and excluding library definitions, with CoherentPrevisionChoquetGap/Sanity.lean audited separately; zero sorry, zero native_decide, standard axioms only), and the kernel specification comparison against Challenge.lean recorded in CoherentPrevisionChoquetGap/receipt.json (comparator.json and .github/workflows/palomar-preflight.yml are supplied for external Comparator replay), an automated statement-fidelity assessment recorded in CoherentPrevisionChoquetGap/fidelity.json examined the 9 explicitly listed specification definitions (assessed separately in its domain_model_checks entries), all 15 compared theorem statements in Challenge.lean, all 12 hypothesis-satisfiability witnesses in CoherentPrevisionChoquetGap/Sanity.lean, and semantic domain guards by mapping and comparing each formal declaration against the informal mathematical statements of the companion preprint (15 of 15 exact, 0 blocking findings). Covers all 9 of the companion preprint's main results, 12 of 12 abstract claims, and 15 of 18 tracked statements; three elementary lemmas have written proofs outside Lean. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "CoherentPrevisionChoquetGap"
