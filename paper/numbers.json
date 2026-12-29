@@ -7709,7 +7709,7 @@
     },
     {
       "key": "witness_lines",
-      "note": "input_param: lines in the Section 1 witness box",
+      "note": "input_param: lines in the Section 6 witness box",
       "raw": "9"
     }
   ],
@@ -7901,7 +7901,7 @@
     "witness_lines": {
       "auxiliary": false,
       "key": "witness_lines",
-      "note": "input_param: lines in the Section 1 witness box",
+      "note": "input_param: lines in the Section 6 witness box",
       "ratio": null,
       "raw": "9",
       "tex": "9",

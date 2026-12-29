@@ -1,6 +1,8 @@
 """Hermetic exact computations for the coherent-prevision Choquet-gap paper.
 
-Every quantity is an exact rational (`fractions.Fraction`). Credal sets are
+Probability and gap calculations use exact fractions (`fractions.Fraction`).
+For decimal output, dec divides at 40-digit precision in Decimal and then
+rounds down or up to four decimal places. Credal sets are
 polytopes given by their vertex lists, so a lower probability is the minimum
 of a linear function over the vertices. Nothing here reads the manuscript.
 """
@@ -22,11 +24,11 @@ N_MAX = 9  # attainment family checked on n = 2..N_MAX states
 R_MAX = 3  # replicated family checked in full for r = 1..R_MAX
 R_MONO = 7 * 7  # a_r monotonicity checked for r = 0..R_MONO
 
-WITNESS_LINES = 9  # lines printed in the Section 1 witness box
+WITNESS_LINES = 9  # lines printed in the Section 6 witness box
 
 
 def witness():
-    """The Section 1 witness box, statement for statement (r = 2)."""
+    """Return the gap from the Section 6 witness calculation (r = 2)."""
     r = 2; a = Fr(r, r + 1); n = r + 2  # noqa: E702
     f = [1 - a**j for j in range(r + 1)] + [Fr(1)]
     V = [[a**(r-j)*(i == j) + (1 - a**(r-j))*(i == n-1) for i in range(n)]
@@ -245,12 +247,12 @@ def main() -> None:
            note='N_r at r=4 from the closed formula')
     e.emit('rep_rmax', R_MAX, note='replication checked in full up to r')
 
-    # Section 1 witness box: the printed snippet, run as a function.
+    # Evaluate the Section 6 witness as a function.
     out = witness()
     e.check('witness_output', out == a_r(2), f'{out}')
     e.emit('witness_out', out, note='printed by the witness box')
     e.emit('witness_lines', WITNESS_LINES,
-           note='input_param: lines in the Section 1 witness box')
+           note='input_param: lines in the Section 6 witness box')
     e.save()
 
 
