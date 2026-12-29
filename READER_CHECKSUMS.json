@@ -480,15 +480,15 @@
     },
     {
       "path": "CoherentPrevisionChoquetGap/fidelity.json",
-      "source_sha256": "a482c003d9ebdf1172d15ad9eebd40fc1b277c9e95ee9cb3f84783765172f6b1",
+      "source_sha256": "c32e05c461d16bc8c3d3cff5fcec9a173d72a5c01906f9ee879c89f8b9b4399c",
       "source_lines": 465,
-      "reader_sha256": "498c01cfdff5c01a9757a66babc35f8e5be6e0715e592c6344a8e9dde2f01bf6",
+      "reader_sha256": "062276942c87e17615fee07f294d5ab296d8816b8f894ee0ab2c1f1816a21b93",
       "reader_lines": 447,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "CoherentPrevisionChoquetGap/receipt.json",
-      "source_sha256": "e6c0d23568edc07e5c7c14236ca497fc1f30ba5c34db016e58c1ad4395725947",
+      "source_sha256": "8c1fdb548c352d245e29695bd6a79fc852109ab8a69ef8fa7cf1fd8e533be700",
       "source_lines": 2247,
       "reader_sha256": "cfb5ee289d68d61be68e4f41dbc9e3a5fbac909ec03e89805399508f8a846676",
       "reader_lines": 2000,
