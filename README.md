@@ -9,7 +9,7 @@ Companion write-up and archive: <https://mathdiscoveries.org/results/coherent-pr
 ## Verification Surface
 
 - `Challenge.lean`: Frozen specification containing the 9 specification definitions and 15 compared theorem statements.
-  The companion paper counts 9 main results and 6 supporting statements among these 15. The `is_main` flags in `fidelity.json` give 11 main results and 4 supporting statements. The two additional main results in that file are the exact finite-space bound (`credal_choquet_gap_le_exact`) and the scalar limit (`pure_event_supremum_tendsto_inv_e`).
+  The companion paper counts 9 main results and 6 supporting statements among these 15. The `is_main` flags in `fidelity.json` give 13 main results and 2 supporting statements. The four additional main results in that file are the two inequalities behind the comparison (`choquet_le_naturalExtension` and `naturalExtension_le_lowerPrevision`), the exact finite-space bound (`credal_choquet_gap_le_exact`) and the scalar limit (`pure_event_supremum_tendsto_inv_e`).
 - `Solution.lean`: Re-exports `CoherentPrevisionChoquetGap` without introducing additional axioms or `sorry`.
 - `comparator.json`: Lists all 15 compared theorems under permitted axioms `propext`, `Classical.choice`, and `Quot.sound` (`0 sorry` outside `Challenge.lean`, `0 native_decide`).
 - `CoherentPrevisionChoquetGap/Sanity.lean`: Affirmative and negative definition checks across the 9 specification definitions plus 12 hypothesis-satisfiability witnesses covering all 12 binder-bearing compared theorems.
