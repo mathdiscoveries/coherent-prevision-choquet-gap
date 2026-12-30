@@ -1,4 +1,4 @@
-# Exact finite-space bounds and pure-event 1/e law for coherent lower previsions and Choquet integration (Lean 4)
+# Sharp bounds for Choquet gaps in coherent lower previsions (Lean 4)
 
 > Generated and machine-checked by AI systems. No human mathematician has yet refereed the proof.
 
