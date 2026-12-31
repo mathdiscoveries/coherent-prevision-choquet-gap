@@ -3,6 +3,14 @@
   "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
     {
+      "path": ".zenodo.json",
+      "source_sha256": "31bdfff17918a43f6f3ad4f8fcf1c9c2543041ccbb59b4244cce165224614310",
+      "source_lines": 136,
+      "reader_sha256": "614b6359f1fa2ff975a37926cf3ec1c5eb7174c7196b9f4a188355abae343242",
+      "reader_lines": 156,
+      "summary": "standalone reader metadata export"
+    },
+    {
       "path": "Challenge.lean",
       "source_sha256": "5a7c045196d4c1bdd638913c224d8e566593abc06b98cba141bd086c7a761ef6",
       "source_lines": 240,
@@ -488,7 +496,7 @@
     },
     {
       "path": "CoherentPrevisionChoquetGap/receipt.json",
-      "source_sha256": "8c1fdb548c352d245e29695bd6a79fc852109ab8a69ef8fa7cf1fd8e533be700",
+      "source_sha256": "91950a7c46d325a3f8cdba3f2e583041c8956f502fa3304268b8aee3c22a3f7b",
       "source_lines": 2247,
       "reader_sha256": "cfb5ee289d68d61be68e4f41dbc9e3a5fbac909ec03e89805399508f8a846676",
       "reader_lines": 2000,
@@ -504,9 +512,9 @@
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "2ce2659478ef6f50fe3f9e7e1b1ceeef8cf6579e9493d478f88f46657dc1325a",
+      "source_sha256": "c22561959b5b00b396840890d66684bce72a3f53e41de12bd81f15799268dcf8",
       "source_lines": 294,
-      "reader_sha256": "d2e3aea0c863674bc3d1b3d41bb9fc6e108ce880f7023df944df82292ea89617",
+      "reader_sha256": "dee871490f4467f73150a2f71c0931eb06ee4994cc99409418fd80e1a559459e",
       "reader_lines": 294,
       "summary": "standalone reader metadata export"
     },

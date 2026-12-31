@@ -135,6 +135,21 @@
       "identifier": "https://arxiv.org/abs/2603.27270",
       "relation": "references",
       "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://isipta09.sipta.org/proceedings/papers/s039.pdf",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://edoc.ub.uni-muenchen.de/",
+      "relation": "references",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1803.09940",
+      "relation": "references",
+      "resource_type": "publication-preprint"
     }
   ],
   "notes": "Generated and checked by AI systems directed by the author. Covers all 9 of the companion preprint's main results, 12 of 12 abstract claims, and 15 of 18 tracked statements in pure-kernel Lean 4; three elementary lemmas have written proofs outside Lean. No human mathematician has yet refereed the proof."

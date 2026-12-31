@@ -68,7 +68,7 @@ sources:
     type: other
     location: "https://edoc.ub.uni-muenchen.de/"
     relationship: adapts
-    note: "PhD thesis, LMU Munich (2009), Lemma 6.7 (published/alternate record: doi:10.5282/edoc.9874). The original thesis was not read; we use its metric-identity statement as quoted in Škulj and Hable, Theorem 1 (ISIPTA 2009). The theorem tvHausdorff_duality adapts this identity to M and eventCore M for gambles in [0,1]^n and proves that case independently by finite-dimensional hyperplane separation."
+    note: "PhD thesis, LMU Munich (2009), Lemma 6.7 (published/alternate record: doi:10.5282/edoc.9874). The original thesis was not read; we use Škulj and Hable’s Theorem 1 (ISIPTA 2009). They cite Lemma 6.7 of the thesis for a similar result. The theorem tvHausdorff_duality adapts the identity of their Theorem 1 to M and eventCore M for gambles in [0,1]^n and proves that case independently by finite-dimensional hyperplane separation."
   - title: "Theory of capacities"
     authors:
       - "Gustave Choquet"
